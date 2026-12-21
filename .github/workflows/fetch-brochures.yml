@@ -18,7 +18,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r crawler/requirements.txt
-      - run: python crawler/tools/fetch_brochures.py brochures
+      - run: python crawler/tools/dump_links.py brochures/round2
       - name: Commit brochure text
         run: |
           git config user.name "github-actions[bot]"
