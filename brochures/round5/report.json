@@ -1,0 +1,69 @@
+{
+  "ntu-521": "FAIL HTTP 404",
+  "ntu-520": "FAIL HTTP 404",
+  "nycu": [],
+  "ccu": [
+    [
+      "ccu-1",
+      "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_new116.pdf",
+      "碩士班招生公告.pdf(另開新視窗)"
+    ],
+    [
+      "ccu-2",
+      "https://exams.ccu.edu.tw/var/file/32/1032/img/1165/PIMS_1150923.pdf",
+      "個資項目彙整.pdf(另開新視窗)"
+    ],
+    [
+      "ccu-3",
+      "https://exams.ccu.edu.tw/var/file/32/1032/img/1165/cppd.pdf",
+      "考生個人資料蒐集、處理及利用告知事項.pdf(另開新視窗)"
+    ],
+    [
+      "ccu-4",
+      "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/NetMoney116.pdf",
+      "(另開新視窗)"
+    ],
+    [
+      "ccu-5",
+      "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/net_usebook116.pdf",
+      "(另開新視窗)"
+    ],
+    [
+      "ccu-6",
+      "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_course_change116.pdf",
+      "原頁面開啟"
+    ]
+  ],
+  "ntu": [
+    [
+      "ntu-1",
+      "https://exam.aca.ntu.edu.tw/grab/downloads/116筆試科目節次分配表.pdf",
+      "◆ 各系所組筆試科目考試日期、時間及節次表"
+    ],
+    [
+      "ntu-2",
+      "https://exam.aca.ntu.edu.tw/grab/downloads/116網路報名程序.pdf",
+      "◆ 網路報名程序"
+    ],
+    [
+      "ntu-3",
+      "https://exam.aca.ntu.edu.tw/grab/downloads/116網路報名Q&A.pdf",
+      "◆ 常見問答"
+    ],
+    [
+      "ntu-4",
+      "https://exam.aca.ntu.edu.tw/grab/downloads/116入學考試身心障礙考生應考服務要點.pdf",
+      "◆ 身心障礙考生應考服務要點"
+    ],
+    [
+      "ntu-5",
+      "https://exam.aca.ntu.edu.tw/grab/downloads/116身心障礙考生應考申請表.pdf",
+      "◆ 身心障礙考生應考申請表"
+    ],
+    [
+      "ntu-6",
+      "https://exam.aca.ntu.edu.tw/grab/downloads/116身心障礙考生應診檢查表.pdf",
+      "◆ 身心障礙考生應診檢查表"
+    ]
+  ]
+}

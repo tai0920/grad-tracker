@@ -1,0 +1,15 @@
+https://exam.aca.ntu.edu.tw/grab/
+https://exam.aca.ntu.edu.tw/grab/Scripts/modernizr-2.8.3.js
+https://exam.aca.ntu.edu.tw/grab/Content/bootstrap.css
+https://exam.aca.ntu.edu.tw/grab/Content/Site.css
+https://exam.aca.ntu.edu.tw/grab/Content/main.css
+https://exam.aca.ntu.edu.tw/grab/bundles/MsAjaxJs?v=D6VN0fHlwFSIWjbVzi6mZyE9Ls-4LNrSSYVGRU46XF81
+https://exam.aca.ntu.edu.tw/grab/Scripts/jquery-3.7.1.js
+https://exam.aca.ntu.edu.tw/grab/bundles/WebFormsJs?v=N8tymL9KraMLGAMFuPycfH3pXe6uUlRXdhtYv8A_jUU1
+https://exam.aca.ntu.edu.tw/grab/images/index.png
+https://exam.aca.ntu.edu.tw/grab/Scripts/bootstrap.js
+https://fonts.googleapis.com/earlyaccess/notosanstc.css
+https://fonts.googleapis.com/earlyaccess/notosanssc.css
+https://fonts.gstatic.com/s/notosanstc/v40/-nFuOG829Oofr2wohFbTp9ifNAn722rq0MXz76CyzC1Esg.ttf
+https://fonts.gstatic.com/s/notosanstc/v40/-nFuOG829Oofr2wohFbTp9ifNAn722rq0MXz75KyzC1Esg.ttf
+https://fonts.gstatic.com/s/notosanstc/v40/-nFuOG829Oofr2wohFbTp9ifNAn722rq0MXz7_6yzC1Esg.ttf

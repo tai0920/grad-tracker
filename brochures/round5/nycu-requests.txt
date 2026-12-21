@@ -1,0 +1,17 @@
+https://exam.nycu.edu.tw/ma-me.html
+https://exam.nycu.edu.tw/css/fonts.css
+https://exam.nycu.edu.tw/css/all.min.css
+https://exam.nycu.edu.tw/css/nycu-shared.css?v=20260914
+https://exam.nycu.edu.tw/image/logo.png
+https://exam.nycu.edu.tw/image/ic_acc.jpg
+https://exam.nycu.edu.tw/nycu-banners.js
+https://exam.nycu.edu.tw/nycu-nav.js
+https://exam.nycu.edu.tw/image/02.jpg
+https://exam.nycu.edu.tw/fonts/noto-sans-tc-v39-latin-regular.woff2
+https://exam.nycu.edu.tw/fonts/noto-serif-tc-v36-chinese-traditional_latin-regular.woff2
+https://exam.nycu.edu.tw/webfonts/fa-solid-900.woff2
+https://exam.nycu.edu.tw/fonts/noto-serif-tc-v36-chinese-traditional_latin-700.woff2
+https://exam.nycu.edu.tw/fonts/noto-sans-tc-v39-latin-500.woff2
+https://exam.nycu.edu.tw/fonts/noto-sans-tc-v39-latin-700.woff2
+https://exam.nycu.edu.tw/webfonts/fa-brands-400.woff2
+https://exam.nycu.edu.tw/ap/FuncItem/GetExamNewsJSON?sn=ma-me
