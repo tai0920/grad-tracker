@@ -1,0 +1,206 @@
+{
+  "ntu": {
+    "kept": [
+      [
+        "https://www.aca.ntu.edu.tw/WebUPD/aca/A02/115學年度碩士班招生名額流用異動一覽表0401.pdf",
+        "ntu-1.txt"
+      ]
+    ],
+    "pages_visited": 60,
+    "candidates": 21,
+    "log": [
+      "FAIL http://www.aca.ntu.edu.tw/w/aca/LocalAdmission 網路錯誤：ConnectionError: HTTPConnectionPool(host='www.aca.ntu.edu.tw', port=80): Max retries exceeded with url: /w/aca/LocalAdmission (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
+      "FAIL https://web2.cc.ntu.edu.tw/p/s/login2/p1.php 網路錯誤：ConnectionError: HTTPSConnectionPool(host='my.ntu.edu.tw', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='my.ntu.edu.tw', port=443): Read timed out. (read timeout=60)\"))",
+      "FAIL https://gra108.aca.ntu.edu.tw/regbchk/stu_query.asp HTTP 503",
+      "FAIL http://gra108.aca.ntu.edu.tw/regbchk/ HTTP 503",
+      "PDF FAIL https://exam.aca.ntu.edu.tw/grab/Brochure/PDF/116/520.pdf FetchError: HTTP 404",
+      "SKIP（非 116 碩士班考試）https://www.aca.ntu.edu.tw/WebUPD/aca/A02/116博甄備取生遞補錄取名單_掛網_需遮罩_26120211443837855.pdf PDF",
+      "SKIP（非 116 碩士班考試）https://www.aca.ntu.edu.tw/WebUPD/aca/A02/放榜用-116遞補錄取電子榜單.pdf PDF",
+      "SKIP（非 116 碩士班考試）https://www.aca.ntu.edu.tw/WebUPD/aca/A02/116網頁榜單.pdf PDF",
+      "SKIP（非 116 碩士班考試）https://www.aca.ntu.edu.tw/WebUPD/aca/A02/116博甄_網榜.pdf PDF",
+      "SKIP（非 116 碩士班考試）https://www.aca.ntu.edu.tw/WebUPD/aca/A02/臺灣大學2026DM1.pdf （直接連結）",
+      "SKIP（非 116 碩士班考試）https://www.aca.ntu.edu.tw/WebUPD/aca/A02/放榜用-115遞補錄取電子榜單(碩招).pdf （直接連結）",
+      "KEEP ntu-1.txt https://www.aca.ntu.edu.tw/WebUPD/aca/A02/115學年度碩士班招生名額流用異動一覽表0401.pdf （直接連結） (2 頁)",
+      "SKIP（非 116 碩士班考試）https://www.aca.ntu.edu.tw/WebUPD/aca/A02/放榜用-115第2梯次放榜電子榜單修正.pdf （直接連結）",
+      "SKIP（非 116 碩士班考試）https://www.aca.ntu.edu.tw/WebUPD/aca/A02/115學年度碩士班招生名額流用異動一覽表(至0316).pdf （直接連結）",
+      "SKIP（非 116 碩士班考試）https://www.aca.ntu.edu.tw/WebUPD/aca/A02/放榜用-115第1梯次放榜電子榜單.pdf （直接連結）",
+      "SKIP（非 116 碩士班考試）https://www.aca.ntu.edu.tw/WebUPD/aca/A02/115碩士班招生符合口試資格名單.pdf （直接連結）",
+      "SKIP（非 116 碩士班考試）https://www.aca.ntu.edu.tw/WebUPD/aca/A02/115學年度碩士班招生名額流用異動一覽表.pdf （直接連結）",
+      "SKIP（非 116 碩士班考試）https://www.aca.ntu.edu.tw/WebUPD/aca/A02/國立臺灣大學114學年度碩士班招生備取生遞補錄取名單.pdf （直接連結）",
+      "SKIP（非 116 碩士班考試）https://www.aca.ntu.edu.tw/WebUPD/aca/A02/國立臺灣大學113學年度碩士班招生備取生遞補錄取名單.pdf （直接連結）",
+      "SKIP（非 116 碩士班考試）https://www.aca.ntu.edu.tw/WebUPD/aca/A02/113%E5%AD%B8%EF%A6%8E%EF%A8%81%E7%A2%A9%E5%A3%AB%E7%8F%AD%E6%8B%9B%E7%94%9F%E7%AC%AC2%E6%A2%AF%E6%AC%A1%E6%AD%A3%E3%80%81%E5%82%99%E5%8F%96%E7%94%9F%E6%A6%9C%E5%96%AE_24032214371526574.pdf （直接連結）",
+      "SKIP（非 116 碩士班考試）https://www.aca.ntu.edu.tw/WebUPD/aca/A02/113%E5%AD%B8%EF%A6%8E%EF%A8%81%E7%A2%A9%E5%A3%AB%E7%8F%AD%E6%8B%9B%E7%94%9F%E7%AC%AC1%E6%A2%AF%E6%AC%A1%E6%AD%A3%E3%80%81%E5%82%99%E5%8F%96%E7%94%9F%E6%A6%9C%E5%96%AE_24030809464379132.pdf （直接連結）",
+      "SKIP（非 116 碩士班考試）https://www.aca.ntu.edu.tw/WebUPD/aca/A02/國立臺灣大學112學年度碩士班招生備取生遞補錄取名單.pdf （直接連結）",
+      "SKIP（非 116 碩士班考試）https://www.aca.ntu.edu.tw/WebUPD/aca/A02/112碩士班招生第2梯次放榜正、備取生名單.pdf （直接連結）",
+      "SKIP（非 116 碩士班考試）https://www.aca.ntu.edu.tw/WebUPD/aca/A02/112碩士班招生第1梯次放榜正、備取生名單.pdf （直接連結）",
+      "SKIP（非 116 碩士班考試）https://www.aca.ntu.edu.tw/WebUPD/aca/A02/111碩士班招生遞補錄取電子榜單.pdf （直接連結）"
+    ]
+  },
+  "nthu": {
+    "kept": [
+      [
+        "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf",
+        "nthu-1.txt"
+      ]
+    ],
+    "pages_visited": 0,
+    "candidates": 1,
+    "log": [
+      "KEEP nthu-1.txt https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf （已知網址） (85 頁)"
+    ]
+  },
+  "nycu": {
+    "kept": [],
+    "pages_visited": 9,
+    "candidates": 0,
+    "log": [
+      "BLOCKED https://emba.nycu.edu.tw/"
+    ]
+  },
+  "ncku": {
+    "kept": [],
+    "pages_visited": 1,
+    "candidates": 0,
+    "log": []
+  },
+  "ncu": {
+    "kept": [
+      [
+        "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf",
+        "ncu-1.txt"
+      ]
+    ],
+    "pages_visited": 0,
+    "candidates": 1,
+    "log": [
+      "KEEP ncu-1.txt https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf （已知網址） (89 頁)"
+    ]
+  },
+  "nchu": {
+    "kept": [
+      [
+        "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_EnterData.pdf",
+        "nchu-1.txt"
+      ],
+      [
+        "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_PAPER1031.pdf",
+        "nchu-2.txt"
+      ],
+      [
+        "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_Schedule.pdf",
+        "nchu-3.txt"
+      ],
+      [
+        "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_13.pdf",
+        "nchu-4.txt"
+      ],
+      [
+        "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_form1.pdf",
+        "nchu-5.txt"
+      ],
+      [
+        "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_form2.pdf",
+        "nchu-6.txt"
+      ],
+      [
+        "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_form3.pdf",
+        "nchu-7.txt"
+      ],
+      [
+        "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_form4.pdf",
+        "nchu-8.txt"
+      ],
+      [
+        "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_form5.pdf",
+        "nchu-9.txt"
+      ],
+      [
+        "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_form6.pdf",
+        "nchu-10.txt"
+      ],
+      [
+        "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_Words.pdf",
+        "nchu-11.txt"
+      ],
+      [
+        "http://recruit.nchu.edu.tw/grade-exam/master/116/116M_EnterData.pdf",
+        "nchu-12.txt"
+      ]
+    ],
+    "pages_visited": 31,
+    "candidates": 32,
+    "log": [
+      "BLOCKED https://mewtwo.nchu.edu.tw/enroll/recut_login",
+      "BLOCKED https://mewtwo.nchu.edu.tw/enroll/recut_login?p_career=Q",
+      "PDF FAIL https://recruit.nchu.edu.tw/grade-exam/master/116/116M_PAPER.pdf FetchError: HTTP 404",
+      "KEEP nchu-1.txt https://recruit.nchu.edu.tw/grade-exam/master/116/116M_EnterData.pdf 報名人數查詢 (4 頁)",
+      "SKIP（非 116 碩士班考試）https://recruit.nchu.edu.tw/grade-exam/master/116/116M_Appendix4.pdf 碩士班獎助學金摘要",
+      "KEEP nchu-2.txt https://recruit.nchu.edu.tw/grade-exam/master/116/116M_PAPER1031.pdf 招生簡章下載 (77 頁)",
+      "KEEP nchu-3.txt https://recruit.nchu.edu.tw/grade-exam/master/116/116M_Schedule.pdf 重要日程表 (1 頁)",
+      "SKIP（非 116 碩士班考試）https://recruit.nchu.edu.tw/grade-exam/master/116/116M_Procedures.pdf 網路報名流程",
+      "KEEP nchu-4.txt https://recruit.nchu.edu.tw/grade-exam/master/116/116M_13.pdf 筆試時間表 (3 頁)",
+      "SKIP（非 116 碩士班考試）https://recruit.nchu.edu.tw/grade-exam/master/116/116M_Appendix2.pdf 入學大學同等學力認定標準(摘要)",
+      "SKIP（非 116 碩士班考試）https://recruit.nchu.edu.tw/grade-exam/master/116/116M_Appendix4.pdf 各系所碩士班研究生獎助學金一覽表",
+      "KEEP nchu-5.txt https://recruit.nchu.edu.tw/grade-exam/master/116/116M_form1.pdf pdf檔 (1 頁)",
+      "KEEP nchu-6.txt https://recruit.nchu.edu.tw/grade-exam/master/116/116M_form2.pdf pdf檔 (1 頁)",
+      "KEEP nchu-7.txt https://recruit.nchu.edu.tw/grade-exam/master/116/116M_form3.pdf pdf檔 (1 頁)",
+      "KEEP nchu-8.txt https://recruit.nchu.edu.tw/grade-exam/master/116/116M_form4.pdf pdf檔 (1 頁)",
+      "KEEP nchu-9.txt https://recruit.nchu.edu.tw/grade-exam/master/116/116M_form5.pdf pdf檔 (1 頁)",
+      "KEEP nchu-10.txt https://recruit.nchu.edu.tw/grade-exam/master/116/116M_form6.pdf pdf檔 (2 頁)",
+      "KEEP nchu-11.txt https://recruit.nchu.edu.tw/grade-exam/master/116/116M_Words.pdf pdf檔 (1 頁)",
+      "SKIP（非 116 碩士班考試）https://recruit.nchu.edu.tw/college-exam/special/116/116special_EnterData.pdf 報名人數查詢",
+      "SKIP（非 116 碩士班考試）https://recruit.nchu.edu.tw/college-exam/special/116/116special_PAPER.pdf 招生簡章下載",
+      "SKIP（非 116 碩士班考試）https://recruit.nchu.edu.tw/college-exam/special/116/116special_Schedule.pdf 重要日程表",
+      "SKIP（非 116 碩士班考試）https://recruit.nchu.edu.tw/college-exam/special/116/116special_Procedures.pdf 網路報名流程",
+      "SKIP（非 116 碩士班考試）https://recruit.nchu.edu.tw/college-exam/special/116/116special_Appendix1.pdf 入學大學同等學力認定標準(摘錄)",
+      "SKIP（非 116 碩士班考試）https://recruit.nchu.edu.tw/college-exam/special/116/116special_Appendix2.pdf 高級中等教育階段依「學校型態實驗教育實施條例」、「公立高級中等以下學校委託私人辦理實驗教育條例」辦理實驗教育學校名冊",
+      "SKIP（非 116 碩士班考試）https://recruit.nchu.edu.tw/college-exam/special/116/116special_Appendix2-1019.pdf 實驗教育學校新增/刪除後最新清冊",
+      "SKIP（非 116 碩士班考試）https://recruit.nchu.edu.tw/college-exam/special/116/116special_Form1.pdf pdf檔",
+      "SKIP（非 116 碩士班考試）https://recruit.nchu.edu.tw/college-exam/special/116/116special_Form2.pdf pdf檔",
+      "SKIP（非 116 碩士班考試）https://recruit.nchu.edu.tw/college-exam/special/116/116special_Form3.pdf pdf檔",
+      "SKIP（非 116 碩士班考試）https://recruit.nchu.edu.tw/college-exam/special/116/116special_Form4.pdf pdf檔",
+      "SKIP（非 116 碩士班考試）https://recruit.nchu.edu.tw/college-exam/special/116/116special_Words.pdf pdf檔",
+      "SKIP（非 116 碩士班考試）https://recruit.nchu.edu.tw/college-exam/special/116/116special_EnterData.pdf https://recruit.nchu.edu.tw/college-exam/special/116/116special_EnterData.pdf",
+      "KEEP nchu-12.txt http://recruit.nchu.edu.tw/grade-exam/master/116/116M_EnterData.pdf 報名人數查詢 (4 頁)"
+    ]
+  },
+  "ccu": {
+    "kept": [],
+    "pages_visited": 3,
+    "candidates": 13,
+    "log": [
+      "SKIP（非 116 碩士班考試）https://exams.ccu.edu.tw/var/file/32/1032/img/1149/signup_no_us116.pdf 原頁面開啟",
+      "SKIP（非 116 碩士班考試）https://exams.ccu.edu.tw/var/file/32/1032/img/1165/116schedule.pdf 各項招生考試預定時程表.pdf",
+      "SKIP（非 116 碩士班考試）https://exams.ccu.edu.tw/var/file/32/1032/img/1165/PIMS_1150923.pdf 個資項目彙整.pdf(另開新視窗)",
+      "SKIP（非 116 碩士班考試）https://exams.ccu.edu.tw/var/file/32/1032/img/1165/cppd.pdf 考生個人資料蒐集、處理及利用告知事項.pdf(另開新視窗)",
+      "SKIP（非 116 碩士班考試）https://exams.ccu.edu.tw/var/file/32/1032/img/1163/regulations_1150506.pdf 國立中正大學招生規定.pdf(另開新視窗)",
+      "SKIP（非 116 碩士班考試）https://exams.ccu.edu.tw/var/file/32/1032/img/1163/regulations_1050301en.pdf National Chung Cheng University Regulations on Enrollment of Bachelor, Master, and Doctoral Program Students.pdf(另開新視窗)",
+      "SKIP（非 116 碩士班考試）https://exams.ccu.edu.tw/var/file/32/1032/img/1163/Transgress_1150527.pdf 國立中正大學入學考試試場規範及違規處理要點.pdf(另開新視窗)",
+      "SKIP（非 116 碩士班考試）https://exams.ccu.edu.tw/var/file/32/1032/img/1163/EquivalentAdmRule_1110125.pdf 入學大學同等學力認定標準.pdf(另開新視窗)",
+      "SKIP（非 116 碩士班考試）https://exams.ccu.edu.tw/var/file/32/1032/img/1163/ForeignAdmRule_1030805.pdf 大學辦理國外學歷採認辦法.pdf(另開新視窗)",
+      "SKIP（非 116 碩士班考試）https://exams.ccu.edu.tw/var/file/32/1032/img/1163/HK-MacaoAdmRule_1080201.pdf 香港澳門學歷檢覈及採認辦法.pdf(另開新視窗)",
+      "SKIP（非 116 碩士班考試）https://exams.ccu.edu.tw/var/file/32/1032/img/1163/ChinaAdmRule_1110616.pdf 大陸地區學歷採認辦法.pdf(另開新視窗)",
+      "SKIP（非 116 碩士班考試）https://exams.ccu.edu.tw/var/file/32/1032/img/1163/SportEnter_1110127.pdf 中等以上學校運動成績優良學生升學輔導辦法.pdf(另開新視窗)",
+      "SKIP（非 116 碩士班考試）https://exams.ccu.edu.tw/var/file/32/1032/img/1163/Veteran_1071113.pdf 退伍軍人報考高級中等以上學校優待辦法.pdf(另開新視窗)"
+    ]
+  },
+  "nsysu": {
+    "kept": [
+      [
+        "https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_master/TXpNME1URXhObVZzWlY5aWNtbGxabDloWTJGZmJXRnpkR1Z5TWpBeU5qRXhNakE9.pdf",
+        "nsysu-1.txt"
+      ]
+    ],
+    "pages_visited": 0,
+    "candidates": 1,
+    "log": [
+      "KEEP nsysu-1.txt https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_master/TXpNME1URXhObVZzWlY5aWNtbGxabDloWTJGZmJXRnpkR1Z5TWpBeU5qRXhNakE9.pdf （已知網址） (137 頁)"
+    ]
+  },
+  "ntust": {
+    "kept": [],
+    "pages_visited": 1,
+    "candidates": 0,
+    "log": []
+  }
+}
