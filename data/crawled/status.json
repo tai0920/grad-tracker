@@ -1,4 +1,290 @@
 {
-  "last_run": null,
-  "sources": {}
+  "last_run": {
+    "started_at": "2026-12-21T18:39:11+08:00",
+    "finished_at": "2026-12-21T18:45:48+08:00",
+    "trigger": "workflow_dispatch",
+    "scheduled_for": null,
+    "delay_minutes": null,
+    "github_run_url": "https://github.com/tai0920/grad-tracker/actions/runs/50782187464",
+    "sources_total": 25,
+    "sources_ok": 22,
+    "sources_failed": 3,
+    "new": 73,
+    "modified": 2,
+    "facts": 11
+  },
+  "sources": {
+    "ntu-exam": {
+      "last_success_at": null,
+      "consecutive_failures": 1,
+      "status": "failed",
+      "last_attempt_at": "2026-12-21T18:39:11+08:00",
+      "url": "https://exam.aca.ntu.edu.tw/",
+      "school_id": "ntu",
+      "name": "台大 招生資訊（exam.aca）",
+      "last_error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）"
+    },
+    "ntu-aca": {
+      "last_success_at": "2026-12-21T18:39:29+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:39:12+08:00",
+      "url": "https://www.aca.ntu.edu.tw/",
+      "school_id": "ntu",
+      "name": "台大 教務處",
+      "last_error": null,
+      "items_found": 19
+    },
+    "nthu-adms": {
+      "last_success_at": "2026-12-21T18:39:57+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:39:29+08:00",
+      "url": "https://adms.site.nthu.edu.tw/",
+      "school_id": "nthu",
+      "name": "清大 招生策略中心",
+      "last_error": null,
+      "items_found": 2
+    },
+    "nycu-exam": {
+      "last_success_at": "2026-12-21T18:41:00+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:39:57+08:00",
+      "url": "https://exam.nycu.edu.tw/",
+      "school_id": "nycu",
+      "name": "陽明交大 招生資訊網",
+      "last_error": null,
+      "items_found": 16
+    },
+    "ncku-adms": {
+      "last_success_at": "2026-12-21T18:41:04+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:41:00+08:00",
+      "url": "https://adms-acad.ncku.edu.tw/",
+      "school_id": "ncku",
+      "name": "成大 招生資訊網",
+      "last_error": null,
+      "items_found": 1
+    },
+    "ncu-admission": {
+      "last_success_at": null,
+      "consecutive_failures": 1,
+      "status": "failed",
+      "last_attempt_at": "2026-12-21T18:41:04+08:00",
+      "url": "https://admission.ncu.edu.tw/",
+      "school_id": "ncu",
+      "name": "中央 招生資訊網",
+      "last_error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）"
+    },
+    "nchu-recruit": {
+      "last_success_at": "2026-12-21T18:42:52+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:41:06+08:00",
+      "url": "https://recruit.nchu.edu.tw/",
+      "school_id": "nchu",
+      "name": "中興 招生資訊網",
+      "last_error": null,
+      "items_found": 8
+    },
+    "ccu-exams": {
+      "last_success_at": "2026-12-21T18:43:09+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:42:52+08:00",
+      "url": "https://exams.ccu.edu.tw/",
+      "school_id": "ccu",
+      "name": "中正 招生組",
+      "last_error": null,
+      "items_found": 6
+    },
+    "nsysu-exam": {
+      "last_success_at": null,
+      "consecutive_failures": 1,
+      "status": "failed",
+      "last_attempt_at": "2026-12-21T18:43:09+08:00",
+      "url": "https://exam-acad.nsysu.edu.tw/",
+      "school_id": "nsysu",
+      "name": "中山 招生考試",
+      "last_error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）"
+    },
+    "ntust-admission": {
+      "last_success_at": "2026-12-21T18:43:19+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:43:11+08:00",
+      "url": "https://www.admission.ntust.edu.tw/",
+      "school_id": "ntust",
+      "name": "台科 入學資訊網",
+      "last_error": null,
+      "items_found": 3
+    },
+    "nthu-brochure-116": {
+      "last_success_at": "2026-12-21T18:43:25+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:43:19+08:00",
+      "url": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf",
+      "school_id": "nthu",
+      "name": "清大 116 碩士班考試簡章",
+      "last_error": null,
+      "items_found": 1
+    },
+    "ncu-brochure-116": {
+      "last_success_at": "2026-12-21T18:43:27+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:43:25+08:00",
+      "url": "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf",
+      "school_id": "ncu",
+      "name": "中央 116 碩士班考試簡章",
+      "last_error": null,
+      "items_found": 1
+    },
+    "nsysu-brochure-116": {
+      "last_success_at": "2026-12-21T18:43:36+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:43:27+08:00",
+      "url": "https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_master/TXpNME1URXhObVZzWlY5aWNtbGxabDloWTJGZmJXRnpkR1Z5TWpBeU5qRXhNakE9.pdf",
+      "school_id": "nsysu",
+      "name": "中山 116 碩士班考試簡章",
+      "last_error": null,
+      "items_found": 1
+    },
+    "ntu-esoe": {
+      "last_success_at": "2026-12-21T18:43:37+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:43:36+08:00",
+      "url": "https://homepage.ntu.edu.tw/~ntuesoe/tw/",
+      "school_id": "ntu",
+      "name": "台大 工科海洋系",
+      "last_error": null,
+      "items_found": 0
+    },
+    "nthu-ieem": {
+      "last_success_at": "2026-12-21T18:43:38+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:43:37+08:00",
+      "url": "https://ieem.site.nthu.edu.tw/",
+      "school_id": "nthu",
+      "name": "清大 工工系",
+      "last_error": null,
+      "items_found": 0
+    },
+    "nthu-pme": {
+      "last_success_at": "2026-12-21T18:43:40+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:43:38+08:00",
+      "url": "https://pme.site.nthu.edu.tw/",
+      "school_id": "nthu",
+      "name": "清大 動機系",
+      "last_error": null,
+      "items_found": 0
+    },
+    "nthu-ilst": {
+      "last_success_at": "2026-12-21T18:43:42+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:43:40+08:00",
+      "url": "https://ilst.site.nthu.edu.tw/",
+      "school_id": "nthu",
+      "name": "清大 學科所",
+      "last_error": null,
+      "items_found": 0
+    },
+    "nycu-edu": {
+      "last_success_at": "2026-12-21T18:45:14+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:43:42+08:00",
+      "url": "https://education.nycu.edu.tw/category/announcement/admission/",
+      "school_id": "nycu",
+      "name": "陽明交大 教育所 招生訊息",
+      "last_error": null,
+      "items_found": 10
+    },
+    "nycu-robotics": {
+      "last_success_at": "2026-12-21T18:45:18+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:45:14+08:00",
+      "url": "https://robotics.nycu.edu.tw/",
+      "school_id": "nycu",
+      "name": "陽明交大 機器人學程",
+      "last_error": null,
+      "items_found": 1
+    },
+    "ncku-hyd": {
+      "last_success_at": "2026-12-21T18:45:35+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:45:18+08:00",
+      "url": "https://web.hyd.ncku.edu.tw/",
+      "school_id": "ncku",
+      "name": "成大 水利系",
+      "last_error": null,
+      "items_found": 4
+    },
+    "ncu-lst": {
+      "last_success_at": "2026-12-21T18:45:37+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:45:35+08:00",
+      "url": "https://www.lst.ncu.edu.tw/",
+      "school_id": "ncu",
+      "name": "中央 網學所",
+      "last_error": null,
+      "items_found": 0
+    },
+    "nchu-mis": {
+      "last_success_at": "2026-12-21T18:45:42+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:45:37+08:00",
+      "url": "http://mis.nchu.edu.tw/",
+      "school_id": "nchu",
+      "name": "中興 資管系",
+      "last_error": null,
+      "items_found": 1
+    },
+    "nchu-bime": {
+      "last_success_at": "2026-12-21T18:45:43+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:45:42+08:00",
+      "url": "https://bimewww.nchu.edu.tw/",
+      "school_id": "nchu",
+      "name": "中興 生機系",
+      "last_error": null,
+      "items_found": 0
+    },
+    "nchu-dsic": {
+      "last_success_at": "2026-12-21T18:45:46+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:45:43+08:00",
+      "url": "http://datascience.nchu.edu.tw/index.php",
+      "school_id": "nchu",
+      "name": "中興 資料科學與資訊計算所",
+      "last_error": null,
+      "items_found": 1
+    },
+    "ntust-innc": {
+      "last_success_at": "2026-12-21T18:45:48+08:00",
+      "consecutive_failures": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T18:45:46+08:00",
+      "url": "https://innc.ntust.edu.tw/",
+      "school_id": "ntust",
+      "name": "台科 產學創新學院（含 AI 跨域所）",
+      "last_error": null,
+      "items_found": 0
+    }
+  }
 }

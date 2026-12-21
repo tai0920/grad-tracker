@@ -1,3 +1,636 @@
 {
-  "events": []
+  "events": [
+    {
+      "type": "new",
+      "source_id": "nchu-dsic",
+      "announcement_id": "72637a56ee889e21",
+      "title": "2026/12/21 116資科所碩士班甄試第1梯次遞補公告1151221",
+      "url": "http://140.120.49.191/upload/news2/2612210946170000002.pdf",
+      "ts": "2026-12-21T18:45:45+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nchu-mis",
+      "announcement_id": "edf971c6f1e8267b",
+      "title": "招生 :資管系碩士班甄試入學116學年度第1梯次遞補公告(115.12.21)",
+      "url": "https://mis.nchu.edu.tw/%e6%8b%9b%e7%94%9f%e8%b3%87%e8%a8%8a/%e6%8b%9b%e7%94%9f-%e8%b3%87%e7%ae%a1%e7%b3%bb%e7%a2%a9%e5%a3%ab%e7%8f%ad%e7%94%84%e8%a9%a6%e5%85%a5%e5%ad%b8116%e5%ad%b8%e5%b9%b4%e5%ba%a6%e7%ac%ac1%e6%a2%af%e6%ac%a1%e9%81%9e%e8%a3%9c%e5%85%ac.html",
+      "ts": "2026-12-21T18:45:39+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ncku-hyd",
+      "announcement_id": "75065284f0b81b44",
+      "title": "恭賀!! 本系碩士班張允豪、丁子晴 2位同學榮獲 ICCEE 2026 Best Student Paper Award",
+      "url": "https://web.hyd.ncku.edu.tw/?p=19245",
+      "ts": "2026-12-21T18:45:24+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ncku-hyd",
+      "announcement_id": "a7c1ac73d5d9bfdf",
+      "title": "115學年度第一學期本系博士班資格考核筆試時間表等有關事項for Ph.D. Students who will take qualification written exam in 115 academic year 1nd semester",
+      "url": "https://web.hyd.ncku.edu.tw/?p=18161",
+      "ts": "2026-12-21T18:45:24+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ncku-hyd",
+      "announcement_id": "901e9c0eb5a8070b",
+      "title": "水利及海洋工程學系116學年度碩士班甄試入學第一階段審查結果、面試時間及其他注意事項",
+      "url": "https://web.hyd.ncku.edu.tw/?p=18793",
+      "ts": "2026-12-21T18:45:24+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ncku-hyd",
+      "announcement_id": "d5e92ab668fed3d3",
+      "title": "115學年度第一學期本系博士班資格考核筆試時間表",
+      "url": "https://web.hyd.ncku.edu.tw/?p=18799",
+      "ts": "2026-12-21T18:45:24+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-robotics",
+      "announcement_id": "95b7816c17f1aafb",
+      "title": "116甄試生正取報到日12/11(五)&報到須知 2026-11-20",
+      "url": "https://robotics.nycu.edu.tw/tw/news/show.php?num=124",
+      "ts": "2026-12-21T18:45:15+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-edu",
+      "announcement_id": "c59bf17fe8ea772b",
+      "title": "116學年國立陽明交通大學教育研究所碩士班、博士班甄試入學口試時間公告",
+      "url": "https://education.nycu.edu.tw/116%e5%ad%b8%e5%b9%b4%e5%9c%8b%e7%ab%8b%e9%99%bd%e6%98%8e%e4%ba%a4%e9%80%9a%e5%a4%a7%e5%ad%b8%e6%95%99%e8%82%b2%e7%a0%94%e7%a9%b6%e6%89%80%e7%a2%a9%e5%a3%ab%e7%8f%ad%e3%80%81%e5%8d%9a%e5%a3%ab/",
+      "ts": "2026-12-21T18:43:52+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-edu",
+      "announcement_id": "562468e4d1601846",
+      "title": "114學年度教育研究所碩博班甄試入學招生訊息(113.10.8-10.14開放報名)",
+      "url": "https://education.nycu.edu.tw/114%e5%ad%b8%e5%b9%b4%e5%ba%a6%e6%95%99%e8%82%b2%e7%a0%94%e7%a9%b6%e6%89%80%e7%94%84%e8%a9%a6%e5%85%a5%e5%ad%b8113-10-8-10-14%e5%a0%b1%e5%90%8d/",
+      "ts": "2026-12-21T18:43:52+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-edu",
+      "announcement_id": "a663aaeffbe5aed4",
+      "title": "114學年國立陽明交通大學教育研究所碩博士班入學口試時間公告",
+      "url": "https://education.nycu.edu.tw/114%e5%ad%b8%e5%b9%b4%e5%9c%8b%e7%ab%8b%e9%99%bd%e6%98%8e%e4%ba%a4%e9%80%9a%e5%a4%a7%e5%ad%b8%e6%95%99%e8%82%b2%e7%a0%94%e7%a9%b6%e6%89%80%e7%a2%a9%e5%8d%9a%e5%a3%ab%e7%8f%ad%e5%85%a5%e5%ad%b8/",
+      "ts": "2026-12-21T18:43:52+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-edu",
+      "announcement_id": "278aad3a0b55dba9",
+      "title": "114學年度教育研究所碩、博士班甄試入學正取生報到注意事項",
+      "url": "https://education.nycu.edu.tw/114%e5%ad%b8%e5%b9%b4%e5%ba%a6%e6%95%99%e8%82%b2%e7%a0%94%e7%a9%b6%e6%89%80%e7%a2%a9%e3%80%81%e5%8d%9a%e5%a3%ab%e7%8f%ad%e7%94%84%e8%a9%a6%e5%85%a5%e5%ad%b8%e6%ad%a3%e5%8f%96%e7%94%9f%e5%a0%b1/",
+      "ts": "2026-12-21T18:43:52+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-edu",
+      "announcement_id": "d693d8057dcc6d9a",
+      "title": "114學年國立陽明交通大學教育研究所碩士班考試入學口試時間公告",
+      "url": "https://education.nycu.edu.tw/114%e5%ad%b8%e5%b9%b4%e5%9c%8b%e7%ab%8b%e9%99%bd%e6%98%8e%e4%ba%a4%e9%80%9a%e5%a4%a7%e5%ad%b8%e6%95%99%e8%82%b2%e7%a0%94%e7%a9%b6%e6%89%80%e7%a2%a9%e5%a3%ab%e7%8f%ad%e8%80%83%e8%a9%a6%e5%85%a5/",
+      "ts": "2026-12-21T18:43:52+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-edu",
+      "announcement_id": "ccbc8fe003430f0f",
+      "title": "114學年度教育研究所碩士班考試入學正取生報到注意事項",
+      "url": "https://education.nycu.edu.tw/114%e5%ad%b8%e5%b9%b4%e5%ba%a6%e6%95%99%e8%82%b2%e7%a0%94%e7%a9%b6%e6%89%80%e7%a2%a9%e5%a3%ab%e7%8f%ad%e8%80%83%e8%a9%a6%e5%85%a5%e5%ad%b8%e6%ad%a3%e5%8f%96%e7%94%9f%e5%a0%b1%e5%88%b0%e6%b3%a8/",
+      "ts": "2026-12-21T18:43:52+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-edu",
+      "announcement_id": "9b7052a64f8a90a0",
+      "title": "114學年博士班考試入學口試時間公告",
+      "url": "https://education.nycu.edu.tw/114%e5%ad%b8%e5%b9%b4%e5%8d%9a%e5%a3%ab%e7%8f%ad%e8%80%83%e8%a9%a6%e5%85%a5%e5%ad%b8%e5%8f%a3%e8%a9%a6%e6%99%82%e9%96%93%e5%85%ac%e5%91%8a/",
+      "ts": "2026-12-21T18:43:52+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-edu",
+      "announcement_id": "4f1ffd9efde55b97",
+      "title": "115學年國立陽明交通大學教育研究所碩士班考試入學口試時間公告",
+      "url": "https://education.nycu.edu.tw/115%e5%ad%b8%e5%b9%b4%e5%9c%8b%e7%ab%8b%e9%99%bd%e6%98%8e%e4%ba%a4%e9%80%9a%e5%a4%a7%e5%ad%b8%e6%95%99%e8%82%b2%e7%a0%94%e7%a9%b6%e6%89%80%e7%a2%a9%e5%a3%ab%e7%8f%ad%e8%80%83%e8%a9%a6%e5%85%a5/",
+      "ts": "2026-12-21T18:43:52+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-edu",
+      "announcement_id": "399b152f96575088",
+      "title": "115學年度教育研究所碩士班考試入學正取生報到注意事項",
+      "url": "https://education.nycu.edu.tw/115%e5%ad%b8%e5%b9%b4%e5%ba%a6%e6%95%99%e8%82%b2%e7%a0%94%e7%a9%b6%e6%89%80%e7%a2%a9%e5%a3%ab%e7%8f%ad%e8%80%83%e8%a9%a6%e5%85%a5%e5%ad%b8%e6%ad%a3%e5%8f%96%e7%94%9f%e5%a0%b1%e5%88%b0%e6%b3%a8/",
+      "ts": "2026-12-21T18:43:52+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-edu",
+      "announcement_id": "90e40e625e167402",
+      "title": "116學年度教育研究所碩、博士甄試入學正取生報到注意事項",
+      "url": "https://education.nycu.edu.tw/116%e5%ad%b8%e5%b9%b4%e5%ba%a6%e6%95%99%e8%82%b2%e7%a0%94%e7%a9%b6%e6%89%80%e7%a2%a9%e5%a3%ab%e7%8f%ad%e8%80%83%e8%a9%a6%e5%85%a5%e5%ad%b8%e6%ad%a3%e5%8f%96%e7%94%9f%e5%a0%b1%e5%88%b0%e6%b3%a8/",
+      "ts": "2026-12-21T18:43:52+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nsysu-brochure-116",
+      "announcement_id": "67240b89f3e4605b",
+      "title": "中山 116 碩士班考試簡章",
+      "url": "https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_master/TXpNME1URXhObVZzWlY5aWNtbGxabDloWTJGZmJXRnpkR1Z5TWpBeU5qRXhNakE9.pdf",
+      "ts": "2026-12-21T18:43:36+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ncu-brochure-116",
+      "announcement_id": "ef0402c7a1fcf122",
+      "title": "中央 116 碩士班考試簡章",
+      "url": "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf",
+      "ts": "2026-12-21T18:43:27+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nthu-brochure-116",
+      "announcement_id": "9dbc94685b9f80e0",
+      "title": "清大 116 碩士班考試簡章",
+      "url": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf",
+      "ts": "2026-12-21T18:43:25+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntust-admission",
+      "announcement_id": "ce2b52525794f5f3",
+      "title": "教務處研教組",
+      "url": "https://academic.ntust.edu.tw/p/412-1048-8722.php?Lang=zh-tw",
+      "ts": "2026-12-21T18:43:12+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntust-admission",
+      "announcement_id": "8dc46543d40d7609",
+      "title": "教務處選才專案辦公室",
+      "url": "https://academic.ntust.edu.tw/p/412-1048-8219.php?Lang=zh-tw",
+      "ts": "2026-12-21T18:43:12+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntust-admission",
+      "announcement_id": "7962feafa3752e77",
+      "title": "教務處註冊組",
+      "url": "https://academic.ntust.edu.tw/p/412-1048-8724.php?Lang=zh-tw",
+      "ts": "2026-12-21T18:43:12+08:00"
+    },
+    {
+      "type": "source_failed",
+      "source_id": "nsysu-exam",
+      "error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）",
+      "ts": "2026-12-21T18:43:11+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ccu-exams",
+      "announcement_id": "bcba952654a025d1",
+      "title": "考生個人資料蒐集、處理及利用告知事項.pdf(另開新視窗)",
+      "url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1165/cppd.pdf",
+      "ts": "2026-12-21T18:42:54+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ccu-exams",
+      "announcement_id": "3fc892433b2d8f71",
+      "title": "隱私權聲明.pdf(另開新視窗)",
+      "url": "https://www.ccu.edu.tw/p/403-1000-3232.php",
+      "ts": "2026-12-21T18:42:54+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ccu-exams",
+      "announcement_id": "a5d9ca013e2175bf",
+      "title": "個資項目彙整.pdf(另開新視窗)",
+      "url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1165/PIMS_1150923.pdf",
+      "ts": "2026-12-21T18:42:54+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ccu-exams",
+      "announcement_id": "f3dacc9305cf4a3e",
+      "title": "國立中正大學首頁(另開新視窗)",
+      "url": "https://www.ccu.edu.tw/",
+      "ts": "2026-12-21T18:42:54+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ccu-exams",
+      "announcement_id": "1255211e34ddc856",
+      "title": "各項招生考試預定時程表.pdf",
+      "url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1165/116schedule.pdf",
+      "ts": "2026-12-21T18:42:54+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ccu-exams",
+      "announcement_id": "034c8d708a2d5ba1",
+      "title": "國立中正大學招生資訊",
+      "url": "https://exams.ccu.edu.tw/?Lang=zh-tw",
+      "ts": "2026-12-21T18:42:54+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nchu-recruit",
+      "announcement_id": "e6053202805b79ac",
+      "title": "碩士班考試(一般入學)(另開新視窗)",
+      "url": "https://recruit.nchu.edu.tw/grade-exam/master/index-master.aspx?examc=B",
+      "ts": "2026-12-21T18:41:22+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nchu-recruit",
+      "announcement_id": "9fdb5a3c7d503442",
+      "title": "碩士班、博士班甄試(另開新視窗)",
+      "url": "https://recruit.nchu.edu.tw/grade-exam/sele/index-sele.aspx?examc=A",
+      "ts": "2026-12-21T18:41:22+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nchu-recruit",
+      "announcement_id": "c9da035917dbbc82",
+      "title": "進修學士班招生(另開新視窗)",
+      "url": "https://mewtwo.nchu.edu.tw/enroll/indexpage",
+      "ts": "2026-12-21T18:41:22+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nchu-recruit",
+      "announcement_id": "290026e962f97d77",
+      "title": "轉學(寒假)甄試(含進修學士班)(另開新視窗)",
+      "url": "https://recruit.nchu.edu.tw/college-exam/ts/index-ts.aspx?examc=W",
+      "ts": "2026-12-21T18:41:22+08:00"
+    },
+    {
+      "type": "modified",
+      "source_id": "nchu-recruit",
+      "announcement_id": "c6af4b549b3d9738",
+      "title": "入學招生管道",
+      "url": "https://recruit.nchu.edu.tw/index.aspx",
+      "changes": [
+        {
+          "field": "title",
+          "old": "招生資訊網首頁",
+          "new": "入學招生管道"
+        }
+      ],
+      "ts": "2026-12-21T18:41:22+08:00"
+    },
+    {
+      "type": "modified",
+      "source_id": "nchu-recruit",
+      "announcement_id": "c6af4b549b3d9738",
+      "title": "招生資訊網首頁",
+      "url": "https://recruit.nchu.edu.tw/index.aspx",
+      "changes": [
+        {
+          "field": "title",
+          "old": "各項入學招生管道 & 最新消息",
+          "new": "招生資訊網首頁"
+        }
+      ],
+      "ts": "2026-12-21T18:41:22+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nchu-recruit",
+      "announcement_id": "c6af4b549b3d9738",
+      "title": "各項入學招生管道 & 最新消息",
+      "url": "https://recruit.nchu.edu.tw/index.aspx",
+      "ts": "2026-12-21T18:41:22+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nchu-recruit",
+      "announcement_id": "7e7d6540f920b785",
+      "title": "招生暨資訊組首頁",
+      "url": "http://www.oaa.nchu.edu.tw/zh-tw/recruit",
+      "ts": "2026-12-21T18:41:22+08:00"
+    },
+    {
+      "type": "source_failed",
+      "source_id": "ncu-admission",
+      "error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）",
+      "ts": "2026-12-21T18:41:06+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ncku-adms",
+      "announcement_id": "cf41db0916e2aa18",
+      "title": "國外大學醫牙中醫甄試專區",
+      "url": "https://adms-acad.ncku.edu.tw/p/412-1044-30648.php?Lang=zh-tw",
+      "ts": "2026-12-21T18:41:01+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-exam",
+      "announcement_id": "7828b6fa4303f169",
+      "title": "海外聯合招生委員會",
+      "url": "https://cmn-hant.overseas.ncnu.edu.tw/",
+      "ts": "2026-12-21T18:39:59+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-exam",
+      "announcement_id": "d11c0775feee3727",
+      "title": "大學甄選入學委員會",
+      "url": "https://www.cac.edu.tw/",
+      "ts": "2026-12-21T18:39:59+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-exam",
+      "announcement_id": "76bf1561b09e3f95",
+      "title": "大學招生委員會聯合會",
+      "url": "https://www.jbcrc.edu.tw/",
+      "ts": "2026-12-21T18:39:59+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-exam",
+      "announcement_id": "7b682ba23e90eb18",
+      "title": "了解更多 →",
+      "url": "https://exam.nycu.edu.tw/dr/113/%E5%8D%9A%E5%A3%AB%E7%94%9F%E7%8D%8E%E5%AD%B8%E9%87%91.pdf",
+      "ts": "2026-12-21T18:39:59+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-exam",
+      "announcement_id": "ecec124aefe3782f",
+      "title": "學系博覽網站",
+      "url": "https://deptexpo.aa.nycu.edu.tw/",
+      "ts": "2026-12-21T18:39:59+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-exam",
+      "announcement_id": "73447cdd9fc852d4",
+      "title": "International Students",
+      "url": "https://exam.nycu.edu.tw/en.html",
+      "ts": "2026-12-21T18:39:59+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-exam",
+      "announcement_id": "ce45b51c7277a23a",
+      "title": "僑生—學士班單獨招生",
+      "url": "https://exam.nycu.edu.tw/ovs-std.html",
+      "ts": "2026-12-21T18:39:59+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-exam",
+      "announcement_id": "1d7da3c7fb970f91",
+      "title": "僑生—海外聯招會",
+      "url": "https://exam.nycu.edu.tw/ovs-inf.html",
+      "ts": "2026-12-21T18:39:59+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-exam",
+      "announcement_id": "5e3f6593196307ff",
+      "title": "台聯大系統碩士班",
+      "url": "https://exam.nycu.edu.tw/ma-ust.html",
+      "ts": "2026-12-21T18:39:59+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-exam",
+      "announcement_id": "88ddf4ae554334e9",
+      "title": "護理學系學士二年制在職專班",
+      "url": "https://exam.nycu.edu.tw/std-con.html",
+      "ts": "2026-12-21T18:39:59+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-exam",
+      "announcement_id": "103c6d70e36364ea",
+      "title": "系統工程與科技學程 ↗",
+      "url": "https://setp.web.nycu.edu.tw/",
+      "ts": "2026-12-21T18:39:59+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-exam",
+      "announcement_id": "b87b2335f8aafd18",
+      "title": "電子與光子學程",
+      "url": "https://exam.nycu.edu.tw/std-steam.html",
+      "ts": "2026-12-21T18:39:59+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-exam",
+      "announcement_id": "a56adc572af13438",
+      "title": "身心障礙甄試",
+      "url": "https://exam.nycu.edu.tw/std-disable.html",
+      "ts": "2026-12-21T18:39:59+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-exam",
+      "announcement_id": "4d1e310ca1428dc8",
+      "title": "轉學生（台聯大聯招）",
+      "url": "https://exam.nycu.edu.tw/std-ustb.html",
+      "ts": "2026-12-21T18:39:59+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-exam",
+      "announcement_id": "94d8354323cc92e1",
+      "title": "報名/報到系統",
+      "url": "https://exam.nycu.edu.tw/sign.html",
+      "ts": "2026-12-21T18:39:59+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nycu-exam",
+      "announcement_id": "5db946a4b8c302be",
+      "title": "NYCU Office of Academic Affairs 國立陽明交通大學 招生資訊",
+      "url": "https://exam.nycu.edu.tw/index.html",
+      "ts": "2026-12-21T18:39:59+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nthu-adms",
+      "announcement_id": "b108b6a13981128e",
+      "title": "(另開新視窗)",
+      "url": "http://www.uac.edu.tw/",
+      "ts": "2026-12-21T18:39:31+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "nthu-adms",
+      "announcement_id": "8e9067664819fd7b",
+      "title": "(另開新視窗)",
+      "url": "http://www.jbcrc.edu.tw/",
+      "ts": "2026-12-21T18:39:31+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntu-aca",
+      "announcement_id": "23a4b2ae4356b640",
+      "title": "2026.11.24 116學年度「碩士班甄試」招生正備取生網路報到系統 研究生教務組",
+      "url": "https://gra108.aca.ntu.edu.tw/regchk/",
+      "ts": "2026-12-21T18:39:14+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntu-aca",
+      "announcement_id": "5d148c14dbf689ff",
+      "title": "2026.11.24 116學年度「博士班甄試」招生正備取生網路報到系統 研究生教務組",
+      "url": "https://portal.aca.ntu.edu.tw/dciall/Dci",
+      "ts": "2026-12-21T18:39:14+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntu-aca",
+      "announcement_id": "2b935ca2518c7748",
+      "title": "2026.11.25 116學年度「管理學院EMBA」招生正備取生網路報到系統 研究生教務組",
+      "url": "https://exam.aca.ntu.edu.tw/ReportDuty/index",
+      "ts": "2026-12-21T18:39:14+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntu-aca",
+      "announcement_id": "25b44348440251ab",
+      "title": "2026.12.01 116學年度「碩士班甄試」招生備取生遞補錄取名單公告 研究生教務組",
+      "url": "https://www.aca.ntu.edu.tw/WebUPD/aca/A02/放榜用-116遞補錄取電子榜單.pdf",
+      "ts": "2026-12-21T18:39:14+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntu-aca",
+      "announcement_id": "ebeba47c179e4e14",
+      "title": "2026.12.02 116學年度「博士班甄試」招生備取生遞補錄取名單公告 研究生教務組",
+      "url": "https://www.aca.ntu.edu.tw/WebUPD/aca/A02/116博甄備取生遞補錄取名單_掛網_需遮罩_26120211443837855.pdf",
+      "ts": "2026-12-21T18:39:14+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntu-aca",
+      "announcement_id": "a46180221a62bd47",
+      "title": "2026.08.04 114-2學期「期末教學意見調查」抽獎 及 早鳥專屬優惠 中獎備取名單暨注意事項 課務組",
+      "url": "https://www.aca.ntu.edu.tw/w/aca/CDNews_26080414515611468",
+      "ts": "2026-12-21T18:39:14+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntu-aca",
+      "announcement_id": "b21bd82e622ee4df",
+      "title": "2026.09.23 教務處 NTU AI-in-Sight｜AI 整合資源網站正式上線 教學發展中心/數位學習中心",
+      "url": "https://www.aca.ntu.edu.tw/w/aca/CTLDxDLLatestNews_26092308474082062",
+      "ts": "2026-12-21T18:39:14+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntu-aca",
+      "announcement_id": "ea81d091dbf414e1",
+      "title": "2026.11.11 教務處機房將於 115/11/14 07:00-09:00 進行網路設備升級作業，升級期間教務處相關網站及服務可能會有短暫無法連線之現象。 資訊組",
+      "url": "https://www.aca.ntu.edu.tw/w/aca/CIMDNews_26111109154559374",
+      "ts": "2026-12-21T18:39:14+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntu-aca",
+      "announcement_id": "05eb68a6f1dd3ac6",
+      "title": "2026.11.19 NTU COOL】11/22（日）08:00–20:00 資安維護停機說明 | Scheduled Security Maintenance and Service Downtime on Sunday, November 22, 08:00–20:00",
+      "url": "https://www.aca.ntu.edu.tw/w/aca/CTLDxDLLatestNews_26111915404631500",
+      "ts": "2026-12-21T18:39:14+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntu-aca",
+      "announcement_id": "8494021d9c95e352",
+      "title": "2026.12.09 115-1學期第2次教務會議資料 秘書室",
+      "url": "https://www.aca.ntu.edu.tw/w/aca/SecretariatNews_26120919130978003",
+      "ts": "2026-12-21T18:39:14+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntu-aca",
+      "announcement_id": "2215cb08c0119908",
+      "title": "嗨教育 - 另開新視窗",
+      "url": "https://www.youtube.com/@Higher_EDU",
+      "ts": "2026-12-21T18:39:14+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntu-aca",
+      "announcement_id": "a9befe1c3cbf0118",
+      "title": "檔案與表單下載",
+      "url": "https://www.aca.ntu.edu.tw/w/aca/FormsSet",
+      "ts": "2026-12-21T18:39:14+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntu-aca",
+      "announcement_id": "77268cd51d6246d3",
+      "title": "兼任助理專區",
+      "url": "https://www.aca.ntu.edu.tw/w/aca/SecretariatService_21070717324321514",
+      "ts": "2026-12-21T18:39:14+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntu-aca",
+      "announcement_id": "2afd7b0e795b04d3",
+      "title": "學雜費專區 - 另開新視窗",
+      "url": "https://www.aca.ntu.edu.tw/w/aca/SecretariatService_22060914045040381",
+      "ts": "2026-12-21T18:39:14+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntu-aca",
+      "announcement_id": "5fe9479bb8dad5b0",
+      "title": "場地借用專區",
+      "url": "https://www.aca.ntu.edu.tw/w/aca/place",
+      "ts": "2026-12-21T18:39:14+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntu-aca",
+      "announcement_id": "216877c91d13fcac",
+      "title": "臺大課程網 - 另開新視窗",
+      "url": "https://nol.ntu.edu.tw/nol/guest/index.php",
+      "ts": "2026-12-21T18:39:14+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntu-aca",
+      "announcement_id": "429f21fe43cb3e2b",
+      "title": "學習評量專區(含分數膨脹) - 另開新視窗",
+      "url": "https://www.dlc.ntu.edu.tw/assessinglearning/",
+      "ts": "2026-12-21T18:39:14+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntu-aca",
+      "announcement_id": "57817ce31b82cf4f",
+      "title": "大學數理 預備課程 - 另開新視窗",
+      "url": "https://exam.aca.ntu.edu.tw/Pre-U/",
+      "ts": "2026-12-21T18:39:14+08:00"
+    },
+    {
+      "type": "new",
+      "source_id": "ntu-aca",
+      "announcement_id": "3defd528042f4a3c",
+      "title": "新生 - 另開新視窗",
+      "url": "https://reg.aca.ntu.edu.tw/newstu/",
+      "ts": "2026-12-21T18:39:14+08:00"
+    },
+    {
+      "type": "source_failed",
+      "source_id": "ntu-exam",
+      "error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）",
+      "ts": "2026-12-21T18:39:12+08:00"
+    }
+  ]
 }

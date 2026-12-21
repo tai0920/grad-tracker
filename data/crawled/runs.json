@@ -1,3 +1,145 @@
 {
-  "runs": []
+  "runs": [
+    {
+      "started_at": "2026-12-21T18:39:11+08:00",
+      "finished_at": "2026-12-21T18:45:48+08:00",
+      "trigger": "workflow_dispatch",
+      "scheduled_for": null,
+      "delay_minutes": null,
+      "github_run_url": "https://github.com/tai0920/grad-tracker/actions/runs/50782187464",
+      "sources_total": 25,
+      "sources_ok": 22,
+      "sources_failed": 3,
+      "new": 73,
+      "modified": 2,
+      "facts": 11,
+      "results": [
+        {
+          "source_id": "ntu-exam",
+          "ok": false,
+          "error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）"
+        },
+        {
+          "source_id": "ntu-aca",
+          "ok": true,
+          "items_found": 19
+        },
+        {
+          "source_id": "nthu-adms",
+          "ok": true,
+          "items_found": 2
+        },
+        {
+          "source_id": "nycu-exam",
+          "ok": true,
+          "items_found": 16
+        },
+        {
+          "source_id": "ncku-adms",
+          "ok": true,
+          "items_found": 1
+        },
+        {
+          "source_id": "ncu-admission",
+          "ok": false,
+          "error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）"
+        },
+        {
+          "source_id": "nchu-recruit",
+          "ok": true,
+          "items_found": 8
+        },
+        {
+          "source_id": "ccu-exams",
+          "ok": true,
+          "items_found": 6
+        },
+        {
+          "source_id": "nsysu-exam",
+          "ok": false,
+          "error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）"
+        },
+        {
+          "source_id": "ntust-admission",
+          "ok": true,
+          "items_found": 3
+        },
+        {
+          "source_id": "nthu-brochure-116",
+          "ok": true,
+          "items_found": 1
+        },
+        {
+          "source_id": "ncu-brochure-116",
+          "ok": true,
+          "items_found": 1
+        },
+        {
+          "source_id": "nsysu-brochure-116",
+          "ok": true,
+          "items_found": 1
+        },
+        {
+          "source_id": "ntu-esoe",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nthu-ieem",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nthu-pme",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nthu-ilst",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nycu-edu",
+          "ok": true,
+          "items_found": 10
+        },
+        {
+          "source_id": "nycu-robotics",
+          "ok": true,
+          "items_found": 1
+        },
+        {
+          "source_id": "ncku-hyd",
+          "ok": true,
+          "items_found": 4
+        },
+        {
+          "source_id": "ncu-lst",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nchu-mis",
+          "ok": true,
+          "items_found": 1
+        },
+        {
+          "source_id": "nchu-bime",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nchu-dsic",
+          "ok": true,
+          "items_found": 1
+        },
+        {
+          "source_id": "ntust-innc",
+          "ok": true,
+          "items_found": 0
+        }
+      ]
+    }
+  ]
 }

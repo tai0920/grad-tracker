@@ -1,1 +1,198 @@
-{}
+{
+  "https://reg.aca.ntu.edu.tw/newstu/": {
+    "etag": "\"2ce04167d686dd1:0\"",
+    "last_modified": "Tue, 08 Dec 2026 05:38:50 GMT"
+  },
+  "https://exam.aca.ntu.edu.tw/Pre-U/": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://www.dlc.ntu.edu.tw/assessinglearning/": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://nol.ntu.edu.tw/nol/guest/index.php": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://www.aca.ntu.edu.tw/w/aca/place": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://www.aca.ntu.edu.tw/w/aca/SecretariatService_22060914045040381": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://www.aca.ntu.edu.tw/w/aca/SecretariatService_21070717324321514": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://www.aca.ntu.edu.tw/w/aca/FormsSet": {
+    "etag": null,
+    "last_modified": null
+  },
+  "http://www.uac.edu.tw/": {
+    "etag": null,
+    "last_modified": "Tue, 01 Dec 2026 01:15:21 GMT"
+  },
+  "https://exam.nycu.edu.tw/index.html": {
+    "etag": "\"8046667ce82dd1:0\"",
+    "last_modified": "Thu, 03 Dec 2026 02:28:49 GMT"
+  },
+  "https://exam.nycu.edu.tw/sign.html": {
+    "etag": "\"c194ae8d4b81dd1:0\"",
+    "last_modified": "Tue, 01 Dec 2026 04:22:19 GMT"
+  },
+  "https://exam.nycu.edu.tw/std-ustb.html": {
+    "etag": "\"c8729c63781dd1:0\"",
+    "last_modified": "Tue, 01 Dec 2026 02:00:43 GMT"
+  },
+  "https://exam.nycu.edu.tw/std-disable.html": {
+    "etag": "\"cdb182b33981dd1:0\"",
+    "last_modified": "Tue, 01 Dec 2026 02:14:31 GMT"
+  },
+  "https://exam.nycu.edu.tw/std-steam.html": {
+    "etag": "\"fb9b3be3a81dd1:0\"",
+    "last_modified": "Tue, 01 Dec 2026 02:17:03 GMT"
+  },
+  "https://exam.nycu.edu.tw/std-con.html": {
+    "etag": "\"f0ffe533581dd1:0\"",
+    "last_modified": "Tue, 01 Dec 2026 01:43:13 GMT"
+  },
+  "https://exam.nycu.edu.tw/ma-ust.html": {
+    "etag": "\"a27e6c70738bdd1:0\"",
+    "last_modified": "Mon, 14 Dec 2026 02:33:01 GMT"
+  },
+  "https://adms-acad.ncku.edu.tw/p/412-1044-30648.php?Lang=zh-tw": {
+    "etag": null,
+    "last_modified": "Mon, 21 Dec 2026 05:25:56 GMT"
+  },
+  "http://www.oaa.nchu.edu.tw/zh-tw/recruit": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://recruit.nchu.edu.tw/index.aspx": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://recruit.nchu.edu.tw/college-exam/ts/index-ts.aspx?examc=W": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://recruit.nchu.edu.tw/grade-exam/sele/index-sele.aspx?examc=A": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://recruit.nchu.edu.tw/grade-exam/master/index-master.aspx?examc=B": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://exams.ccu.edu.tw/?Lang=zh-tw": {
+    "etag": null,
+    "last_modified": "Mon, 21 Dec 2026 00:25:47 GMT"
+  },
+  "https://exams.ccu.edu.tw/var/file/32/1032/img/1165/116schedule.pdf": {
+    "etag": "\"6a9faba9-4927f\"",
+    "last_modified": "Tue, 08 Sep 2026 06:31:05 GMT"
+  },
+  "https://www.ccu.edu.tw/": {
+    "etag": null,
+    "last_modified": "Mon, 21 Dec 2026 09:24:00 GMT"
+  },
+  "https://exams.ccu.edu.tw/var/file/32/1032/img/1165/PIMS_1150923.pdf": {
+    "etag": "\"6ab32917-13899\"",
+    "last_modified": "Wed, 23 Sep 2026 01:19:19 GMT"
+  },
+  "https://www.ccu.edu.tw/p/403-1000-3232.php": {
+    "etag": null,
+    "last_modified": "Mon, 21 Dec 2026 10:43:07 GMT"
+  },
+  "https://exams.ccu.edu.tw/var/file/32/1032/img/1165/cppd.pdf": {
+    "etag": "\"66ab4d2f-33c39\"",
+    "last_modified": "Thu, 01 Aug 2024 08:54:07 GMT"
+  },
+  "https://academic.ntust.edu.tw/p/412-1048-8724.php?Lang=zh-tw": {
+    "etag": null,
+    "last_modified": "Mon, 07 Dec 2026 03:50:19 GMT"
+  },
+  "https://academic.ntust.edu.tw/p/412-1048-8219.php?Lang=zh-tw": {
+    "etag": null,
+    "last_modified": "Mon, 07 Dec 2026 04:11:24 GMT"
+  },
+  "https://academic.ntust.edu.tw/p/412-1048-8722.php?Lang=zh-tw": {
+    "etag": null,
+    "last_modified": "Mon, 07 Dec 2026 03:43:20 GMT"
+  },
+  "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf": {
+    "etag": "\"6af51e30-2ba610\"",
+    "last_modified": "Thu, 12 Nov 2026 02:02:24 GMT"
+  },
+  "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf": {
+    "etag": "\"6ab1fb40-69aa2f\"",
+    "last_modified": "Tue, 22 Sep 2026 03:51:28 GMT"
+  },
+  "https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_master/TXpNME1URXhObVZzWlY5aWNtbGxabDloWTJGZmJXRnpkR1Z5TWpBeU5qRXhNakE9.pdf": {
+    "etag": "\"523ca8-660afbfc5c8b2\"",
+    "last_modified": "Fri, 20 Nov 2026 06:56:53 GMT"
+  },
+  "https://education.nycu.edu.tw/116%e5%ad%b8%e5%b9%b4%e5%ba%a6%e6%95%99%e8%82%b2%e7%a0%94%e7%a9%b6%e6%89%80%e7%a2%a9%e5%a3%ab%e7%8f%ad%e8%80%83%e8%a9%a6%e5%85%a5%e5%ad%b8%e6%ad%a3%e5%8f%96%e7%94%9f%e5%a0%b1%e5%88%b0%e6%b3%a8/": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://education.nycu.edu.tw/115%e5%ad%b8%e5%b9%b4%e5%ba%a6%e6%95%99%e8%82%b2%e7%a0%94%e7%a9%b6%e6%89%80%e7%a2%a9%e5%a3%ab%e7%8f%ad%e8%80%83%e8%a9%a6%e5%85%a5%e5%ad%b8%e6%ad%a3%e5%8f%96%e7%94%9f%e5%a0%b1%e5%88%b0%e6%b3%a8/": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://education.nycu.edu.tw/115%e5%ad%b8%e5%b9%b4%e5%9c%8b%e7%ab%8b%e9%99%bd%e6%98%8e%e4%ba%a4%e9%80%9a%e5%a4%a7%e5%ad%b8%e6%95%99%e8%82%b2%e7%a0%94%e7%a9%b6%e6%89%80%e7%a2%a9%e5%a3%ab%e7%8f%ad%e8%80%83%e8%a9%a6%e5%85%a5/": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://education.nycu.edu.tw/114%e5%ad%b8%e5%b9%b4%e5%8d%9a%e5%a3%ab%e7%8f%ad%e8%80%83%e8%a9%a6%e5%85%a5%e5%ad%b8%e5%8f%a3%e8%a9%a6%e6%99%82%e9%96%93%e5%85%ac%e5%91%8a/": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://education.nycu.edu.tw/114%e5%ad%b8%e5%b9%b4%e5%ba%a6%e6%95%99%e8%82%b2%e7%a0%94%e7%a9%b6%e6%89%80%e7%a2%a9%e5%a3%ab%e7%8f%ad%e8%80%83%e8%a9%a6%e5%85%a5%e5%ad%b8%e6%ad%a3%e5%8f%96%e7%94%9f%e5%a0%b1%e5%88%b0%e6%b3%a8/": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://education.nycu.edu.tw/114%e5%ad%b8%e5%b9%b4%e5%9c%8b%e7%ab%8b%e9%99%bd%e6%98%8e%e4%ba%a4%e9%80%9a%e5%a4%a7%e5%ad%b8%e6%95%99%e8%82%b2%e7%a0%94%e7%a9%b6%e6%89%80%e7%a2%a9%e5%a3%ab%e7%8f%ad%e8%80%83%e8%a9%a6%e5%85%a5/": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://education.nycu.edu.tw/114%e5%ad%b8%e5%b9%b4%e5%ba%a6%e6%95%99%e8%82%b2%e7%a0%94%e7%a9%b6%e6%89%80%e7%a2%a9%e3%80%81%e5%8d%9a%e5%a3%ab%e7%8f%ad%e7%94%84%e8%a9%a6%e5%85%a5%e5%ad%b8%e6%ad%a3%e5%8f%96%e7%94%9f%e5%a0%b1/": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://education.nycu.edu.tw/114%e5%ad%b8%e5%b9%b4%e5%9c%8b%e7%ab%8b%e9%99%bd%e6%98%8e%e4%ba%a4%e9%80%9a%e5%a4%a7%e5%ad%b8%e6%95%99%e8%82%b2%e7%a0%94%e7%a9%b6%e6%89%80%e7%a2%a9%e5%8d%9a%e5%a3%ab%e7%8f%ad%e5%85%a5%e5%ad%b8/": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://robotics.nycu.edu.tw/tw/news/show.php?num=124": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://web.hyd.ncku.edu.tw/?p=18799": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://web.hyd.ncku.edu.tw/?p=18793": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://web.hyd.ncku.edu.tw/?p=18161": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://web.hyd.ncku.edu.tw/?p=19245": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://mis.nchu.edu.tw/%e6%8b%9b%e7%94%9f%e8%b3%87%e8%a8%8a/%e6%8b%9b%e7%94%9f-%e8%b3%87%e7%ae%a1%e7%b3%bb%e7%a2%a9%e5%a3%ab%e7%8f%ad%e7%94%84%e8%a9%a6%e5%85%a5%e5%ad%b8116%e5%ad%b8%e5%b9%b4%e5%ba%a6%e7%ac%ac1%e6%a2%af%e6%ac%a1%e9%81%9e%e8%a3%9c%e5%85%ac.html": {
+    "etag": null,
+    "last_modified": "Mon, 21 Dec 2026 06:17:47 GMT"
+  },
+  "http://140.120.49.191/upload/news2/2612210946170000002.pdf": {
+    "etag": "\"79cc7-6631b06158617-gzip\"",
+    "last_modified": "Mon, 21 Dec 2026 01:46:17 GMT"
+  }
+}
