@@ -18,7 +18,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r crawler/requirements.txt
-      - run: python crawler/tools/grab_round7.py brochures/round8
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: python crawler/tools/grab_round9.py brochures/round9
       - name: Commit brochure text
         run: |
           git config user.name "github-actions[bot]"
