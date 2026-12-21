@@ -79,3 +79,18 @@ def test_rules_give_auto_values_and_heuristics_stay_unconfirmed(data_dir):
     store = {}
     assert merge_facts(store, auto + cands) == 2
     assert merge_facts(store, auto + cands) == 0  # 重複不再新增
+
+
+def test_relevance_filters_drop_nav_other_tracks_and_old_years():
+    html = """<ul>
+    <li><a href="/nav">入學招生管道</a></li>
+    <li>115-12-01 <a href="/a">116學年度博士班甄試招生備取生遞補錄取名單公告</a></li>
+    <li>115-12-02 <a href="/b">116學年度碩士班甄試缺額流用至考試入學名額公告</a></li>
+    <li>114-03-06 <a href="/c">114學年度碩士班考試入學口試時間公告</a></li>
+    <li>115-12-18 <a href="/d">116學年度碩士班考試入學報名人數統計</a></li>
+    <li>115-08-04 <a href="/e">期末教學意見調查抽獎中獎備取名單暨注意事項</a></li>
+    </ul>"""
+    titles = [i.title for i in parse_list(html, "https://x.edu.tw/", {})]
+    assert titles == ["116學年度碩士班甄試缺額流用至考試入學名額公告", "116學年度碩士班考試入學報名人數統計"]
+    loose = [i.title for i in parse_list(html, "https://x.edu.tw/", {"require_date": False, "keep_other_tracks": True})]
+    assert "入學招生管道" in loose and len(loose) == 6  # 兩個選項都關閉時不做標題過濾

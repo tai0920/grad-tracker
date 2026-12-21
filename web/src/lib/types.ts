@@ -15,6 +15,8 @@ export interface Reflux {
 }
 export interface DateField {
   value: string | null;
+  /** 此系所沒有這個階段（例如只有審查、沒有面試） */
+  na?: boolean;
   status: ValueStatus;
   source_url: string | null;
   note?: string | null;

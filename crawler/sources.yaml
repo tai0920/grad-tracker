@@ -9,6 +9,9 @@
 #   list_selector / item_selector / title_selector / date_selector / link_selector
 #                 （選填）CSS selector；未設定則使用通用規則（找含招生關鍵字的連結與日期）
 #   keywords      （選填）通用規則額外的招生關鍵字
+#   match_context （選填）true 時連結周圍文字含招生關鍵字也算（預設只看標題）
+#   require_date  （選填）預設 true：沒有日期的連結（導覽列、選單）不收
+#   keep_other_tracks（選填）預設 false：排除博士班、甄試（缺額回流除外）、學士班等其他管道與 116 以前學年度
 #   fetch_details 是否下載公告內頁或 PDF 做內容比對與擷取（預設 true）
 #   max_details   每次執行最多下載幾個內頁（預設見 defaults）
 #   expect_items  頁面上找不到任何公告時是否視為失敗（預設 true；系所首頁建議 false）
@@ -35,9 +38,14 @@ defaults:
 sources:
   # ---------- 各校招生網站 ----------
   - id: ntu-exam
-    name: 台大 招生資訊（exam.aca）
+    name: 台大 碩士班招生（grab）
     school_id: ntu
-    url: https://exam.aca.ntu.edu.tw/
+    url: https://exam.aca.ntu.edu.tw/grab/
+    expect_items: false
+  - id: ntu-news
+    name: 台大 教務處招生訊息
+    school_id: ntu
+    url: https://www.aca.ntu.edu.tw/w/aca/A02
   - id: ntu-aca
     name: 台大 教務處
     school_id: ntu
@@ -59,6 +67,7 @@ sources:
     name: 中央 招生資訊網
     school_id: ncu
     url: https://admission.ncu.edu.tw/
+    expect_items: false        # 首頁沒有公告列表；公告列表頁網址待確認
   - id: nchu-recruit
     name: 中興 招生資訊網
     school_id: nchu
@@ -71,10 +80,25 @@ sources:
     name: 中山 招生考試
     school_id: nsysu
     url: https://exam-acad.nsysu.edu.tw/
+    expect_items: false        # 首頁沒有公告列表；公告列表頁網址待確認
   - id: ntust-admission
-    name: 台科 入學資訊網
+    name: 台科 研究所招生公告
     school_id: ntust
-    url: https://www.admission.ntust.edu.tw/
+    url: https://www.admission.ntust.edu.tw/p/403-1052-1536-1.php?Lang=zh-tw
+  - id: ncku-master
+    name: 成大 碩士班招生公告
+    school_id: ncku
+    url: https://adms-acad.ncku.edu.tw/p/403-1044-2763-1.php?Lang=zh-tw
+  - id: ccu-master
+    name: 中正 碩士班考試最新消息
+    school_id: ccu
+    url: https://exams.ccu.edu.tw/p/403-1032-2821.php?Lang=zh-tw
+  - id: nycu-master
+    name: 陽明交大 碩士班考試入學（JavaScript 產生）
+    school_id: nycu
+    type: dynamic
+    url: https://exam.nycu.edu.tw/ma-me.html
+    expect_items: false
 
   # ---------- 116 簡章（監看修訂／勘誤） ----------
   - id: nthu-brochure-116
@@ -95,6 +119,19 @@ sources:
     type: pdf
     url: https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_master/TXpNME1URXhObVZzWlY5aWNtbGxabDloWTJGZmJXRnpkR1Z5TWpBeU5qRXhNakE9.pdf
     program_ids: [nsysu-mee, nsysu-mem-c]
+
+  # 以下由 2026-12-21 讀取各校 116 簡章時找到的官方檔案；內容一改就會出現在「公告與更新」
+  - {id: ntu-esoe-d-brochure, name: 台大 工科海洋丁組 116 分則, school_id: ntu, type: pdf, url: "https://exam.aca.ntu.edu.tw/grab/Brochure/116/521.pdf", program_ids: [ntu-esoe-d]}
+  - {id: ntu-schedule-116, name: 台大 116 碩招重要日程表, school_id: ntu, type: pdf, url: "https://exam.aca.ntu.edu.tw/grab/Brochure/116/doc-碩招重要日程表.pdf", program_ids: [ntu-esoe-d]}
+  - {id: nycu-brochure-116, name: 陽明交大 116 碩士班考試簡章, school_id: nycu, type: pdf, url: "https://exam.nycu.edu.tw/apfiles/getFile.aspx?type=1&id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a", program_ids: [nycu-aimc-ai, nycu-edu-d, nycu-robotics]}
+  - {id: ncku-brochure-116, name: 成大 116 碩士班簡章, school_id: ncku, type: pdf, url: "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf", program_ids: [ncku-imst, ncku-hyd-a, ncku-hyd-b, ncku-geomatics, ncku-imis-c]}
+  - {id: nchu-brochure-116, name: 中興 116 碩士班考試簡章, school_id: nchu, type: pdf, url: "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_PAPER1031.pdf", program_ids: [nchu-mis, nchu-bime, nchu-dsic]}
+  - {id: nchu-schedule-116, name: 中興 116 重要日程表, school_id: nchu, type: pdf, url: "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_Schedule.pdf", program_ids: [nchu-mis, nchu-bime, nchu-dsic]}
+  - {id: nchu-apply-116, name: 中興 116 報名人數表, school_id: nchu, type: pdf, url: "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_EnterData.pdf", program_ids: [nchu-mis, nchu-bime, nchu-dsic]}
+  - {id: ccu-part-116, name: 中正 116 碩士班系所分則, school_id: ccu, type: pdf, url: "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_part116.pdf", program_ids: [ccu-ee-sic, ccu-ee-ce, ccu-comm-b]}
+  - {id: ccu-schedule-116, name: 中正 116 碩士班重要日程表, school_id: ccu, type: pdf, url: "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_times116.pdf", program_ids: [ccu-ee-sic, ccu-ee-ce, ccu-comm-b]}
+  - {id: ccu-apply-116, name: 中正 116 碩士班報名人數, school_id: ccu, type: pdf, url: "https://exams.ccu.edu.tw/var/file/32/1032/img/1133/signup_no_gp116.pdf", program_ids: [ccu-ee-sic, ccu-ee-ce, ccu-comm-b]}
+  - {id: ntust-brochure-116, name: 台科 116 碩士班招生簡章, school_id: ntust, type: pdf, url: "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2674/143224768.pdf", program_ids: [ntust-aiti, ntust-csie]}
 
   # ---------- 系所網站（已查證） ----------
   - id: ntu-esoe

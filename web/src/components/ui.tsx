@@ -33,11 +33,23 @@ export function ExtLink({ url, children }: { url: string | null | undefined; chi
 
 /** 顯示一個可追溯的值：值本身＋狀態＋來源連結；沒有值就顯示「待確認」，並列出候選。 */
 export function Traceable({ r, render }: { r: Resolved<unknown>; render?: (v: unknown) => ReactNode }) {
+  if (r.na) {
+    return (
+      <span className="inline-flex items-center gap-1" title={r.note ?? undefined}>
+        <span className="muted whitespace-nowrap text-xs">無此階段</span>
+        <SourceLink url={r.sourceUrl} />
+      </span>
+    );
+  }
   if (r.value === null) {
     return (
-      <span className="inline-flex items-center gap-1">
-        <span className="muted whitespace-nowrap text-xs">待確認</span>
-        <Candidates list={r.candidates} />
+      <span className="inline-flex flex-col gap-0.5">
+        <span className="inline-flex items-center gap-1">
+          <span className="muted whitespace-nowrap text-xs">待確認</span>
+          <SourceLink url={r.sourceUrl} />
+          <Candidates list={r.candidates} />
+        </span>
+        {r.note && <span className="muted text-[11px] leading-snug">{r.note}</span>}
       </span>
     );
   }
@@ -47,6 +59,7 @@ export function Traceable({ r, render }: { r: Resolved<unknown>; render?: (v: un
       <ValueBadge status={r.status} />
       <SourceLink url={r.sourceUrl} />
       <Candidates list={r.candidates} />
+      {r.note && <span className="muted block w-full text-[11px] leading-snug">{r.note}</span>}
     </span>
   );
 }

@@ -46,3 +46,27 @@ def match_programs(text: str, programs: list[dict], school_id: str | None = None
         if any(k and k in text for k in kws):
             out.append(p["id"])
     return out
+
+
+import re as _re
+
+# 與「碩士班考試入學」無關的招生管道；含這些字但同時提到缺額回流／流用的仍保留
+OTHER_TRACKS = ("博士班", "學士班", "轉學", "EMBA", "在職專班", "僑生", "陸生", "外國學生", "國外大學",
+                "四技", "繁星", "申請入學", "分發入學", "特殊選才", "運動績優", "產業碩士專班", "身心障礙甄試")
+REFLUX_WORDS = ("缺額", "流用", "回流")
+CORE_WORDS = ("碩士", "研究所", "招生", "考試", "入學", "放榜", "榜單", "面試", "口試", "複試", "名額", "簡章", "報名")
+_YEAR = _re.compile(r"(1\d\d)\s*學年")
+
+
+def is_relevant_title(title: str, min_year: int = 116) -> bool:
+    """標題層級的過濾：排除其他招生管道、甄試（除非談缺額回流）、以及較早學年度的公告。"""
+    if not any(k in title for k in CORE_WORDS):
+        return False  # 例如「中獎備取名單」只有「備取」二字，不是招生公告
+    if any(k in title for k in OTHER_TRACKS) and "碩士班考試" not in title:
+        return False
+    if "甄試" in title and not any(k in title for k in REFLUX_WORDS):
+        return False
+    years = [int(y) for y in _YEAR.findall(title)]
+    if years and max(years) < min_year:
+        return False
+    return True

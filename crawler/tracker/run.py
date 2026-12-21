@@ -174,7 +174,8 @@ class Crawler:
         now = iso_now()
         sig = sha(f"{title}|{date}")
         ann = self.state.by_id.get(aid)
-        category, tags = classify(title, context)
+        # 列表階段只依標題分類；下載內文後再依內文補充
+        category, tags = classify(title, "")
         if ann is None:
             ann = {
                 "id": aid, "source_id": src["id"], "school_id": src.get("school_id"),

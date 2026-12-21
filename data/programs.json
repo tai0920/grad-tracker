@@ -7,10 +7,10 @@
       "id": "ntu",
       "short": "台大",
       "name": "國立臺灣大學",
-      "admission_url": "https://exam.aca.ntu.edu.tw/",
+      "admission_url": "https://exam.aca.ntu.edu.tw/grab/",
       "office_url": "https://www.aca.ntu.edu.tw/",
-      "brochure_116_url": null,
-      "verification": "網域經官方簡章 PDF 確認（exam.aca.ntu.edu.tw 承載台大招生簡章）；碩士班考試專區的確切路徑待確認。口試資格名單過去公告於 www.aca.ntu.edu.tw。"
+      "brochure_116_url": "https://exam.aca.ntu.edu.tw/grab/Brochure/main.aspx",
+      "verification": "碩士班招生網址見台大 116 碩士班招生重要日程表；各系所組簡章在 grab/Brochure/116/<代碼>.pdf。"
     },
     {
       "id": "nthu",
@@ -27,7 +27,7 @@
       "name": "國立陽明交通大學",
       "admission_url": "https://exam.nycu.edu.tw/",
       "office_url": "https://apply.nycu.edu.tw",
-      "brochure_116_url": null,
+      "brochure_116_url": "https://exam.nycu.edu.tw/apfiles/action.aspx?id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a",
       "verification": "招生資訊網址見陽明交大 115 學年度碩士班考試簡章封面。"
     },
     {
@@ -36,7 +36,7 @@
       "name": "國立成功大學",
       "admission_url": "https://adms-acad.ncku.edu.tw/",
       "office_url": null,
-      "brochure_116_url": null,
+      "brochure_116_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
       "verification": "招生資訊網址見成大 115 學年度特殊選才簡章（同一招生資訊網）。"
     },
     {
@@ -54,7 +54,7 @@
       "name": "國立中興大學",
       "admission_url": "https://recruit.nchu.edu.tw/",
       "office_url": null,
-      "brochure_116_url": null,
+      "brochure_116_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_PAPER1031.pdf",
       "verification": "招生資訊網址見中興 115 學年度碩士班考試簡章封面。"
     },
     {
@@ -63,7 +63,7 @@
       "name": "國立中正大學",
       "admission_url": "https://exams.ccu.edu.tw/",
       "office_url": null,
-      "brochure_116_url": null,
+      "brochure_116_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_anno116.pdf",
       "verification": "招生組網址見中正 114 學年度碩士在職專班簡章（同一招生組網站）。"
     },
     {
@@ -81,7 +81,7 @@
       "name": "國立臺灣科技大學",
       "admission_url": "https://www.admission.ntust.edu.tw/",
       "office_url": null,
-      "brochure_116_url": null,
+      "brochure_116_url": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2674/143224768.pdf",
       "verification": "入學資訊網址見台科 116 學年度碩博士班甄試簡章封面。"
     }
   ],
@@ -91,13 +91,13 @@
       "school_id": "ntu",
       "department": "工程科學及海洋工程學系",
       "group": "丁組",
-      "code": null,
-      "department_url": "https://homepage.ntu.edu.tw/~ntuesoe/tw/",
+      "code": "521",
+      "department_url": "https://www.esoe.ntu.edu.tw/",
       "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
-      "assessment": "審查 100%（無筆試、無口試；審查未達 70 分不錄取）— 依 114 簡章，116 版待確認",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "審查 100%（無筆試、無口試）；審查總成績未達 70 分不予錄取；招收欲修習資訊科技相關領域學生",
+      "assessment_source": "https://exam.aca.ntu.edu.tw/grab/Brochure/116/521.pdf",
       "match_keywords": [
         "工程科學及海洋工程",
         "工科海洋",
@@ -106,18 +106,18 @@
       "written_exams": [],
       "stats": {
         "y115": {
-          "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "applicants": 42,
+          "quota": 7,
+          "status": "verified",
+          "source_url": "https://www.aca.ntu.edu.tw/WebUPD/aca/LocalAdmissionClass/附件3_115學年度碩士班招生錄取情況一覽表.pdf",
+          "note": "115 碩招代碼 521；報名 42、簡章名額 9、甄試流用後招生名額 7、錄取 7、官方錄取率 16.67%、最低錄取分數 88.33、備取 27"
         },
         "y116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 7,
+          "status": "verified",
+          "source_url": "https://exam.aca.ntu.edu.tw/grab/Brochure/116/521.pdf",
+          "note": "正取 7、備取 28（簡章第 120 頁，所組代碼 521）"
         },
         "recommend116": {
           "applicants": null,
@@ -136,27 +136,29 @@
       "dates": {
         "stage1_release": {
           "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "status": "verified",
+          "source_url": "https://exam.aca.ntu.edu.tw/grab/Brochure/116/521.pdf",
+          "note": "只有審查，無口試",
+          "na": true
         },
         "interview": {
           "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "status": "verified",
+          "source_url": "https://exam.aca.ntu.edu.tw/grab/Brochure/116/521.pdf",
+          "note": "無口試",
+          "na": true
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-10T12:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://exam.aca.ntu.edu.tw/grab/Brochure/116/doc-碩招重要日程表.pdf",
+          "note": "第 1 梯次放榜，中午 12 時前（分則：於第 1 梯次放榜）"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-04-01T23:59:00+08:00",
+          "status": "verified",
+          "source_url": "https://exam.aca.ntu.edu.tw/grab/Brochure/116/doc-碩招重要日程表.pdf",
+          "note": "正、備取生網路報到 3/30 10:00～4/1 24:00；無口試系所組須於 3/24～3/29 上傳報名資格附加規定證明"
         }
       },
       "notes": null
@@ -171,8 +173,8 @@
       "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
-      "assessment": "審查 30%＋面試 70%（另有英文筆試門檻）",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "初試：資料審查 30%＋面試 70%；英文不計分但須達到考考生前 75%；無複試",
+      "assessment_source": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf（p.33）",
       "match_keywords": [
         "工業工程與工程管理",
         "工工",
@@ -183,9 +185,9 @@
           "subject": "英文",
           "start": "2027-01-27T16:10:00+08:00",
           "end": "2027-01-27T17:50:00+08:00",
-          "status": "待確認",
-          "source_url": null,
-          "note": "使用者提供，尚待官方簡章再次確認；不計入總成績，到考考生前 75% 門檻"
+          "status": "verified",
+          "source_url": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf",
+          "note": "第四節（簡章 p.18 考試時間、p.33 分則）；不計入總成績，須達全組到考考生前 75%"
         }
       ],
       "stats": {
@@ -198,10 +200,10 @@
         },
         "y116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 7,
+          "status": "verified",
+          "source_url": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf",
+          "note": "一般研究生（簡章 p.33）"
         },
         "recommend116": {
           "applicants": null,
@@ -220,27 +222,28 @@
       "dates": {
         "stage1_release": {
           "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "status": "verified",
+          "source_url": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf",
+          "note": "面試屬初試項目，無第二階段",
+          "na": true
         },
         "interview": {
           "value": null,
           "status": "待確認",
-          "source_url": null,
-          "note": null
+          "source_url": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf",
+          "note": "面試屬初試（1/26～1/27 初試期間），相關規定於筆試前一週公告於系網（簡章 p.33）"
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-05T17:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf",
+          "note": "無複試系所於初試放榜即正式放榜（簡章 p.2、p.18）"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-18",
+          "status": "verified",
+          "source_url": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf",
+          "note": "初試正取生報到 3/16～3/18（簡章 p.2）"
         }
       },
       "notes": "英文不計入總成績，但有到考考生前 75% 的門檻（使用者提供）。"
@@ -255,8 +258,8 @@
       "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
-      "assessment": "審查 100%（待確認）",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "資料審查 100%（線上審查）；無複試",
+      "assessment_source": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf（p.32）",
       "match_keywords": [
         "動力機械",
         "動機",
@@ -273,10 +276,10 @@
         },
         "y116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 5,
+          "status": "verified",
+          "source_url": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf",
+          "note": "一般研究生（簡章 p.32）"
         },
         "recommend116": {
           "applicants": null,
@@ -295,27 +298,29 @@
       "dates": {
         "stage1_release": {
           "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "status": "verified",
+          "source_url": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf",
+          "note": "只有審查，無第二階段",
+          "na": true
         },
         "interview": {
           "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "status": "verified",
+          "source_url": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf",
+          "note": "無面試",
+          "na": true
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-05T17:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf",
+          "note": "初試放榜即正式放榜（簡章 p.2）"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-18",
+          "status": "verified",
+          "source_url": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf",
+          "note": "初試正取生報到 3/16～3/18（簡章 p.2）"
         }
       },
       "notes": null
@@ -330,8 +335,8 @@
       "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
-      "assessment": "審查 40%＋口試 60%",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "初試 資料審查（佔總成績 40%）＋ 複試 口試（60%）",
+      "assessment_source": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf（p.50）",
       "match_keywords": [
         "學習科學與科技",
         "學科所",
@@ -348,10 +353,10 @@
         },
         "y116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 10,
+          "status": "verified",
+          "source_url": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf",
+          "note": "一般研究生（簡章 p.50）"
         },
         "recommend116": {
           "applicants": null,
@@ -369,28 +374,28 @@
       },
       "dates": {
         "stage1_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-05T17:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf",
+          "note": "初試放榜（簡章 p.2）"
         },
         "interview": {
           "value": "2027-03-19",
-          "status": "待確認",
+          "status": "verified",
           "source_url": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf",
-          "note": "專案文件依清大 116 簡章記載口試 3/19；時間與地點待系所公告"
+          "note": "複試口試；詳細資訊公告於所網（簡章 p.50）"
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-04-02T17:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf",
+          "note": "複試放榜（簡章 p.2）"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-04-15",
+          "status": "verified",
+          "source_url": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf",
+          "note": "複試正取生報到 4/13～4/15（簡章 p.2）"
         }
       },
       "notes": null
@@ -401,12 +406,12 @@
       "department": "人工智慧與醫學計算研究所",
       "group": "人工智慧組",
       "code": "195",
-      "department_url": null,
-      "department_url_status": "待確認",
+      "department_url": "https://www.cs.nycu.edu.tw/",
+      "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
-      "assessment": "審查 30%＋口試 70%",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "初試 書面審查 ×0.3 ＋ 複試 口試 ×0.7；特優者免複試直接錄取（至多 4 名）；第一梯次放榜；資料另須上傳資訊學院招生系統",
+      "assessment_source": "https://exam.nycu.edu.tw/apfiles/action.aspx?id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a（p.146–147）",
       "match_keywords": [
         "人工智慧與醫學計算",
         "195"
@@ -422,10 +427,10 @@
         },
         "y116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 8,
+          "status": "verified",
+          "source_url": "https://exam.nycu.edu.tw/apfiles/action.aspx?id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a",
+          "note": "一般生及在職生合計 8 名，其中初試成績特優免複試直接錄取至多 4 名（簡章 p.146）"
         },
         "recommend116": {
           "applicants": null,
@@ -443,28 +448,28 @@
       },
       "dates": {
         "stage1_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-01-11",
+          "status": "verified",
+          "source_url": "https://exam.nycu.edu.tw/apfiles/action.aspx?id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a",
+          "note": "初試合格名單公告，請至所網查複試名單（簡章 p.146）"
         },
         "interview": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-01-15",
+          "status": "verified",
+          "source_url": "https://exam.nycu.edu.tw/apfiles/action.aspx?id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a",
+          "note": "新竹光復校區工程三館，實體面談，不受理視訊（簡章 p.146）"
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-05",
+          "status": "verified",
+          "source_url": "https://exam.nycu.edu.tw/apfiles/action.aspx?id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a",
+          "note": "第一梯次放榜（簡章 p.2）"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-16T15:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://exam.nycu.edu.tw/apfiles/action.aspx?id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a",
+          "note": "正取生 3/16 10:00–15:00 於工程三館 345 室報到（簡章 p.146）"
         }
       },
       "notes": null
@@ -479,8 +484,8 @@
       "department_url_status": "verified",
       "college_url": null,
       "announcement_url": "https://education.nycu.edu.tw/category/announcement/admission/",
-      "assessment": "審查 1＋口試 1",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "初試 書面審查 ×1 → 擇優複試 口試 ×1（不受理視訊口試）；第二梯次放榜",
+      "assessment_source": "https://exam.nycu.edu.tw/apfiles/action.aspx?id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a（p.132）",
       "match_keywords": [
         "教育研究所",
         "數位學習",
@@ -497,10 +502,10 @@
         },
         "y116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 4,
+          "status": "verified",
+          "source_url": "https://exam.nycu.edu.tw/apfiles/action.aspx?id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a",
+          "note": "一般生及在職生合計 4 名（簡章 p.132）"
         },
         "recommend116": {
           "applicants": null,
@@ -518,28 +523,28 @@
       },
       "dates": {
         "stage1_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-05",
+          "status": "verified",
+          "source_url": "https://exam.nycu.edu.tw/apfiles/action.aspx?id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a",
+          "note": "初試合格名單公告；複試名單及應考順序公告於所網（簡章 p.132）"
         },
         "interview": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-19",
+          "status": "verified",
+          "source_url": "https://exam.nycu.edu.tw/apfiles/action.aspx?id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a",
+          "note": "新竹光復校區人社一館二樓，實體口試（簡章 p.132）"
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-31",
+          "status": "verified",
+          "source_url": "https://exam.nycu.edu.tw/apfiles/action.aspx?id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a",
+          "note": "第二梯次放榜（簡章 p.2）"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-04-16",
+          "status": "verified",
+          "source_url": "https://exam.nycu.edu.tw/apfiles/action.aspx?id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a",
+          "note": "正取生於人社一館 HA212A 室報到（簡章 p.132）"
         }
       },
       "notes": null
@@ -554,8 +559,8 @@
       "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
-      "assessment": "審查 1＋口試 2",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "初試 書面審查 ×1 → 擇優複試 口試 ×2；第二梯次放榜",
+      "assessment_source": "https://exam.nycu.edu.tw/apfiles/action.aspx?id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a（p.113）",
       "match_keywords": [
         "機器人碩士學位學程",
         "機器人"
@@ -571,10 +576,10 @@
         },
         "y116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 15,
+          "status": "verified",
+          "source_url": "https://exam.nycu.edu.tw/apfiles/action.aspx?id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a",
+          "note": "一般生及在職生合計 15 名（簡章 p.113）"
         },
         "recommend116": {
           "applicants": null,
@@ -592,28 +597,28 @@
       },
       "dates": {
         "stage1_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-05",
+          "status": "verified",
+          "source_url": "https://exam.nycu.edu.tw/apfiles/action.aspx?id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a",
+          "note": "初試合格名單公告（簡章 p.113）"
         },
         "interview": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-17",
+          "status": "verified",
+          "source_url": "https://exam.nycu.edu.tw/apfiles/action.aspx?id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a",
+          "note": "工程五館 5 樓 536 室；口試簡報須於 3/16 中午 12:00 前寄到 smit@nycu.edu.tw（簡章 p.113）"
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-31",
+          "status": "verified",
+          "source_url": "https://exam.nycu.edu.tw/apfiles/action.aspx?id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a",
+          "note": "第二梯次放榜（簡章 p.2）"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-04-16",
+          "status": "verified",
+          "source_url": "https://exam.nycu.edu.tw/apfiles/action.aspx?id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a",
+          "note": "正取生於工程五館 5 樓 536 室報到（簡章 p.113）"
         }
       },
       "notes": null
@@ -623,13 +628,13 @@
       "school_id": "ncku",
       "department": "海洋科技與事務研究所",
       "group": null,
-      "code": null,
-      "department_url": null,
-      "department_url_status": "待確認",
+      "code": "280",
+      "department_url": "https://web1.iotma.ncku.edu.tw",
+      "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
-      "assessment": "審查 50%＋面試 50%",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "審查 50%＋面試 50%；審查通過者再通知面試",
+      "assessment_source": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf（p.23）",
       "match_keywords": [
         "海洋科技與事務",
         "海事所"
@@ -645,17 +650,17 @@
         },
         "y116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 4,
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "簡章招生名額 9 名含甄試名額 5 名；考試入學 = 9 − 5 = 4 名（未計甄試缺額回流）（簡章 p.23）"
         },
         "recommend116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 5,
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "甄試名額（簡章 p.23）"
         },
         "reflux116": {
           "count": null,
@@ -666,28 +671,28 @@
       },
       "dates": {
         "stage1_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2026-12-30",
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "審查通過（參加面試）名單於 115/12/30 前公告於各系所網頁（簡章 p.2、附件三 p.54）"
         },
         "interview": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-01-09",
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "未辦理筆試學系所面試日期一覽表（簡章附件三 p.54）"
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-02",
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "未辦理筆試學系所於第一梯次放榜（簡章 p.2）"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-09T23:59:00+08:00",
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "正備取生報到意願登記與線上報到 3/3 09:00～3/9 23:59；實體報到驗證 3/12 13:30–16:10（簡章 p.2）"
         }
       },
       "notes": null
@@ -697,13 +702,13 @@
       "school_id": "ncku",
       "department": "水利及海洋工程學系",
       "group": "甲組",
-      "code": null,
-      "department_url": "https://web.hyd.ncku.edu.tw/",
+      "code": "601",
+      "department_url": "https://www.hyd.ncku.edu.tw/",
       "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
-      "assessment": "審查 50%＋面試 50%",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "審查 50%＋面試 50%；審查優異者得免面試優先錄取（甲組：水資源工程）",
+      "assessment_source": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf（p.22）",
       "match_keywords": [
         "水利及海洋工程",
         "水利系"
@@ -719,17 +724,17 @@
         },
         "y116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 11,
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "簡章招生名額 27 名含甄試名額 16 名；考試入學 = 27 − 16 = 11 名（未計甄試缺額回流）（簡章 p.22）"
         },
         "recommend116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 16,
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "甄試名額（簡章 p.22）"
         },
         "reflux116": {
           "count": null,
@@ -740,28 +745,28 @@
       },
       "dates": {
         "stage1_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2026-12-30",
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "審查通過（參加面試）名單於 115/12/30 前公告於各系所網頁（簡章 p.2、附件三 p.54）"
         },
         "interview": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-01-10",
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "未辦理筆試學系所面試日期一覽表（簡章附件三 p.54）"
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-02",
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "未辦理筆試學系所於第一梯次放榜（簡章 p.2）"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-09T23:59:00+08:00",
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "正備取生報到意願登記與線上報到 3/3 09:00～3/9 23:59；實體報到驗證 3/12 13:30–16:10（簡章 p.2）"
         }
       },
       "notes": null
@@ -771,13 +776,13 @@
       "school_id": "ncku",
       "department": "水利及海洋工程學系",
       "group": "乙組",
-      "code": null,
-      "department_url": "https://web.hyd.ncku.edu.tw/",
+      "code": "602",
+      "department_url": "https://www.hyd.ncku.edu.tw/",
       "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
-      "assessment": "審查 50%＋面試 50%",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "審查 50%＋面試 50%；審查優異者得免面試優先錄取（乙組：海岸及海洋工程）",
+      "assessment_source": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf（p.22）",
       "match_keywords": [
         "水利及海洋工程",
         "水利系"
@@ -793,17 +798,17 @@
         },
         "y116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 8,
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "簡章招生名額 19 名含甄試名額 11 名；考試入學 = 19 − 11 = 8 名（未計甄試缺額回流）（簡章 p.22）"
         },
         "recommend116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 11,
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "甄試名額（簡章 p.22）"
         },
         "reflux116": {
           "count": null,
@@ -814,28 +819,28 @@
       },
       "dates": {
         "stage1_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2026-12-30",
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "審查通過（參加面試）名單於 115/12/30 前公告於各系所網頁（簡章 p.2、附件三 p.54）"
         },
         "interview": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-01-10",
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "未辦理筆試學系所面試日期一覽表（簡章附件三 p.54）"
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-02",
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "未辦理筆試學系所於第一梯次放榜（簡章 p.2）"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-09T23:59:00+08:00",
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "正備取生報到意願登記與線上報到 3/3 09:00～3/9 23:59；實體報到驗證 3/12 13:30–16:10（簡章 p.2）"
         }
       },
       "notes": null
@@ -845,13 +850,13 @@
       "school_id": "ncku",
       "department": "測量及空間資訊學系",
       "group": null,
-      "code": null,
-      "department_url": null,
-      "department_url_status": "待確認",
+      "code": "680",
+      "department_url": "https://geomatics.ncku.edu.tw",
+      "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
-      "assessment": "審查 50%＋面試 50%",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "審查 50%＋面試 50%；審查優異者得免面試優先錄取（以招生名額 2/3 為限）",
+      "assessment_source": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf（p.25）",
       "match_keywords": [
         "測量及空間資訊",
         "測量系"
@@ -867,17 +872,17 @@
         },
         "y116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 10,
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "簡章招生名額 27 名含甄試名額 17 名；考試入學 = 27 − 17 = 10 名（未計甄試缺額回流）（簡章 p.25）"
         },
         "recommend116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 17,
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "甄試名額（簡章 p.25）"
         },
         "reflux116": {
           "count": null,
@@ -888,28 +893,28 @@
       },
       "dates": {
         "stage1_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2026-12-30",
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "審查通過（參加面試）名單於 115/12/30 前公告於各系所網頁（簡章 p.2、附件三 p.54）"
         },
         "interview": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-01-09",
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "未辦理筆試學系所面試日期一覽表（簡章附件三 p.54）"
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-02",
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "未辦理筆試學系所於第一梯次放榜（簡章 p.2）"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-09T23:59:00+08:00",
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "正備取生報到意願登記與線上報到 3/3 09:00～3/9 23:59；實體報到驗證 3/12 13:30–16:10（簡章 p.2）"
         }
       },
       "notes": null
@@ -919,13 +924,13 @@
       "school_id": "ncku",
       "department": "製造資訊與系統研究所",
       "group": "丙組",
-      "code": null,
-      "department_url": null,
-      "department_url_status": "待確認",
+      "code": "713",
+      "department_url": "https://imis.ncku.edu.tw/",
+      "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
-      "assessment": "審查 40%＋面試 60%",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "審查 40%＋面試 60%（丙組：資訊應用）",
+      "assessment_source": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf（p.29）",
       "match_keywords": [
         "製造資訊與系統",
         "製造所"
@@ -941,17 +946,17 @@
         },
         "y116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 7,
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "簡章招生名額 16 名含甄試名額 9 名；考試入學 = 16 − 9 = 7 名（未計甄試缺額回流）（簡章 p.29）"
         },
         "recommend116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 9,
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "甄試名額（簡章 p.29）"
         },
         "reflux116": {
           "count": null,
@@ -962,28 +967,28 @@
       },
       "dates": {
         "stage1_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2026-12-30",
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "審查通過（參加面試）名單於 115/12/30 前公告於各系所網頁（簡章 p.2、附件三 p.54）"
         },
         "interview": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-01-14T13:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "1/14 下午（簡章附件三 p.54；確切時間以系所通知為準）"
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-02",
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "未辦理筆試學系所於第一梯次放榜（簡章 p.2）"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-09T23:59:00+08:00",
+          "status": "verified",
+          "source_url": "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf",
+          "note": "正備取生報到意願登記與線上報到 3/3 09:00～3/9 23:59；實體報到驗證 3/12 13:30–16:10（簡章 p.2）"
         }
       },
       "notes": null
@@ -994,12 +999,12 @@
       "department": "人工智慧國際碩士學位學程",
       "group": null,
       "code": null,
-      "department_url": null,
-      "department_url_status": "待確認",
+      "department_url": "https://igpai.ncu.edu.tw",
+      "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
-      "assessment": "審查 1＋口試 1.5（全英語授課）",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "初試 資料審查 ×1.0 ＋ 複試 口試 ×1.5（全英語授課）",
+      "assessment_source": "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf（p.61）",
       "match_keywords": [
         "人工智慧國際碩士"
       ],
@@ -1014,10 +1019,10 @@
         },
         "y116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 5,
+          "status": "verified",
+          "source_url": "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf",
+          "note": "不分組一般生（簡章 p.61）"
         },
         "recommend116": {
           "applicants": null,
@@ -1035,28 +1040,28 @@
       },
       "dates": {
         "stage1_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-02-18T16:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf",
+          "note": "初試放榜；複試名單同日公告（簡章 p.2）"
         },
         "interview": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-02-23",
+          "status": "verified",
+          "source_url": "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf",
+          "note": "上午，工程二館（二期）二樓報到（簡章 p.61）"
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-11T16:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf",
+          "note": "複試放榜（簡章 p.2）"
         },
         "enroll_deadline": {
           "value": null,
           "status": "待確認",
-          "source_url": null,
-          "note": null
+          "source_url": "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf",
+          "note": "正取生報到日期另行通知於錄取通知單及學程網頁（簡章 p.61）"
         }
       },
       "notes": null
@@ -1067,12 +1072,12 @@
       "department": "水文與海洋科學研究所",
       "group": null,
       "code": null,
-      "department_url": null,
-      "department_url_status": "待確認",
+      "department_url": "https://www.ihos.ncu.edu.tw/",
+      "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
-      "assessment": "審查 1＋口試 1.5",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "初試 資料審查 ×1.0 ＋ 複試 口試 ×1.5",
+      "assessment_source": "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf（p.69）",
       "match_keywords": [
         "水文與海洋科學"
       ],
@@ -1087,10 +1092,10 @@
         },
         "y116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 3,
+          "status": "verified",
+          "source_url": "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf",
+          "note": "不分組一般生（簡章 p.69）"
         },
         "recommend116": {
           "applicants": null,
@@ -1108,28 +1113,28 @@
       },
       "dates": {
         "stage1_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-02-18T16:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf",
+          "note": "初試放榜；複試名單同日公告（簡章 p.2）"
         },
         "interview": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-03T13:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf",
+          "note": "下午 1 點於科一館 S313-1 水海所辦公室報到；確切時間見 e-mail（簡章 p.69）"
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-11T16:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf",
+          "note": "複試放榜（簡章 p.2）"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-05-10",
+          "status": "verified",
+          "source_url": "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf",
+          "note": "正取生報到（簡章 p.69）"
         }
       },
       "notes": null
@@ -1144,8 +1149,8 @@
       "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
-      "assessment": "筆試（計算機概論）＋口試",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "初試 計算機概論 ×1.0 ＋ 複試 口試 ×1.5",
+      "assessment_source": "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf（p.64）",
       "match_keywords": [
         "網路學習科技",
         "網學所"
@@ -1156,8 +1161,8 @@
           "start": "2027-01-30T09:30:00+08:00",
           "end": "2027-01-30T11:10:00+08:00",
           "status": "待確認",
-          "source_url": null,
-          "note": "使用者提供，尚待官方簡章再次確認；專案文件所記筆試日期（116/1/30）一致"
+          "source_url": "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf",
+          "note": "簡章 p.9 確認 116/1/30 考計算機概論；節次（第一節 09:30～11:10）為使用者提供，PDF 文字擷取無法辨識欄位，請以准考證為準"
         }
       ],
       "stats": {
@@ -1170,10 +1175,10 @@
         },
         "y116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 11,
+          "status": "verified",
+          "source_url": "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf",
+          "note": "不分組一般生（簡章 p.64）"
         },
         "recommend116": {
           "applicants": null,
@@ -1191,28 +1196,28 @@
       },
       "dates": {
         "stage1_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-02-18T16:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf",
+          "note": "初試放榜；複試名單同日公告（簡章 p.2）"
         },
         "interview": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-05T09:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf",
+          "note": "工程五館 A404 會議室（簡章 p.64）"
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-11T16:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf",
+          "note": "複試放榜（簡章 p.2）"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-04-02T12:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf",
+          "note": "正取生報到（簡章 p.64）"
         }
       },
       "notes": null
@@ -1222,13 +1227,13 @@
       "school_id": "nchu",
       "department": "資訊管理學系",
       "group": null,
-      "code": null,
+      "code": "220",
       "department_url": "http://mis.nchu.edu.tw/",
       "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
-      "assessment": "筆試（計算機概論）＋面試",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "筆試 計算機概論（含程式設計）×1.00 ＋ 面試 ×1.00；依筆試成績擇優面試",
+      "assessment_source": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_PAPER1031.pdf（p.19）",
       "match_keywords": [
         "資訊管理學系",
         "資管系"
@@ -1238,25 +1243,25 @@
           "subject": "計算機概論（含程式設計）",
           "start": "2027-02-02T16:00:00+08:00",
           "end": "2027-02-02T17:40:00+08:00",
-          "status": "待確認",
-          "source_url": null,
-          "note": "使用者提供，尚待官方簡章再次確認；專案文件所記筆試日期（116/2/2）一致"
+          "status": "verified",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_13.pdf",
+          "note": "第 4 節；可使用計算機（簡章 p.19、筆試時間表）"
         }
       ],
       "stats": {
         "y115": {
-          "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "applicants": 426,
+          "quota": 20,
+          "status": "verified",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/115/115M_EnterData.pdf",
+          "note": "報名人數（一般生）見 115M_EnterData.pdf；名額為 115 簡章一般生名額（115M_PAPER.pdf）"
         },
         "y116": {
-          "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "applicants": 385,
+          "quota": 21,
+          "status": "verified",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_EnterData.pdf",
+          "note": "報名人數（一般生）見 116M_EnterData.pdf；招生名額見簡章 p.19"
         },
         "recommend116": {
           "applicants": null,
@@ -1274,28 +1279,28 @@
       },
       "dates": {
         "stage1_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-03T10:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_PAPER1031.pdf",
+          "note": "面試名單與個人面試時間公布於系網（簡章 p.19）"
         },
         "interview": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-12",
+          "status": "verified",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_PAPER1031.pdf",
+          "note": "簡章 p.19"
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-22",
+          "status": "verified",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_Schedule.pdf",
+          "note": "第二梯次放榜"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-31T17:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_Schedule.pdf",
+          "note": "第二梯次正取生網路報到／備取生入學意願登記 3/25 09:00～3/31 17:00；新生報到繳驗證件 4/21、4/22"
         }
       },
       "notes": null
@@ -1311,7 +1316,7 @@
       "college_url": null,
       "announcement_url": null,
       "assessment": "審查 ×1.00（無筆試、無面試）",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment_source": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_PAPER1031.pdf（p.27）",
       "match_keywords": [
         "生物產業機電",
         "生機系",
@@ -1320,18 +1325,18 @@
       "written_exams": [],
       "stats": {
         "y115": {
-          "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "applicants": 86,
+          "quota": 8,
+          "status": "verified",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/115/115M_EnterData.pdf",
+          "note": "報名人數（一般生）見 115M_EnterData.pdf；名額為 115 簡章一般生名額（115M_PAPER.pdf）"
         },
         "y116": {
-          "applicants": null,
+          "applicants": 100,
           "quota": 8,
-          "status": "待確認",
-          "source_url": null,
-          "note": "專案文件依中興 116 簡章記載一般生 8 名，待核對官方簡章"
+          "status": "verified",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_EnterData.pdf",
+          "note": "報名人數（一般生）見 116M_EnterData.pdf；名額含半導體、AI、機械領域擴充名額 2 名（簡章 p.27）"
         },
         "recommend116": {
           "applicants": null,
@@ -1350,27 +1355,29 @@
       "dates": {
         "stage1_release": {
           "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "status": "verified",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_PAPER1031.pdf",
+          "note": "只有審查，無第一階段篩選",
+          "na": true
         },
         "interview": {
           "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "status": "verified",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_PAPER1031.pdf",
+          "note": "無面試",
+          "na": true
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-03",
+          "status": "verified",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_Schedule.pdf",
+          "note": "第一梯次放榜"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-15T17:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_Schedule.pdf",
+          "note": "第一梯次正取生網路報到／備取生入學意願登記 3/8 09:00～3/15 17:00"
         }
       },
       "notes": null
@@ -1380,31 +1387,31 @@
       "school_id": "nchu",
       "department": "資料科學與資訊計算研究所",
       "group": null,
-      "code": null,
+      "code": "745",
       "department_url": "http://datascience.nchu.edu.tw/index.php",
       "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
-      "assessment": "審查 1＋面試 2",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "審查 ×1.00 ＋ 面試 ×2.00；依審查成績擇優面試",
+      "assessment_source": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_PAPER1031.pdf（p.36）",
       "match_keywords": [
         "資料科學與資訊計算"
       ],
       "written_exams": [],
       "stats": {
         "y115": {
-          "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "applicants": 96,
+          "quota": 8,
+          "status": "verified",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/115/115M_EnterData.pdf",
+          "note": "報名人數（一般生）見 115M_EnterData.pdf；名額為 115 簡章一般生名額（115M_PAPER.pdf）"
         },
         "y116": {
-          "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "applicants": 198,
+          "quota": 10,
+          "status": "verified",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_EnterData.pdf",
+          "note": "一般生；另有在職生 1 名、在職生報名 1 人（116M_EnterData.pdf、簡章 p.36）"
         },
         "recommend116": {
           "applicants": null,
@@ -1422,28 +1429,28 @@
       },
       "dates": {
         "stage1_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-03T10:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_PAPER1031.pdf",
+          "note": "面試名單與個人面試時間公布於所網（簡章 p.36）"
         },
         "interview": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-11",
+          "status": "verified",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_PAPER1031.pdf",
+          "note": "簡章 p.36"
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-22",
+          "status": "verified",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_Schedule.pdf",
+          "note": "第二梯次放榜"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-31T17:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_Schedule.pdf",
+          "note": "第二梯次正取生網路報到／備取生入學意願登記 3/25 09:00～3/31 17:00；新生報到繳驗證件 4/21、4/22"
         }
       },
       "notes": null
@@ -1453,13 +1460,13 @@
       "school_id": "ccu",
       "department": "電機工程學系",
       "group": "信號與智慧計算組",
-      "code": null,
-      "department_url": null,
-      "department_url_status": "待確認",
+      "code": "4120",
+      "department_url": "https://ee.ccu.edu.tw/",
+      "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
-      "assessment": "審查 100%",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "書面審查 100%（一階段，無複試）",
+      "assessment_source": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_part116.pdf（p.34）",
       "match_keywords": [
         "電機工程學系",
         "信號與智慧計算"
@@ -1474,11 +1481,11 @@
           "note": null
         },
         "y116": {
-          "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "applicants": 111,
+          "quota": 9,
+          "status": "verified",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1133/signup_no_gp116.pdf",
+          "note": "116 碩士班報名人數表「電機工程學系-信號與智慧計算組」一般生；招生名額見系所分則 p.34（https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_part116.pdf）"
         },
         "recommend116": {
           "applicants": null,
@@ -1497,27 +1504,29 @@
       "dates": {
         "stage1_release": {
           "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "status": "verified",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_times116.pdf",
+          "note": "審查一階段、無複試",
+          "na": true
         },
         "interview": {
           "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "status": "verified",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_times116.pdf",
+          "note": "無口試",
+          "na": true
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-02-24",
+          "status": "verified",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_times116.pdf",
+          "note": "無筆試系所第一次榜示（預定）（重要日程表 p.1）"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-22T17:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_times116.pdf",
+          "note": "錄取生網路報到意願登記 3/18 09:00～3/22 17:00；可報到名單 3/25 公告，現場驗證報到 4/8、4/9（重要日程表 p.1）"
         }
       },
       "notes": null
@@ -1527,13 +1536,13 @@
       "school_id": "ccu",
       "department": "電機工程學系",
       "group": "計算機工程組",
-      "code": null,
-      "department_url": null,
-      "department_url_status": "待確認",
+      "code": "4130",
+      "department_url": "https://ee.ccu.edu.tw/",
+      "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
-      "assessment": "審查 100%",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "書面審查 100%（一階段，無複試）",
+      "assessment_source": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_part116.pdf（p.35）",
       "match_keywords": [
         "電機工程學系",
         "計算機工程"
@@ -1548,11 +1557,11 @@
           "note": null
         },
         "y116": {
-          "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "applicants": 139,
+          "quota": 8,
+          "status": "verified",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1133/signup_no_gp116.pdf",
+          "note": "116 碩士班報名人數表「電機工程學系-計算機工程組」一般生；招生名額見系所分則 p.35（https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_part116.pdf）"
         },
         "recommend116": {
           "applicants": null,
@@ -1571,27 +1580,29 @@
       "dates": {
         "stage1_release": {
           "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "status": "verified",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_times116.pdf",
+          "note": "審查一階段、無複試",
+          "na": true
         },
         "interview": {
           "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "status": "verified",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_times116.pdf",
+          "note": "無口試",
+          "na": true
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-02-24",
+          "status": "verified",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_times116.pdf",
+          "note": "無筆試系所第一次榜示（預定）（重要日程表 p.1）"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-22T17:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_times116.pdf",
+          "note": "錄取生網路報到意願登記 3/18 09:00～3/22 17:00；可報到名單 3/25 公告，現場驗證報到 4/8、4/9（重要日程表 p.1）"
         }
       },
       "notes": null
@@ -1601,13 +1612,13 @@
       "school_id": "ccu",
       "department": "通訊工程學系",
       "group": "通訊乙組",
-      "code": null,
-      "department_url": null,
-      "department_url_status": "待確認",
+      "code": "4420",
+      "department_url": "https://comm.ccu.edu.tw/",
+      "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
-      "assessment": "審查 100%",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "書面審查 100%（一階段，無複試）",
+      "assessment_source": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_part116.pdf（p.45）",
       "match_keywords": [
         "通訊工程學系",
         "通訊乙組"
@@ -1623,10 +1634,10 @@
         },
         "y116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 8,
+          "status": "verified",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_part116.pdf",
+          "note": "招生名額見系所分則 p.45；116 報名人數表只列「通訊系統組」134 人、「通訊網路組」82 人，與簡章組名（通訊甲組／乙組）不同，未確認對應關係，因此不填報名人數"
         },
         "recommend116": {
           "applicants": null,
@@ -1645,27 +1656,29 @@
       "dates": {
         "stage1_release": {
           "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "status": "verified",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_times116.pdf",
+          "note": "審查一階段、無複試",
+          "na": true
         },
         "interview": {
           "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "status": "verified",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_times116.pdf",
+          "note": "無口試",
+          "na": true
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-02-24",
+          "status": "verified",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_times116.pdf",
+          "note": "無筆試系所第一次榜示（預定）（重要日程表 p.1）"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-22T17:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_times116.pdf",
+          "note": "錄取生網路報到意願登記 3/18 09:00～3/22 17:00；可報到名單 3/25 公告，現場驗證報到 4/8、4/9（重要日程表 p.1）"
         }
       },
       "notes": null
@@ -1676,12 +1689,12 @@
       "department": "海洋環境及工程學系",
       "group": null,
       "code": null,
-      "department_url": null,
-      "department_url_status": "待確認",
+      "department_url": "https://maev.nsysu.edu.tw/",
+      "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
-      "assessment": "審查 30%＋面試 70%",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "第一階段 審查 30% → 至多前 20 名參加第二階段 面試 70%",
+      "assessment_source": "https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_master/TXpNME1URXhObVZzWlY5aWNtbGxabDloWTJGZmJXRnpkR1Z5TWpBeU5qRXhNakE9.pdf（p.71）",
       "match_keywords": [
         "海洋環境及工程",
         "海工系"
@@ -1697,10 +1710,10 @@
         },
         "y116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 4,
+          "status": "verified",
+          "source_url": "https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_master/TXpNME1URXhObVZzWlY5aWNtbGxabDloWTJGZmJXRnpkR1Z5TWpBeU5qRXhNakE9.pdf",
+          "note": "海工碩一般生 4 名，與離岸風電碩（1 名）聯合招生（簡章 p.71）"
         },
         "recommend116": {
           "applicants": null,
@@ -1718,28 +1731,28 @@
       },
       "dates": {
         "stage1_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-05T12:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_master/TXpNME1URXhObVZzWlY5aWNtbGxabDloWTJGZmJXRnpkR1Z5TWpBeU5qRXhNakE9.pdf",
+          "note": "公布通過第一階段篩選榜單（簡章 p.1，預定）"
         },
         "interview": {
           "value": null,
           "status": "待確認",
-          "source_url": null,
-          "note": null
+          "source_url": "https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_master/TXpNME1URXhObVZzWlY5aWNtbGxabDloWTJGZmJXRnpkR1Z5TWpBeU5qRXhNakE9.pdf",
+          "note": "面試於 3/8～3/14 間辦理（各系所以 1 天為原則），系網最晚於面試前 3 天公告（簡章 p.1、p.71）"
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-24T12:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_master/TXpNME1URXhObVZzWlY5aWNtbGxabDloWTJGZmJXRnpkR1Z5TWpBeU5qRXhNakE9.pdf",
+          "note": "二階段考試系所公布榜單（簡章 p.1，預定）"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-04-09",
+          "status": "verified",
+          "source_url": "https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_master/TXpNME1URXhObVZzWlY5aWNtbGxabDloWTJGZmJXRnpkR1Z5TWpBeU5qRXhNakE9.pdf",
+          "note": "二階段正取生報到 4/7～4/9（簡章 p.1）"
         }
       },
       "notes": null
@@ -1750,12 +1763,12 @@
       "department": "機械與機電工程學系",
       "group": "丙組（控制組）",
       "code": null,
-      "department_url": null,
-      "department_url_status": "待確認",
+      "department_url": "https://mem.nsysu.edu.tw/",
+      "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
       "assessment": "審查 100%",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment_source": "https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_master/TXpNME1URXhObVZzWlY5aWNtbGxabDloWTJGZmJXRnpkR1Z5TWpBeU5qRXhNakE9.pdf（p.41）",
       "match_keywords": [
         "機械與機電工程",
         "機電系"
@@ -1771,10 +1784,10 @@
         },
         "y116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 9,
+          "status": "verified",
+          "source_url": "https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_master/TXpNME1URXhObVZzWlY5aWNtbGxabDloWTJGZmJXRnpkR1Z5TWpBeU5qRXhNakE9.pdf",
+          "note": "丙組（控制組）一般生（簡章 p.41）"
         },
         "recommend116": {
           "applicants": null,
@@ -1793,27 +1806,29 @@
       "dates": {
         "stage1_release": {
           "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "status": "verified",
+          "source_url": "https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_master/TXpNME1URXhObVZzWlY5aWNtbGxabDloWTJGZmJXRnpkR1Z5TWpBeU5qRXhNakE9.pdf",
+          "note": "一階段考試系所，只有審查",
+          "na": true
         },
         "interview": {
           "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "status": "verified",
+          "source_url": "https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_master/TXpNME1URXhObVZzWlY5aWNtbGxabDloWTJGZmJXRnpkR1Z5TWpBeU5qRXhNakE9.pdf",
+          "note": "無面試",
+          "na": true
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-05T12:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_master/TXpNME1URXhObVZzWlY5aWNtbGxabDloWTJGZmJXRnpkR1Z5TWpBeU5qRXhNakE9.pdf",
+          "note": "一階段考試系所公布榜單（簡章 p.1，預定）"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-19",
+          "status": "verified",
+          "source_url": "https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_master/TXpNME1URXhObVZzWlY5aWNtbGxabDloWTJGZmJXRnpkR1Z5TWpBeU5qRXhNakE9.pdf",
+          "note": "一階段正取生報到 3/17～3/19（簡章 p.1）"
         }
       },
       "notes": null
@@ -1823,13 +1838,13 @@
       "school_id": "ntust",
       "department": "人工智慧跨域科技研究所",
       "group": null,
-      "code": null,
-      "department_url": null,
-      "department_url_status": "待確認",
+      "code": "5200",
+      "department_url": "https://innc.ntust.edu.tw/",
+      "department_url_status": "verified",
       "college_url": "https://innc.ntust.edu.tw/",
       "announcement_url": null,
-      "assessment": "審查 60%＋口試 40%",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "審查 60%＋口試 40%；審查前 50% 名額內得直接錄取免口試；得不足額錄取",
+      "assessment_source": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2674/143224768.pdf（p.48）",
       "match_keywords": [
         "人工智慧跨域科技"
       ],
@@ -1844,10 +1859,10 @@
         },
         "y116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 14,
+          "status": "verified",
+          "source_url": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2674/143224768.pdf",
+          "note": "招生名額（簡章 p.48）"
         },
         "recommend116": {
           "applicants": null,
@@ -1865,28 +1880,28 @@
       },
       "dates": {
         "stage1_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-02-15T11:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2674/143224768.pdf",
+          "note": "公告合於口試名單及口試時間表（簡章 p.2）"
         },
         "interview": {
           "value": null,
           "status": "待確認",
-          "source_url": null,
-          "note": null
+          "source_url": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2674/143224768.pdf",
+          "note": "口試在 2/19～2/21 間，由各系所自訂並於 2/15 網路公告（簡章 p.2）"
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-12T11:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2674/143224768.pdf",
+          "note": "放榜（簡章 p.2）"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-23T15:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2674/143224768.pdf",
+          "note": "正取生報到意願、備取生遞補意願網路登記截止（簡章 p.2）"
         }
       },
       "notes": null
@@ -1896,13 +1911,13 @@
       "school_id": "ntust",
       "department": "資訊工程系",
       "group": null,
-      "code": null,
-      "department_url": null,
-      "department_url_status": "待確認",
+      "code": "1500",
+      "department_url": "https://www.csie.ntust.edu.tw/",
+      "department_url_status": "verified",
       "college_url": null,
       "announcement_url": null,
-      "assessment": "審查 50%＋口試 50%",
-      "assessment_source": "專案文件《二推_各系所書審規定總表》（整理自各校 116 簡章；台大依 114 簡章）",
+      "assessment": "口試 50%＋審查 50%；審查前 50% 名額內直接錄取免口試",
+      "assessment_source": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2674/143224768.pdf（p.34）",
       "match_keywords": [
         "資訊工程系",
         "資工系"
@@ -1918,10 +1933,10 @@
         },
         "y116": {
           "applicants": null,
-          "quota": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "quota": 55,
+          "status": "verified",
+          "source_url": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2674/143224768.pdf",
+          "note": "招生名額（簡章 p.34）"
         },
         "recommend116": {
           "applicants": null,
@@ -1939,28 +1954,28 @@
       },
       "dates": {
         "stage1_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-02-15T11:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2674/143224768.pdf",
+          "note": "公告合於口試名單及口試時間表（簡章 p.2）"
         },
         "interview": {
           "value": null,
           "status": "待確認",
-          "source_url": null,
-          "note": null
+          "source_url": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2674/143224768.pdf",
+          "note": "口試在 2/19～2/21 間，由各系所自訂並於 2/15 網路公告（簡章 p.2）"
         },
         "final_release": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-12T11:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2674/143224768.pdf",
+          "note": "放榜（簡章 p.2）"
         },
         "enroll_deadline": {
-          "value": null,
-          "status": "待確認",
-          "source_url": null,
-          "note": null
+          "value": "2027-03-23T15:00:00+08:00",
+          "status": "verified",
+          "source_url": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2674/143224768.pdf",
+          "note": "正取生報到意願、備取生遞補意願網路登記截止（簡章 p.2）"
         }
       },
       "notes": null

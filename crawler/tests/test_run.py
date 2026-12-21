@@ -66,7 +66,7 @@ def test_failure_isolation_keeps_previous_data(data_dir):
     bad = {"id": "bad", "school_id": "ncu", "url": "https://down.example.edu.tw/"}
     pages = {LIST_URL: html_resp(LIST_URL, PAGE_V1), DETAIL: html_resp(DETAIL, "<p>x</p>"), PDF_URL: pdf_resp(),
              "https://down.example.edu.tw/": html_resp("https://down.example.edu.tw/",
-                                                       '<a href="/n/1">116學年度碩士班錄取名單公告</a>')}
+                                                       '<li>116-03-10 <a href="/n/1">116學年度碩士班錄取名單公告</a></li>')}
     state = State(data_dir)
     Crawler(state, cfg(good, bad), FakeFetcher(pages)).run()
     state.save()

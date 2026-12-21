@@ -13,7 +13,7 @@ from urllib.parse import urljoin, urldefrag
 
 from bs4 import BeautifulSoup, Tag
 
-from .classify import is_admission_related
+from .classify import is_admission_related, is_relevant_title
 from .timeutil import parse_date
 
 _WS = re.compile(r"\s+")
@@ -99,9 +99,18 @@ def parse_generic(html: str, base_url: str, cfg: dict | None = None) -> list[Raw
         if len(title) < min_len:
             continue
         context = _container_text(a)
-        if not is_admission_related(title + " " + context, extra_kw):
+        # 預設只看標題是否含招生關鍵字（周圍文字常混入其他公告，會誤判）；
+        # 系所網站等需要參考上下文時，可在 sources.yaml 設定 match_context: true
+        scope = title + " " + context if cfg.get("match_context") else title
+        if not is_admission_related(scope, extra_kw):
             continue
-        items.append(RawItem(title=title, url=_abs(base_url, href), date=_date_iso(context), context=context))
+        if not cfg.get("keep_other_tracks") and not is_relevant_title(title, int(cfg.get("min_year", 116))):
+            continue
+        date = _date_iso(context)
+        # 導覽列、選單連結通常沒有日期；預設只收有日期的公告（require_date: false 可關閉）
+        if date is None and cfg.get("require_date", True):
+            continue
+        items.append(RawItem(title=title, url=_abs(base_url, href), date=date, context=context))
     return items
 
 

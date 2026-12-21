@@ -97,7 +97,11 @@ export default function App() {
     if (!data) return null;
     const events = buildEvents(data);
     const schoolOf = (pid: string | null) => data.doc.programs.find((p) => p.id === pid)?.school_id ?? null;
-    return { data, events, conflicts: detectConflicts(events, schoolOf), go };
+    const deptOf = (pid: string | null) => {
+      const p = data.doc.programs.find((x) => x.id === pid);
+      return p ? `${p.school_id}|${p.department}` : null;
+    };
+    return { data, events, conflicts: detectConflicts(events, schoolOf, deptOf), go };
   }, [data]); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (error) return <div className="p-8 text-rose-600">載入失敗：{error}</div>;

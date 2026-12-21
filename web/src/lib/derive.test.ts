@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
-import { buildEvents, changePct, detectConflicts, rate, resolveNumber } from "./derive";
+import { buildEvents, changePct, detectConflicts, rate, resolveDate, resolveNumber } from "./derive";
 import type { AppData, ProgramsDoc, TrackerEvent } from "./types";
 
 const doc: ProgramsDoc = JSON.parse(readFileSync(new URL("../../../data/programs.json", import.meta.url), "utf-8"));
@@ -20,18 +20,26 @@ describe("rate / change", () => {
 });
 
 describe("resolveNumber", () => {
-  it("自動擷取值優先於待確認種子值，候選不會變成數值", () => {
-    const p = doc.programs.find((x) => x.id === "nchu-bime")!;
-    expect(resolveNumber(p, {}, "y116", "quota").value).toBe(8);
-    expect(resolveNumber(p, {}, "y116", "quota").status).toBe("待確認");
-    const facts = { "nchu-bime": { "y116.quota": [
+  it("已核對的簡章值優先；空值才採用自動擷取，候選不會變成數值", () => {
+    const p = doc.programs.find((x) => x.id === "ccu-comm-b")!;
+    expect(resolveNumber(p, {}, "y116", "quota")).toMatchObject({ value: 8, status: "verified" });
+    expect(resolveNumber(p, {}, "y116", "applicants").value).toBeNull();
+    const facts = { "ccu-comm-b": { "y116.applicants": [
       { value: null, status: "待確認" as const, method: "heuristic_line", source_url: "https://x/a.pdf", extracted_at: "2026-12-21T12:00:00+08:00" },
-      { value: 9, status: "auto" as const, method: "rule", source_url: "https://x/b.pdf", extracted_at: "2026-12-21T12:00:00+08:00" },
+      { value: 82, status: "auto" as const, method: "rule", source_url: "https://x/b.pdf", extracted_at: "2026-12-21T12:00:00+08:00" },
+    ], "y116.quota": [
+      { value: 99, status: "auto" as const, method: "rule", source_url: "https://x/c.pdf", extracted_at: "2026-12-21T12:00:00+08:00" },
     ] } };
-    const r = resolveNumber(p, facts, "y116", "quota");
-    expect(r.value).toBe(9);
+    const r = resolveNumber(p, facts, "y116", "applicants");
+    expect(r.value).toBe(82);
     expect(r.sourceUrl).toBe("https://x/b.pdf");
     expect(r.candidates).toHaveLength(1);
+    expect(resolveNumber(p, facts, "y116", "quota").value).toBe(8); // 已核對值不被覆蓋
+  });
+  it("無此階段的日期不產生事件", () => {
+    const p = doc.programs.find((x) => x.id === "nchu-bime")!;
+    expect(resolveDate(p, {}, "interview").na).toBe(true);
+    expect(buildEvents(base).some((e) => e.programId === "nchu-bime" && e.type === "interview")).toBe(false);
   });
 });
 

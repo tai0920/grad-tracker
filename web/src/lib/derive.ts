@@ -7,6 +7,7 @@ export interface Resolved<T> {
   note: string | null;
   origin: "seed" | "crawler" | "none";
   candidates: Fact[]; // 待確認候選（爬蟲啟發式）
+  na?: boolean; // 此系所沒有這個階段
 }
 
 const none = <T,>(candidates: Fact[] = []): Resolved<T> => ({ value: null, status: "待確認", sourceUrl: null, note: null, origin: "none", candidates });
@@ -43,11 +44,12 @@ export function resolveDate(p: Program, facts: AppData["facts"], key: DateKey): 
   const fs = facts[p.id]?.[`dates.${key}`] ?? [];
   const auto = fs.find((f) => f.status === "auto" && typeof f.value === "string");
   const candidates = fs.filter((f) => f.status === "待確認");
+  if (seed.na) return { value: null, status: "verified", sourceUrl: seed.source_url, note: seed.note ?? null, origin: "seed", candidates: [], na: true };
   if (seed.value && seed.status === "verified")
     return { value: seed.value, status: "verified", sourceUrl: seed.source_url, note: seed.note ?? null, origin: "seed", candidates };
   if (auto) return { value: auto.value as string, status: "auto", sourceUrl: auto.source_url, note: auto.excerpt ?? null, origin: "crawler", candidates };
   if (seed.value) return { value: seed.value, status: seed.status, sourceUrl: seed.source_url, note: seed.note ?? null, origin: "seed", candidates };
-  return none(candidates);
+  return { ...none<string>(candidates), sourceUrl: seed.source_url, note: seed.note ?? null };
 }
 
 /** 預估錄取率 = 招生名額 ÷ 報名人數。任一值缺漏就回傳 null（不推測）。 */
@@ -121,13 +123,16 @@ export interface Conflict {
 }
 
 /** 撞期偵測：只檢查需要本人到場的筆試與面試。 */
-export function detectConflicts(events: TrackerEvent[], schoolOf: (pid: string | null) => string | null): Conflict[] {
+export function detectConflicts(events: TrackerEvent[], schoolOf: (pid: string | null) => string | null,
+  deptOf: (pid: string | null) => string | null = () => null): Conflict[] {
   const attend = events.filter((e) => e.type === "written_exam" || e.type === "interview");
   const out: Conflict[] = [];
   for (let i = 0; i < attend.length; i++) {
     for (let j = i + 1; j < attend.length; j++) {
       const a = attend[i], b = attend[j];
       if (dayKey(a.start) !== dayKey(b.start)) continue;
+      // 同一系所不同組別（例如水利甲、乙組）通常是同一場面試，不視為撞期
+      if (a.programId !== b.programId && deptOf(a.programId) && deptOf(a.programId) === deptOf(b.programId)) continue;
       if (!a.allDay && !b.allDay && a.end && b.end) {
         const overlap = toMs(a.start) < toMs(b.end) && toMs(b.start) < toMs(a.end);
         if (overlap) { out.push({ a, b, level: "overlap", message: "時間重疊" }); continue; }

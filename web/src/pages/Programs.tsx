@@ -27,14 +27,17 @@ function Ratio({ a, q, r }: { a: Resolved<number>; q: Resolved<number>; r: numbe
     const cands = [...a.candidates, ...q.candidates];
     return <Traceable r={{ ...a, candidates: cands }} />;
   }
-  const statuses = [a.status, q.status];
-  const worst = statuses.includes("待確認") ? "待確認" : statuses.includes("auto") ? "auto" : "verified";
+  // 只依「有值」的欄位決定標記；缺的那一半另外註明，不推測
+  const present = [a, q].filter((x) => x.value !== null);
+  const st = present.some((x) => x.status === "待確認") ? "待確認" : present.some((x) => x.status === "auto") ? "auto" : "verified";
   return (
-    <span className="inline-flex flex-wrap items-center gap-1 whitespace-nowrap">
-      <span className="tabular-nums">{a.value ?? "?"}／{q.value ?? "?"}</span>
-      <span className="muted text-xs tabular-nums">{fmtPct(r)}</span>
-      <ValueBadge status={worst} />
+    <span className="inline-flex flex-wrap items-center gap-1">
+      <span className="whitespace-nowrap tabular-nums">{a.value ?? "—"}／{q.value ?? "—"}</span>
+      {r !== null && <span className="muted text-xs tabular-nums">{fmtPct(r)}</span>}
+      <ValueBadge status={st} />
       <SourceLink url={a.sourceUrl ?? q.sourceUrl} />
+      {a.value === null && <span className="muted block w-full text-[11px]">報名人數尚未公布</span>}
+      {q.value === null && <span className="muted block w-full text-[11px]">名額待確認</span>}
     </span>
   );
 }
