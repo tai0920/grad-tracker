@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "announcements.json",
+  "type": "object",
+  "required": ["announcements"],
+  "properties": {
+    "announcements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "source_id", "title", "url", "category", "first_seen_at", "last_seen_at", "revision", "program_ids"],
+        "properties": {
+          "id": {"type": "string"},
+          "url": {"type": "string", "pattern": "^https?://"},
+          "date": {"type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+          "program_ids": {"type": "array", "items": {"type": "string"}},
+          "revision": {"type": "integer", "minimum": 1}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,171 @@
+# 爬蟲來源設定（每個來源可獨立設定解析規則）
+#
+# 欄位說明
+#   id            唯一識別碼
+#   school_id     對應 data/programs.json 的 schools[].id
+#   program_ids   （選填）此來源只屬於哪些系所；省略時依系所關鍵字自動比對，比對不到視為全校公告
+#   require_match （選填）true 時只保留比對得到本人系所的公告（適合學院共用網站）
+#   type          html（預設）｜ pdf（監看單一檔案）｜ dynamic（需 JavaScript，使用 Playwright）
+#   list_selector / item_selector / title_selector / date_selector / link_selector
+#                 （選填）CSS selector；未設定則使用通用規則（找含招生關鍵字的連結與日期）
+#   keywords      （選填）通用規則額外的招生關鍵字
+#   fetch_details 是否下載公告內頁或 PDF 做內容比對與擷取（預設 true）
+#   max_details   每次執行最多下載幾個內頁（預設見 defaults）
+#   expect_items  頁面上找不到任何公告時是否視為失敗（預設 true；系所首頁建議 false）
+#   extract_rules （選填）明確的擷取規則，命中才會自動填值（status=auto），例如：
+#       - program_id: nthu-ieem-c
+#         field: y116.applicants          # 可用欄位見 tracker/extract.py
+#         categories: [applicants]
+#         pattern: "0521\\s*工業工程[^\\n]*?(?P<value>\\d+)\\s*人"
+#   enabled       false 可暫停
+#
+# 網址查證狀態：下列網址均來自官方簡章或官方網頁的搜尋結果（2026-12-21 查證）。
+# 多數設定為網站首頁，待你在瀏覽器確認公告列表頁的實際網址後，可改成更精確的列表頁，
+# 並視需要補上 selector。未查證到的系所官網不列入（見 README「待確認清單」）。
+
+defaults:
+  min_interval_seconds: 3      # 同一主機兩次請求的最小間隔
+  connect_timeout_seconds: 10
+  read_timeout_seconds: 30
+  retries: 3                   # 網路錯誤與 429/5xx 重試（指數退避）
+  max_file_mb: 30
+  max_details_per_source: 8
+  refetch_days: 21             # 首次出現 21 天內的公告會持續比對內文是否修改
+
+sources:
+  # ---------- 各校招生網站 ----------
+  - id: ntu-exam
+    name: 台大 招生資訊（exam.aca）
+    school_id: ntu
+    url: https://exam.aca.ntu.edu.tw/
+  - id: ntu-aca
+    name: 台大 教務處
+    school_id: ntu
+    url: https://www.aca.ntu.edu.tw/
+    expect_items: false
+  - id: nthu-adms
+    name: 清大 招生策略中心
+    school_id: nthu
+    url: https://adms.site.nthu.edu.tw/
+  - id: nycu-exam
+    name: 陽明交大 招生資訊網
+    school_id: nycu
+    url: https://exam.nycu.edu.tw/
+  - id: ncku-adms
+    name: 成大 招生資訊網
+    school_id: ncku
+    url: https://adms-acad.ncku.edu.tw/
+  - id: ncu-admission
+    name: 中央 招生資訊網
+    school_id: ncu
+    url: https://admission.ncu.edu.tw/
+  - id: nchu-recruit
+    name: 中興 招生資訊網
+    school_id: nchu
+    url: https://recruit.nchu.edu.tw/
+  - id: ccu-exams
+    name: 中正 招生組
+    school_id: ccu
+    url: https://exams.ccu.edu.tw/
+  - id: nsysu-exam
+    name: 中山 招生考試
+    school_id: nsysu
+    url: https://exam-acad.nsysu.edu.tw/
+  - id: ntust-admission
+    name: 台科 入學資訊網
+    school_id: ntust
+    url: https://www.admission.ntust.edu.tw/
+
+  # ---------- 116 簡章（監看修訂／勘誤） ----------
+  - id: nthu-brochure-116
+    name: 清大 116 碩士班考試簡章
+    school_id: nthu
+    type: pdf
+    url: https://adms.site.nthu.edu.tw/var/file/207/1207/img/342/202159932.pdf
+    program_ids: [nthu-ieem-c, nthu-pme-g, nthu-ilst]
+  - id: ncu-brochure-116
+    name: 中央 116 碩士班考試簡章
+    school_id: ncu
+    type: pdf
+    url: https://admission.ncu.edu.tw/static/file/24/1024/img/458/455320457.pdf
+    program_ids: [ncu-aiip, ncu-ihos, ncu-lst]
+  - id: nsysu-brochure-116
+    name: 中山 116 碩士班考試簡章
+    school_id: nsysu
+    type: pdf
+    url: https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_master/TXpNME1URXhObVZzWlY5aWNtbGxabDloWTJGZmJXRnpkR1Z5TWpBeU5qRXhNakE9.pdf
+    program_ids: [nsysu-mee, nsysu-mem-c]
+
+  # ---------- 系所網站（已查證） ----------
+  - id: ntu-esoe
+    name: 台大 工科海洋系
+    school_id: ntu
+    url: https://homepage.ntu.edu.tw/~ntuesoe/tw/
+    program_ids: [ntu-esoe-d]
+    expect_items: false
+  - id: nthu-ieem
+    name: 清大 工工系
+    school_id: nthu
+    url: https://ieem.site.nthu.edu.tw/
+    program_ids: [nthu-ieem-c]
+    expect_items: false
+  - id: nthu-pme
+    name: 清大 動機系
+    school_id: nthu
+    url: https://pme.site.nthu.edu.tw/
+    program_ids: [nthu-pme-g]
+    expect_items: false
+  - id: nthu-ilst
+    name: 清大 學科所
+    school_id: nthu
+    url: https://ilst.site.nthu.edu.tw/
+    program_ids: [nthu-ilst]
+    expect_items: false
+  - id: nycu-edu
+    name: 陽明交大 教育所 招生訊息
+    school_id: nycu
+    url: https://education.nycu.edu.tw/category/announcement/admission/
+    program_ids: [nycu-edu-d]
+    expect_items: false
+  - id: nycu-robotics
+    name: 陽明交大 機器人學程
+    school_id: nycu
+    url: https://robotics.nycu.edu.tw/
+    program_ids: [nycu-robotics]
+    expect_items: false
+  - id: ncku-hyd
+    name: 成大 水利系
+    school_id: ncku
+    url: https://web.hyd.ncku.edu.tw/
+    program_ids: [ncku-hyd-a, ncku-hyd-b]
+    expect_items: false
+  - id: ncu-lst
+    name: 中央 網學所
+    school_id: ncu
+    url: https://www.lst.ncu.edu.tw/
+    program_ids: [ncu-lst]
+    expect_items: false
+  - id: nchu-mis
+    name: 中興 資管系
+    school_id: nchu
+    url: http://mis.nchu.edu.tw/
+    program_ids: [nchu-mis]
+    expect_items: false
+  - id: nchu-bime
+    name: 中興 生機系
+    school_id: nchu
+    url: https://bimewww.nchu.edu.tw/
+    program_ids: [nchu-bime]
+    expect_items: false
+  - id: nchu-dsic
+    name: 中興 資料科學與資訊計算所
+    school_id: nchu
+    url: http://datascience.nchu.edu.tw/index.php
+    program_ids: [nchu-dsic]
+    expect_items: false
+  - id: ntust-innc
+    name: 台科 產學創新學院（含 AI 跨域所）
+    school_id: ntust
+    url: https://innc.ntust.edu.tw/
+    require_match: true
+    expect_items: false

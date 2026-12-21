@@ -1,0 +1,14 @@
+# 相依套件與建置輸出
+node_modules/
+web/dist/
+web/public/data/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# 個人資料：匯出的個人紀錄 JSON 絕對不要提交
+grad-tracker-personal-*.json
+*.personal.json
+personal/
+.env

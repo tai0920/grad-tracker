@@ -1,0 +1,2 @@
+# 只有 sources.yaml 中有 type: dynamic 的來源時才需要
+playwright>=1.44

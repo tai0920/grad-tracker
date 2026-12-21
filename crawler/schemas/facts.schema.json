@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "facts.json",
+  "type": "object",
+  "required": ["facts"],
+  "properties": {
+    "facts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["status", "source_url", "extracted_at", "method"],
+            "properties": {
+              "status": {"enum": ["auto", "待確認"]},
+              "source_url": {"type": "string", "pattern": "^https?://"}
+            }
+          }
+        }
+      }
+    }
+  }
+}

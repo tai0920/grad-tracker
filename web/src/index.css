@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --surface-1: #ffffff;
+  --text-primary: #191919;
+  --text-secondary: #666666;
+  --grid: #e5e5e5;
+  /* 圖表與事件顏色：使用驗證過的類別色票，依固定順序分配 */
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --ev-1: #257de0;
+  --ev-2: #f47230;
+  --ev-3: #00b894;
+  --ev-4: #f2a600;
+  --ev-5: #ee7fac;
+  --ev-6: #8a8a8a;
+  color-scheme: light;
+}
+.dark {
+  --surface-1: #191919;
+  --text-primary: #efefef;
+  --text-secondary: #9c9c9c;
+  --grid: #333333;
+  --series-1: #338ced;
+  --series-2: #e76624;
+  --ev-1: #338ced;
+  --ev-2: #e76624;
+  --ev-3: #00a888;
+  --ev-4: #d28e05;
+  --ev-5: #e24d8b;
+  --ev-6: #777777;
+  color-scheme: dark;
+}
+
+html { font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif; }
+body { @apply bg-zinc-50 text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100; }
+
+.card { @apply rounded-xl border border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-900; }
+.btn { @apply inline-flex items-center gap-1.5 rounded-lg border border-zinc-300 bg-white px-3 py-1.5 text-sm font-medium hover:bg-zinc-50 disabled:opacity-50 dark:border-zinc-700 dark:bg-zinc-900 dark:hover:bg-zinc-800; }
+.btn-primary { @apply inline-flex items-center gap-1.5 rounded-lg bg-zinc-900 px-3 py-1.5 text-sm font-medium text-white hover:bg-zinc-700 dark:bg-zinc-100 dark:text-zinc-900 dark:hover:bg-zinc-300; }
+.input { @apply rounded-lg border border-zinc-300 bg-white px-2.5 py-1.5 text-sm outline-none focus:border-zinc-500 dark:border-zinc-700 dark:bg-zinc-900; }
+.link { @apply text-sky-700 underline-offset-2 hover:underline dark:text-sky-400; }
+.muted { @apply text-zinc-500 dark:text-zinc-400; }
+
+.ev-dot { display: inline-block; width: 8px; height: 8px; border-radius: 9999px; flex: none; }
+.ev-chip { border-left: 3px solid var(--c); }
+
+th.sortable { cursor: pointer; user-select: none; }

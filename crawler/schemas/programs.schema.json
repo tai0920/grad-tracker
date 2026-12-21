@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "programs.json",
+  "type": "object",
+  "required": ["schema_version", "academic_year", "schools", "programs"],
+  "$defs": {
+    "url": {"type": ["string", "null"], "pattern": "^https?://"},
+    "status": {"enum": ["verified", "auto", "待確認"]},
+    "stat": {
+      "type": "object",
+      "required": ["applicants", "quota", "status", "source_url"],
+      "properties": {
+        "applicants": {"type": ["integer", "null"], "minimum": 0},
+        "quota": {"type": ["integer", "null"], "minimum": 0},
+        "status": {"$ref": "#/$defs/status"},
+        "source_url": {"$ref": "#/$defs/url"},
+        "note": {"type": ["string", "null"]}
+      }
+    },
+    "date": {
+      "type": "object",
+      "required": ["value", "status", "source_url"],
+      "properties": {
+        "value": {"type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}(T\\d{2}:\\d{2}(:\\d{2})?([+-]\\d{2}:\\d{2})?)?$"},
+        "status": {"$ref": "#/$defs/status"},
+        "source_url": {"$ref": "#/$defs/url"},
+        "note": {"type": ["string", "null"]}
+      }
+    }
+  },
+  "properties": {
+    "schema_version": {"const": 1},
+    "academic_year": {"type": "integer"},
+    "schools": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "short", "name", "admission_url"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+          "admission_url": {"$ref": "#/$defs/url"},
+          "office_url": {"$ref": "#/$defs/url"},
+          "brochure_116_url": {"$ref": "#/$defs/url"}
+        }
+      }
+    },
+    "programs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "school_id", "department", "match_keywords", "written_exams", "stats", "dates"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+          "code": {"type": ["string", "null"]},
+          "department_url": {"$ref": "#/$defs/url"},
+          "college_url": {"$ref": "#/$defs/url"},
+          "announcement_url": {"$ref": "#/$defs/url"},
+          "match_keywords": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 2}},
+          "written_exams": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["subject", "start", "end", "status"],
+              "properties": {
+                "start": {"type": "string", "format": "date-time"},
+                "end": {"type": "string", "format": "date-time"},
+                "status": {"$ref": "#/$defs/status"},
+                "source_url": {"$ref": "#/$defs/url"}
+              }
+            }
+          },
+          "stats": {
+            "type": "object",
+            "required": ["y115", "y116", "recommend116", "reflux116"],
+            "properties": {
+              "y115": {"$ref": "#/$defs/stat"},
+              "y116": {"$ref": "#/$defs/stat"},
+              "recommend116": {"$ref": "#/$defs/stat"},
+              "reflux116": {
+                "type": "object",
+                "required": ["count", "status", "source_url"],
+                "properties": {"count": {"type": ["integer", "null"], "minimum": 0}, "status": {"$ref": "#/$defs/status"}}
+              }
+            }
+          },
+          "dates": {
+            "type": "object",
+            "required": ["stage1_release", "interview", "final_release", "enroll_deadline"],
+            "additionalProperties": {"$ref": "#/$defs/date"}
+          }
+        }
+      }
+    }
+  }
+}
