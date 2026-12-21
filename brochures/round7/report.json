@@ -1,0 +1,5 @@
+{
+  "nycu-116": "FAIL FetchError: 網路錯誤：ConnectTimeout: HTTPSConnectionPool(host='exam.nycu.edu.tw', port=443): Max retries exceeded with url: /apfiles/getFile.aspx?type=1&id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a (Caused by ConnectTimeoutError(<HTTPSConnection(host='exam.nycu.edu.tw', port=443) at 0x7f05d9116030>, 'Connection to exam.nycu.edu.tw timed out. (connect timeout=10)'))",
+  "ntu-quota": "ok 1 pages",
+  "ntu-schedule": "ok 2 pages"
+}
