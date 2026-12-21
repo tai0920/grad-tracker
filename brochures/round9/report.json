@@ -1,0 +1,806 @@
+{
+  "pdf_urls": [],
+  "selects": {},
+  "links": [
+    [
+      "◆ 101 中國文學系碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/101.pdf"
+    ],
+    [
+      "◆ 102 外國語文學系碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/102.pdf"
+    ],
+    [
+      "◆ 103 歷史學系碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/103.pdf"
+    ],
+    [
+      "◆ 104 哲學系碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/104.pdf"
+    ],
+    [
+      "◆ 105 哲學系碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/105.pdf"
+    ],
+    [
+      "◆ 106 人類學系碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/106.pdf"
+    ],
+    [
+      "◆ 107 圖書資訊學系碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/107.pdf"
+    ],
+    [
+      "◆ 108 圖書資訊學系碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/108.pdf"
+    ],
+    [
+      "◆ 109 日本語文學系碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/109.pdf"
+    ],
+    [
+      "◆ 110 戲劇學系碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/110.pdf"
+    ],
+    [
+      "◆ 111 藝術史研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/111.pdf"
+    ],
+    [
+      "◆ 112 語言學研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/112.pdf"
+    ],
+    [
+      "◆ 113 音樂學研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/113.pdf"
+    ],
+    [
+      "◆ 114 臺灣文學研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/114.pdf"
+    ],
+    [
+      "◆ 115 華語教學碩士學位學程",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/115.pdf"
+    ],
+    [
+      "◆ 116 翻譯碩士學位學程 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/116.pdf"
+    ],
+    [
+      "◆ 117 翻譯碩士學位學程 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/117.pdf"
+    ],
+    [
+      "◆ 201 數學系碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/201.pdf"
+    ],
+    [
+      "◆ 202 物理學系、天文物理研究所及應用物理學研究所碩士班聯合招生",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/202.pdf"
+    ],
+    [
+      "◆ 203 化學系碩士班 化學組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/203.pdf"
+    ],
+    [
+      "◆ 204 化學系碩士班 化學生物學組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/204.pdf"
+    ],
+    [
+      "◆ 205 地質科學系碩士班 地質組及應用地質組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/205.pdf"
+    ],
+    [
+      "◆ 206 心理學系碩士班 一般甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/206.pdf"
+    ],
+    [
+      "◆ 207 心理學系碩士班 一般乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/207.pdf"
+    ],
+    [
+      "◆ 208 心理學系碩士班 一般丙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/208.pdf"
+    ],
+    [
+      "◆ 209 心理學系碩士班 臨床組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/209.pdf"
+    ],
+    [
+      "◆ 210 地理環境資源學系碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/210.pdf"
+    ],
+    [
+      "◆ 211 大氣科學系碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/211.pdf"
+    ],
+    [
+      "◆ 212 大氣科學系碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/212.pdf"
+    ],
+    [
+      "◆ 213 海洋研究所碩士班 物理",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/213.pdf"
+    ],
+    [
+      "◆ 214 海洋研究所碩士班 化學",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/214.pdf"
+    ],
+    [
+      "◆ 215 海洋研究所碩士班 生物漁業組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/215.pdf"
+    ],
+    [
+      "◆ 216 海洋研究所碩士班 生物漁業組 <在職生>",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/216.pdf"
+    ],
+    [
+      "◆ 217 海洋研究所碩士班 地物",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/217.pdf"
+    ],
+    [
+      "◆ 218 應用數學科學研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/218.pdf"
+    ],
+    [
+      "◆ 219 氣候變遷與永續發展國際碩士學位學程",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/219.pdf"
+    ],
+    [
+      "◆ 220 統計與數據科學研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/220.pdf"
+    ],
+    [
+      "◆ 301 政治學系碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/301.pdf"
+    ],
+    [
+      "◆ 302 政治學系碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/302.pdf"
+    ],
+    [
+      "◆ 303 經濟學系碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/303.pdf"
+    ],
+    [
+      "◆ 304 社會學系碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/304.pdf"
+    ],
+    [
+      "◆ 305 社會工作學系碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/305.pdf"
+    ],
+    [
+      "◆ 306 國家發展研究所碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/306.pdf"
+    ],
+    [
+      "◆ 307 國家發展研究所碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/307.pdf"
+    ],
+    [
+      "◆ 308 新聞研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/308.pdf"
+    ],
+    [
+      "◆ 309 公共事務研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/309.pdf"
+    ],
+    [
+      "◆ 401 臨床牙醫學研究所碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/401.pdf"
+    ],
+    [
+      "◆ 402 臨床牙醫學研究所碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/402.pdf"
+    ],
+    [
+      "◆ 403 臨床牙醫學研究所碩士班 丙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/403.pdf"
+    ],
+    [
+      "◆ 404 臨床牙醫學研究所碩士班 丁組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/404.pdf"
+    ],
+    [
+      "◆ 405 臨床牙醫學研究所碩士班 戊組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/405.pdf"
+    ],
+    [
+      "◆ 406 臨床牙醫學研究所碩士班 己組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/406.pdf"
+    ],
+    [
+      "◆ 407 臨床牙醫學研究所碩士班 庚組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/407.pdf"
+    ],
+    [
+      "◆ 408 臨床牙醫學研究所碩士班 辛組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/408.pdf"
+    ],
+    [
+      "◆ 409 藥學系碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/409.pdf"
+    ],
+    [
+      "◆ 410 醫學檢驗暨生物技術學系碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/410.pdf"
+    ],
+    [
+      "◆ 411 護理學系碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/411.pdf"
+    ],
+    [
+      "◆ 412 護理學系碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/412.pdf"
+    ],
+    [
+      "◆ 413 護理學系碩士班 丙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/413.pdf"
+    ],
+    [
+      "◆ 414 護理學系碩士班 丁組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/414.pdf"
+    ],
+    [
+      "◆ 415 護理學系碩士班 戊組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/415.pdf"
+    ],
+    [
+      "◆ 416 護理學系碩士班 己組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/416.pdf"
+    ],
+    [
+      "◆ 417 物理治療學系碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/417.pdf"
+    ],
+    [
+      "◆ 418 職能治療學系碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/418.pdf"
+    ],
+    [
+      "◆ 419 生理學研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/419.pdf"
+    ],
+    [
+      "◆ 420 生物化學暨分子生物學研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/420.pdf"
+    ],
+    [
+      "◆ 421 藥理學研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/421.pdf"
+    ],
+    [
+      "◆ 422 病理學研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/422.pdf"
+    ],
+    [
+      "◆ 423 微生物學研究所碩士班 微免組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/423.pdf"
+    ],
+    [
+      "◆ 424 微生物學研究所碩士班 微免組 <在職生>",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/424.pdf"
+    ],
+    [
+      "◆ 425 微生物學研究所碩士班 熱醫組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/425.pdf"
+    ],
+    [
+      "◆ 426 解剖學暨細胞生物學研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/426.pdf"
+    ],
+    [
+      "◆ 427 毒理學研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/427.pdf"
+    ],
+    [
+      "◆ 428 分子醫學研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/428.pdf"
+    ],
+    [
+      "◆ 429 免疫學研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/429.pdf"
+    ],
+    [
+      "◆ 430 口腔生物科學研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/430.pdf"
+    ],
+    [
+      "◆ 431 臨床藥學研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/431.pdf"
+    ],
+    [
+      "◆ 432 臨床藥學研究所碩士班 <在職生>",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/432.pdf"
+    ],
+    [
+      "◆ 433 法醫學研究所碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/433.pdf"
+    ],
+    [
+      "◆ 434 法醫學研究所碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/434.pdf"
+    ],
+    [
+      "◆ 435 法醫學研究所碩士班 乙組 <在職生>",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/435.pdf"
+    ],
+    [
+      "◆ 436 基因體暨蛋白體醫學研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/436.pdf"
+    ],
+    [
+      "◆ 437 腦與心智科學研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/437.pdf"
+    ],
+    [
+      "◆ 438 醫學教育暨生醫倫理研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/438.pdf"
+    ],
+    [
+      "◆ 439 醫療器材與醫學影像研究所",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/439.pdf"
+    ],
+    [
+      "◆ 440 醫療器材與醫學影像研究所 <在職生>",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/440.pdf"
+    ],
+    [
+      "◆ 441 國際三校農業生技與健康醫療碩士學位學程",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/441.pdf"
+    ],
+    [
+      "◆ 442 醫藥法規科學碩士學位學程",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/442.pdf"
+    ],
+    [
+      "◆ 501 土木工程學系碩士班 大地組一般生",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/501.pdf"
+    ],
+    [
+      "◆ 502 土木工程學系碩士班 大地組在職生 <在職生>",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/502.pdf"
+    ],
+    [
+      "◆ 503 土木工程學系碩士班 結構組一般生",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/503.pdf"
+    ],
+    [
+      "◆ 504 土木工程學系碩士班 結構組在職生 <在職生>",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/504.pdf"
+    ],
+    [
+      "◆ 505 土木工程學系碩士班 水利組一般生",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/505.pdf"
+    ],
+    [
+      "◆ 506 土木工程學系碩士班 水利組在職生 <在職生>",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/506.pdf"
+    ],
+    [
+      "◆ 507 土木工程學系碩士班 交通組 <一般生/在職生>",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/507.pdf"
+    ],
+    [
+      "◆ 508 土木工程學系碩士班 營管組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/508.pdf"
+    ],
+    [
+      "◆ 509 土木工程學系碩士班 電輔組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/509.pdf"
+    ],
+    [
+      "◆ 510 機械工程學系碩士班 固力組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/510.pdf"
+    ],
+    [
+      "◆ 511 機械工程學系碩士班 設計組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/511.pdf"
+    ],
+    [
+      "◆ 512 機械工程學系碩士班 製造組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/512.pdf"
+    ],
+    [
+      "◆ 513 機械工程學系碩士班 流力組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/513.pdf"
+    ],
+    [
+      "◆ 514 機械工程學系碩士班 熱學組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/514.pdf"
+    ],
+    [
+      "◆ 515 機械工程學系碩士班 航空組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/515.pdf"
+    ],
+    [
+      "◆ 516 機械工程學系碩士班 系控組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/516.pdf"
+    ],
+    [
+      "◆ 517 化學工程學系碩士班 <一般生/在職生>",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/517.pdf"
+    ],
+    [
+      "◆ 518 工程科學及海洋工程學系碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/518.pdf"
+    ],
+    [
+      "◆ 519 工程科學及海洋工程學系碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/519.pdf"
+    ],
+    [
+      "◆ 520 工程科學及海洋工程學系碩士班 丙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/520.pdf"
+    ],
+    [
+      "◆ 521 工程科學及海洋工程學系碩士班 丁組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/521.pdf"
+    ],
+    [
+      "◆ 522 材料科學與工程學系碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/522.pdf"
+    ],
+    [
+      "◆ 523 材料科學與工程學系碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/523.pdf"
+    ],
+    [
+      "◆ 524 材料科學與工程學系碩士班 丙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/524.pdf"
+    ],
+    [
+      "◆ 525 材料科學與工程學系國際應用材料工程碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/525.pdf"
+    ],
+    [
+      "◆ 526 環境工程學研究所碩士班 科學與工程甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/526.pdf"
+    ],
+    [
+      "◆ 527 環境工程學研究所碩士班 科學與工程乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/527.pdf"
+    ],
+    [
+      "◆ 528 環境工程學研究所碩士班 規劃與管理組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/528.pdf"
+    ],
+    [
+      "◆ 529 應用力學研究所碩士班 甲組 <一般生/在職生>",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/529.pdf"
+    ],
+    [
+      "◆ 530 應用力學研究所碩士班 乙組 <一般生/在職生>",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/530.pdf"
+    ],
+    [
+      "◆ 531 應用力學研究所碩士班 丙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/531.pdf"
+    ],
+    [
+      "◆ 532 應用力學研究所碩士班 丁組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/532.pdf"
+    ],
+    [
+      "◆ 533 建築與城鄉研究所碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/533.pdf"
+    ],
+    [
+      "◆ 534 建築與城鄉研究所碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/534.pdf"
+    ],
+    [
+      "◆ 535 建築與城鄉研究所碩士班 丙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/535.pdf"
+    ],
+    [
+      "◆ 536 建築與城鄉研究所碩士班 丁組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/536.pdf"
+    ],
+    [
+      "◆ 537 工業工程學研究所碩士班 系統工程組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/537.pdf"
+    ],
+    [
+      "◆ 538 醫學工程學系碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/538.pdf"
+    ],
+    [
+      "◆ 539 醫學工程學系碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/539.pdf"
+    ],
+    [
+      "◆ 540 醫學工程學系碩士班 丙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/540.pdf"
+    ],
+    [
+      "◆ 541 醫學工程學系碩士班 丁組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/541.pdf"
+    ],
+    [
+      "◆ 542 高分子科學與工程學研究所碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/542.pdf"
+    ],
+    [
+      "◆ 543 高分子科學與工程學研究所碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/543.pdf"
+    ],
+    [
+      "◆ 601 農藝學系碩士班 作物甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/601.pdf"
+    ],
+    [
+      "◆ 602 農藝學系碩士班 作物乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/602.pdf"
+    ],
+    [
+      "◆ 603 農藝學系碩士班 生統組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/603.pdf"
+    ],
+    [
+      "◆ 604 生物環境系統工程學系碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/604.pdf"
+    ],
+    [
+      "◆ 605 農業化學系碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/605.pdf"
+    ],
+    [
+      "◆ 606 農業化學系碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/606.pdf"
+    ],
+    [
+      "◆ 607 農業化學系碩士班 丙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/607.pdf"
+    ],
+    [
+      "◆ 608 森林環境暨資源學系碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/608.pdf"
+    ],
+    [
+      "◆ 609 森林環境暨資源學系碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/609.pdf"
+    ],
+    [
+      "◆ 610 森林環境暨資源學系碩士班 丙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/610.pdf"
+    ],
+    [
+      "◆ 611 森林環境暨資源學系碩士班 丁組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/611.pdf"
+    ],
+    [
+      "◆ 612 動物科學技術學系碩士班 <一般生/在職生>",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/612.pdf"
+    ],
+    [
+      "◆ 613 農業經濟學系碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/613.pdf"
+    ],
+    [
+      "◆ 614 園藝暨景觀學系碩士班 作物組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/614.pdf"
+    ],
+    [
+      "◆ 615 園藝暨景觀學系碩士班 園產組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/615.pdf"
+    ],
+    [
+      "◆ 616 園藝暨景觀學系碩士班 休憩組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/616.pdf"
+    ],
+    [
+      "◆ 617 獸醫學系碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/617.pdf"
+    ],
+    [
+      "◆ 618 獸醫學系碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/618.pdf"
+    ],
+    [
+      "◆ 619 生物產業傳播暨發展學系碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/619.pdf"
+    ],
+    [
+      "◆ 620 生物機電工程學系碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/620.pdf"
+    ],
+    [
+      "◆ 621 生物機電工程學系碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/621.pdf"
+    ],
+    [
+      "◆ 622 生物機電工程學系碩士班 丙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/622.pdf"
+    ],
+    [
+      "◆ 623 生物機電工程學系碩士班 丁組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/623.pdf"
+    ],
+    [
+      "◆ 624 昆蟲學系碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/624.pdf"
+    ],
+    [
+      "◆ 625 植物病理與微生物學系碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/625.pdf"
+    ],
+    [
+      "◆ 626 植物病理與微生物學系碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/626.pdf"
+    ],
+    [
+      "◆ 627 食品科技研究所碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/627.pdf"
+    ],
+    [
+      "◆ 628 食品科技研究所碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/628.pdf"
+    ],
+    [
+      "◆ 629 生物科技研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/629.pdf"
+    ],
+    [
+      "◆ 630 臨床動物醫學研究所碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/630.pdf"
+    ],
+    [
+      "◆ 631 臨床動物醫學研究所碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/631.pdf"
+    ],
+    [
+      "◆ 632 植物醫學碩士學位學程",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/632.pdf"
+    ],
+    [
+      "◆ 633 分子暨比較病理生物學研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/633.pdf"
+    ],
+    [
+      "◆ 701 商學研究所碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/701.pdf"
+    ],
+    [
+      "◆ 702 商學研究所碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/702.pdf"
+    ],
+    [
+      "◆ 703 會計學系碩士班 會計組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/703.pdf"
+    ],
+    [
+      "◆ 704 財務金融學系碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/704.pdf"
+    ],
+    [
+      "◆ 705 財務金融學系碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/705.pdf"
+    ],
+    [
+      "◆ 706 財務金融學系碩士班 丙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/706.pdf"
+    ],
+    [
+      "◆ 707 國際企業學系碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/707.pdf"
+    ],
+    [
+      "◆ 708 國際企業學系碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/708.pdf"
+    ],
+    [
+      "◆ 709 資訊管理學系碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/709.pdf"
+    ],
+    [
+      "◆ 801 健康政策與管理研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/801.pdf"
+    ],
+    [
+      "◆ 802 健康行為與社區科學研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/802.pdf"
+    ],
+    [
+      "◆ 803 環境與職業健康科學研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/803.pdf"
+    ],
+    [
+      "◆ 804 流行病學與預防醫學研究所碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/804.pdf"
+    ],
+    [
+      "◆ 805 流行病學與預防醫學研究所碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/805.pdf"
+    ],
+    [
+      "◆ 806 健康數據拓析統計研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/806.pdf"
+    ],
+    [
+      "◆ 807 公共衛生碩士學位學程 <在職生>",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/807.pdf"
+    ],
+    [
+      "◆ 808 食品安全與健康研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/808.pdf"
+    ],
+    [
+      "◆ 809 全球衛生碩士學位學程",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/809.pdf"
+    ],
+    [
+      "◆ 901 電機工程學系碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/901.pdf"
+    ],
+    [
+      "◆ 902 電機工程學系碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/902.pdf"
+    ],
+    [
+      "◆ 903 電機工程學系碩士班 丙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/903.pdf"
+    ],
+    [
+      "◆ 904 電機工程學系資訊安全碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/904.pdf"
+    ],
+    [
+      "◆ 905 資訊工程學系碩士班與人工智慧碩士班聯合招生",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/905.pdf"
+    ],
+    [
+      "◆ 906 光電工程學研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/906.pdf"
+    ],
+    [
+      "◆ 907 電信工程學研究所碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/907.pdf"
+    ],
+    [
+      "◆ 908 電信工程學研究所碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/908.pdf"
+    ],
+    [
+      "◆ 909 電信工程學研究所碩士班 丙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/909.pdf"
+    ],
+    [
+      "◆ 910 電子工程學研究所碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/910.pdf"
+    ],
+    [
+      "◆ 911 電子工程學研究所碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/911.pdf"
+    ],
+    [
+      "◆ 912 電子工程學研究所碩士班 丙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/912.pdf"
+    ],
+    [
+      "◆ 913 電子工程學研究所碩士班 丁組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/913.pdf"
+    ],
+    [
+      "◆ 914 資訊網路與多媒體研究所碩士班",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/914.pdf"
+    ],
+    [
+      "◆ 915 生醫電子與資訊學研究所碩士班 甲組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/915.pdf"
+    ],
+    [
+      "◆ 916 生醫電子與資訊學研究所碩士班 乙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/916.pdf"
+    ],
+    [
+      "◆ 917 生醫電子與資訊學研究所碩士班 丙組",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/917.pdf"
+    ],
+    [
+      "◆ 918 資料科學碩士學位學程",
+      "https://exam.aca.ntu.edu.tw/grab/Brochure/116/918.pdf"
+    ]
+  ]
+}
