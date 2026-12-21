@@ -4,10 +4,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from tracker.fetch import Fetcher
 import pymupdf
 out = Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
-f = Fetcher(min_interval=2, read_timeout=240, max_bytes=250 * 1024 * 1024)
+f = Fetcher(min_interval=2, connect_timeout=40, read_timeout=300, max_bytes=250 * 1024 * 1024)
 U = {"nycu-116": "https://exam.nycu.edu.tw/apfiles/getFile.aspx?type=1&id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a",
-     "ntu-quota": "https://exam.aca.ntu.edu.tw/grab/Brochure/116/doc-招生名額及頁碼.pdf",
-     "ntu-schedule": "https://exam.aca.ntu.edu.tw/grab/Brochure/116/doc-碩招重要日程表.pdf"}
+}
 rep = {}
 for n, u in U.items():
     try:
