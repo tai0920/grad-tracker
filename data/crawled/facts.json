@@ -1,3 +1,223 @@
 {
-  "facts": {}
+  "facts": {
+    "nchu-mis": {
+      "y116.applicants": [
+        {
+          "value": null,
+          "status": "待確認",
+          "method": "heuristic_line",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_EnterData.pdf",
+          "announcement_id": "5fb35d082733845c",
+          "excerpt": "220 資訊管理學系",
+          "extracted_at": "2026-12-22T19:12:52+08:00"
+        }
+      ]
+    },
+    "nchu-bime": {
+      "y116.applicants": [
+        {
+          "value": null,
+          "status": "待確認",
+          "method": "heuristic_line",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_EnterData.pdf",
+          "announcement_id": "5fb35d082733845c",
+          "excerpt": "丙組 430 0",
+          "extracted_at": "2026-12-22T19:12:52+08:00"
+        },
+        {
+          "value": null,
+          "status": "待確認",
+          "method": "heuristic_line",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_EnterData.pdf",
+          "announcement_id": "5fb35d082733845c",
+          "excerpt": "430 生物產業機電工程學系",
+          "extracted_at": "2026-12-22T19:12:52+08:00"
+        },
+        {
+          "value": null,
+          "status": "待確認",
+          "method": "heuristic_line",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_EnterData.pdf",
+          "announcement_id": "5fb35d082733845c",
+          "excerpt": "3 430 生物產業機電工程學系",
+          "extracted_at": "2026-12-22T19:12:52+08:00"
+        }
+      ]
+    },
+    "nchu-dsic": {
+      "y116.applicants": [
+        {
+          "value": null,
+          "status": "待確認",
+          "method": "heuristic_line",
+          "source_url": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_EnterData.pdf",
+          "announcement_id": "5fb35d082733845c",
+          "excerpt": "745 資料科學與資訊計算研究所",
+          "extracted_at": "2026-12-22T19:12:52+08:00"
+        }
+      ]
+    },
+    "ccu-ee-sic": {
+      "y116.quota": [
+        {
+          "value": null,
+          "status": "待確認",
+          "method": "heuristic_line",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_part116.pdf",
+          "announcement_id": "b5bda1dfa9ba5da3",
+          "excerpt": "31 4130 電機工程學系-計算機工程組 一般生",
+          "extracted_at": "2026-12-22T19:12:55+08:00"
+        },
+        {
+          "value": null,
+          "status": "待確認",
+          "method": "heuristic_line",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_part116.pdf",
+          "announcement_id": "b5bda1dfa9ba5da3",
+          "excerpt": "30 4120 電機工程學系-信號與智慧計算組 一般生",
+          "extracted_at": "2026-12-22T19:12:55+08:00"
+        },
+        {
+          "value": null,
+          "status": "待確認",
+          "method": "heuristic_line",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_part116.pdf",
+          "announcement_id": "b5bda1dfa9ba5da3",
+          "excerpt": "2 4110 電機工程學系-電磁晶片組 一般生",
+          "extracted_at": "2026-12-22T19:12:55+08:00"
+        }
+      ],
+      "y116.applicants": [
+        {
+          "value": null,
+          "status": "待確認",
+          "method": "heuristic_line",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1133/signup_no_gp116.pdf",
+          "announcement_id": "9495314bb29d7f00",
+          "excerpt": "111 電機工程學系-計算機工程組 139",
+          "extracted_at": "2026-12-22T19:12:59+08:00"
+        },
+        {
+          "value": null,
+          "status": "待確認",
+          "method": "heuristic_line",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1133/signup_no_gp116.pdf",
+          "announcement_id": "9495314bb29d7f00",
+          "excerpt": "115 電機工程學系-信號與智慧計算組 111",
+          "extracted_at": "2026-12-22T19:12:59+08:00"
+        },
+        {
+          "value": null,
+          "status": "待確認",
+          "method": "heuristic_line",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1133/signup_no_gp116.pdf",
+          "announcement_id": "9495314bb29d7f00",
+          "excerpt": "634 電機工程學系-電磁晶片組 115",
+          "extracted_at": "2026-12-22T19:12:59+08:00"
+        }
+      ]
+    },
+    "ccu-ee-ce": {
+      "y116.quota": [
+        {
+          "value": null,
+          "status": "待確認",
+          "method": "heuristic_line",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_part116.pdf",
+          "announcement_id": "b5bda1dfa9ba5da3",
+          "excerpt": "31 4130 電機工程學系-計算機工程組 一般生",
+          "extracted_at": "2026-12-22T19:12:55+08:00"
+        },
+        {
+          "value": null,
+          "status": "待確認",
+          "method": "heuristic_line",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_part116.pdf",
+          "announcement_id": "b5bda1dfa9ba5da3",
+          "excerpt": "30 4120 電機工程學系-信號與智慧計算組 一般生",
+          "extracted_at": "2026-12-22T19:12:55+08:00"
+        },
+        {
+          "value": null,
+          "status": "待確認",
+          "method": "heuristic_line",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_part116.pdf",
+          "announcement_id": "b5bda1dfa9ba5da3",
+          "excerpt": "2 4110 電機工程學系-電磁晶片組 一般生",
+          "extracted_at": "2026-12-22T19:12:55+08:00"
+        }
+      ],
+      "y116.applicants": [
+        {
+          "value": null,
+          "status": "待確認",
+          "method": "heuristic_line",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1133/signup_no_gp116.pdf",
+          "announcement_id": "9495314bb29d7f00",
+          "excerpt": "111 電機工程學系-計算機工程組 139",
+          "extracted_at": "2026-12-22T19:12:59+08:00"
+        },
+        {
+          "value": null,
+          "status": "待確認",
+          "method": "heuristic_line",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1133/signup_no_gp116.pdf",
+          "announcement_id": "9495314bb29d7f00",
+          "excerpt": "115 電機工程學系-信號與智慧計算組 111",
+          "extracted_at": "2026-12-22T19:12:59+08:00"
+        },
+        {
+          "value": null,
+          "status": "待確認",
+          "method": "heuristic_line",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1133/signup_no_gp116.pdf",
+          "announcement_id": "9495314bb29d7f00",
+          "excerpt": "634 電機工程學系-電磁晶片組 115",
+          "extracted_at": "2026-12-22T19:12:59+08:00"
+        }
+      ]
+    },
+    "ccu-comm-b": {
+      "y116.quota": [
+        {
+          "value": null,
+          "status": "待確認",
+          "method": "heuristic_line",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_part116.pdf",
+          "announcement_id": "b5bda1dfa9ba5da3",
+          "excerpt": "41 4420 通訊工程學系-通訊乙組 一般生",
+          "extracted_at": "2026-12-22T19:12:55+08:00"
+        },
+        {
+          "value": null,
+          "status": "待確認",
+          "method": "heuristic_line",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_part116.pdf",
+          "announcement_id": "b5bda1dfa9ba5da3",
+          "excerpt": "1 4410 通訊工程學系-通訊甲組 一般生",
+          "extracted_at": "2026-12-22T19:12:55+08:00"
+        }
+      ],
+      "y116.applicants": [
+        {
+          "value": null,
+          "status": "待確認",
+          "method": "heuristic_line",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1133/signup_no_gp116.pdf",
+          "announcement_id": "9495314bb29d7f00",
+          "excerpt": "134 通訊工程學系-通訊網路組 82",
+          "extracted_at": "2026-12-22T19:12:59+08:00"
+        },
+        {
+          "value": null,
+          "status": "待確認",
+          "method": "heuristic_line",
+          "source_url": "https://exams.ccu.edu.tw/var/file/32/1032/img/1133/signup_no_gp116.pdf",
+          "announcement_id": "9495314bb29d7f00",
+          "excerpt": "117 通訊工程學系-通訊系統組 134",
+          "extracted_at": "2026-12-22T19:12:59+08:00"
+        }
+      ]
+    }
+  }
 }

@@ -194,5 +194,85 @@
   "http://140.120.49.191/upload/news2/2612210946170000002.pdf": {
     "etag": "\"79cc7-6631b06158617-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 01:46:17 GMT"
+  },
+  "https://www.aca.ntu.edu.tw/w/aca/A02_26111009594560850": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://exam.nycu.edu.tw/apfiles/action.aspx?id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://exam.nycu.edu.tw/apfiles/action.aspx?id=87e74d66-6e06-4bc9-a833-ae7826fe6240": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://exam.nycu.edu.tw/apfiles/action.aspx?id=9640b3d8-1776-4d9a-94e7-e2b6015f4d16": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://exam.nycu.edu.tw/apfiles/action.aspx?id=bb49f9d2-1326-4929-8b57-35436a4b8e31": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://exam.nycu.edu.tw/apfiles/action.aspx?id=c8ba6de7-676f-4fbb-9270-d3d1b1e6c557": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://exam.nycu.edu.tw/apfiles/action.aspx?id=b291b896-698e-41af-9b1e-c75bbcdcbf8e": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://exam.nycu.edu.tw/apfiles/action.aspx?id=7a2c8ee2-2c2f-4aa5-a0be-92601615e0e9": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://exam.nycu.edu.tw/apfiles/action.aspx?id=cc387195-9399-4c3f-9a61-b493d4b5a22d": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://exam.aca.ntu.edu.tw/grab/Brochure/116/521.pdf": {
+    "etag": "\"d21bba541770dd1:0\"",
+    "last_modified": "Mon, 09 Nov 2026 06:55:39 GMT"
+  },
+  "https://exam.aca.ntu.edu.tw/grab/Brochure/116/doc-碩招重要日程表.pdf": {
+    "etag": "\"99d2c0541770dd1:0\"",
+    "last_modified": "Mon, 09 Nov 2026 06:55:39 GMT"
+  },
+  "https://exam.nycu.edu.tw/apfiles/getFile.aspx?type=1&id=1f82a6dd-19b2-4982-bb0c-427f8908bd3a": {
+    "etag": null,
+    "last_modified": "Mon, 09 Nov 2026 02:37:58 GMT"
+  },
+  "https://adms-acad.ncku.edu.tw/var/file/44/1044/img/4427/409937417.pdf": {
+    "etag": "\"6b0f6b43-2e0438\"",
+    "last_modified": "Wed, 02 Dec 2026 00:50:11 GMT"
+  },
+  "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_PAPER1031.pdf": {
+    "etag": "\"9cd15e79f6cdd1:0\"",
+    "last_modified": "Wed, 04 Nov 2026 03:49:20 GMT"
+  },
+  "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_Schedule.pdf": {
+    "etag": "\"5591b6cea55fdd1:0\"",
+    "last_modified": "Mon, 19 Oct 2026 08:42:43 GMT"
+  },
+  "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_EnterData.pdf": {
+    "etag": "\"d5163b5718bdd1:0\"",
+    "last_modified": "Mon, 14 Dec 2026 02:20:37 GMT"
+  },
+  "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_part116.pdf": {
+    "etag": "\"6aed17d6-20e151\"",
+    "last_modified": "Thu, 05 Nov 2026 23:57:10 GMT"
+  },
+  "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_times116.pdf": {
+    "etag": "\"6aed17d6-4e33a\"",
+    "last_modified": "Thu, 05 Nov 2026 23:57:10 GMT"
+  },
+  "https://exams.ccu.edu.tw/var/file/32/1032/img/1133/signup_no_gp116.pdf": {
+    "etag": "\"6adef3b4-379ec\"",
+    "last_modified": "Mon, 26 Oct 2026 06:31:16 GMT"
+  },
+  "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2674/143224768.pdf": {
+    "etag": "\"6ae85189-105cfb\"",
+    "last_modified": "Mon, 02 Nov 2026 09:02:01 GMT"
   }
 }
