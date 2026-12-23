@@ -274,5 +274,29 @@
   "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2674/143224768.pdf": {
     "etag": "\"6ae85189-105cfb\"",
     "last_modified": "Mon, 02 Nov 2026 09:02:01 GMT"
+  },
+  "https://exam.nycu.edu.tw/apfiles/action.aspx?id=cd1dca93-afab-4a9e-b012-c4c9bfdf5ae6": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://exam.nycu.edu.tw/apfiles/action.aspx?id=c8ef62de-8c17-4431-9ee3-ed94463122ae": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://exam.nycu.edu.tw/apfiles/action.aspx?id=5c0becf0-5ec5-4f8a-b5ad-732e714a2c37": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://exam.nycu.edu.tw/apfiles/action.aspx?id=1f450459-26bf-4f01-be07-cb9c36860e8c": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://exam.nycu.edu.tw/apfiles/action.aspx?id=d9102005-66f8-4631-a33e-e392a53ccc47": {
+    "etag": null,
+    "last_modified": null
+  },
+  "https://exam.nycu.edu.tw/apfiles/action.aspx?id=dae42492-bca6-467b-b78f-adaf2635e11e": {
+    "etag": null,
+    "last_modified": null
   }
 }

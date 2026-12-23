@@ -1,6 +1,236 @@
 {
   "runs": [
     {
+      "started_at": "2026-12-23T19:16:57+08:00",
+      "finished_at": "2026-12-23T19:18:28+08:00",
+      "trigger": "schedule",
+      "scheduled_for": "2026-12-23T12:00:00+08:00",
+      "delay_minutes": 437,
+      "github_run_url": "https://github.com/tai0920/grad-tracker/actions/runs/51318683459",
+      "sources_total": 40,
+      "sources_ok": 32,
+      "sources_failed": 8,
+      "new": 0,
+      "modified": 0,
+      "facts": 0,
+      "results": [
+        {
+          "source_id": "ntu-exam",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "ntu-news",
+          "ok": true,
+          "items_found": 1
+        },
+        {
+          "source_id": "ntu-aca",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nthu-adms",
+          "ok": false,
+          "error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）"
+        },
+        {
+          "source_id": "nycu-exam",
+          "ok": false,
+          "error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）"
+        },
+        {
+          "source_id": "ncku-adms",
+          "ok": false,
+          "error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）"
+        },
+        {
+          "source_id": "ncu-admission",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nchu-recruit",
+          "ok": false,
+          "error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）"
+        },
+        {
+          "source_id": "ccu-exams",
+          "ok": false,
+          "error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）"
+        },
+        {
+          "source_id": "nsysu-exam",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "ntust-admission",
+          "ok": false,
+          "error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）"
+        },
+        {
+          "source_id": "ncku-master",
+          "ok": false,
+          "error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）"
+        },
+        {
+          "source_id": "ccu-master",
+          "ok": false,
+          "error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）"
+        },
+        {
+          "source_id": "nycu-master",
+          "ok": true,
+          "items_found": 14
+        },
+        {
+          "source_id": "nthu-brochure-116",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "ncu-brochure-116",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "nsysu-brochure-116",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "ntu-esoe-d-brochure",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "ntu-schedule-116",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "nycu-brochure-116",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "ncku-brochure-116",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "nchu-brochure-116",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "nchu-schedule-116",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "nchu-apply-116",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "ccu-part-116",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "ccu-schedule-116",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "ccu-apply-116",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "ntust-brochure-116",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "ntu-esoe",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nthu-ieem",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nthu-pme",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nthu-ilst",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nycu-edu",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nycu-robotics",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "ncku-hyd",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "ncu-lst",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nchu-mis",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nchu-bime",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nchu-dsic",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "ntust-innc",
+          "ok": true,
+          "items_found": 0
+        }
+      ]
+    },
+    {
       "started_at": "2026-12-22T19:11:43+08:00",
       "finished_at": "2026-12-22T19:13:26+08:00",
       "trigger": "schedule",
