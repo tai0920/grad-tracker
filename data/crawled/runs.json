@@ -1,6 +1,230 @@
 {
   "runs": [
     {
+      "started_at": "2026-12-24T19:16:21+08:00",
+      "finished_at": "2026-12-24T19:30:23+08:00",
+      "trigger": "schedule",
+      "scheduled_for": "2026-12-24T12:00:00+08:00",
+      "delay_minutes": 436,
+      "github_run_url": "https://github.com/tai0920/grad-tracker/actions/runs/51573347600",
+      "sources_total": 40,
+      "sources_ok": 23,
+      "sources_failed": 17,
+      "new": 1,
+      "modified": 0,
+      "facts": 1,
+      "results": [
+        {
+          "source_id": "ntu-exam",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "ntu-news",
+          "ok": true,
+          "items_found": 1
+        },
+        {
+          "source_id": "ntu-aca",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nthu-adms",
+          "ok": false,
+          "error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）"
+        },
+        {
+          "source_id": "nycu-exam",
+          "ok": false,
+          "error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）"
+        },
+        {
+          "source_id": "ncku-adms",
+          "ok": false,
+          "error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）"
+        },
+        {
+          "source_id": "ncu-admission",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nchu-recruit",
+          "ok": false,
+          "error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）"
+        },
+        {
+          "source_id": "ccu-exams",
+          "ok": false,
+          "error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）"
+        },
+        {
+          "source_id": "nsysu-exam",
+          "ok": false,
+          "error": "FetchError: 網路錯誤：ConnectTimeout: HTTPSConnectionPool(host='exam-acad.nsysu.edu.tw', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='exam-acad.nsysu.edu.tw', port=443) at 0x7fa963e43d70>, 'Connection to exam-acad.nsysu.edu.tw timed out. (connect timeout=10.0)'))"
+        },
+        {
+          "source_id": "ntust-admission",
+          "ok": false,
+          "error": "FetchError: 網路錯誤：ConnectTimeout: HTTPSConnectionPool(host='www.admission.ntust.edu.tw', port=443): Max retries exceeded with url: /p/403-1052-1536-1.php?Lang=zh-tw (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.admission.ntust.edu.tw', port=443) at 0x7fa963e43aa0>, 'Connection to www.admission.ntust.edu.tw timed out. (connect timeout=10.0)'))"
+        },
+        {
+          "source_id": "ncku-master",
+          "ok": false,
+          "error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）"
+        },
+        {
+          "source_id": "ccu-master",
+          "ok": false,
+          "error": "FetchError: 頁面中找不到任何招生公告（可能改版，或需調整 selector）"
+        },
+        {
+          "source_id": "nycu-master",
+          "ok": true,
+          "items_found": 14
+        },
+        {
+          "source_id": "nthu-brochure-116",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "ncu-brochure-116",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "nsysu-brochure-116",
+          "ok": false,
+          "error": "FetchError: 網路錯誤：ConnectTimeout: HTTPSConnectionPool(host='exam-acad.nsysu.edu.tw', port=443): Max retries exceeded with url: /exam_netlist/pdf_file/aca_master/TXpNME1URXhObVZzWlY5aWNtbGxabDloWTJGZmJXRnpkR1Z5TWpBeU5qRXhNakE9.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='exam-acad.nsysu.edu.tw', port=443) at 0x7fa963540140>, 'Connection to exam-acad.nsysu.edu.tw timed out. (connect timeout=10.0)'))"
+        },
+        {
+          "source_id": "ntu-esoe-d-brochure",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "ntu-schedule-116",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "nycu-brochure-116",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "ncku-brochure-116",
+          "ok": false,
+          "error": "FetchError: 網路錯誤：ConnectTimeout: HTTPSConnectionPool(host='adms-acad.ncku.edu.tw', port=443): Max retries exceeded with url: /var/file/44/1044/img/4427/409937417.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='adms-acad.ncku.edu.tw', port=443) at 0x7fa963542f00>, 'Connection to adms-acad.ncku.edu.tw timed out. (connect timeout=10.0)'))"
+        },
+        {
+          "source_id": "nchu-brochure-116",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "nchu-schedule-116",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "nchu-apply-116",
+          "ok": true,
+          "items_found": 1,
+          "not_modified": true
+        },
+        {
+          "source_id": "ccu-part-116",
+          "ok": false,
+          "error": "FetchError: 網路錯誤：ConnectionError: HTTPSConnectionPool(host='exams.ccu.edu.tw', port=443): Max retries exceeded with url: /var/file/32/1032/img/1131/s1_part116.pdf (Caused by NewConnectionError(\"HTTPSConnection(host='exams.ccu.edu.tw', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        },
+        {
+          "source_id": "ccu-schedule-116",
+          "ok": false,
+          "error": "FetchError: 網路錯誤：ConnectionError: HTTPSConnectionPool(host='exams.ccu.edu.tw', port=443): Max retries exceeded with url: /var/file/32/1032/img/1131/s1_times116.pdf (Caused by NewConnectionError(\"HTTPSConnection(host='exams.ccu.edu.tw', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        },
+        {
+          "source_id": "ccu-apply-116",
+          "ok": false,
+          "error": "FetchError: 網路錯誤：ConnectionError: HTTPSConnectionPool(host='exams.ccu.edu.tw', port=443): Max retries exceeded with url: /var/file/32/1032/img/1133/signup_no_gp116.pdf (Caused by NewConnectionError(\"HTTPSConnection(host='exams.ccu.edu.tw', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        },
+        {
+          "source_id": "ntust-brochure-116",
+          "ok": false,
+          "error": "FetchError: 網路錯誤：ConnectTimeout: HTTPSConnectionPool(host='www.admission.ntust.edu.tw', port=443): Max retries exceeded with url: /var/file/52/1052/img/2674/143224768.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.admission.ntust.edu.tw', port=443) at 0x7fa963541790>, 'Connection to www.admission.ntust.edu.tw timed out. (connect timeout=10.0)'))"
+        },
+        {
+          "source_id": "ntu-esoe",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nthu-ieem",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nthu-pme",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nthu-ilst",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nycu-edu",
+          "ok": true,
+          "items_found": 1
+        },
+        {
+          "source_id": "nycu-robotics",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "ncku-hyd",
+          "ok": false,
+          "error": "FetchError: 網路錯誤：ConnectionError: HTTPSConnectionPool(host='web.hyd.ncku.edu.tw', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='web.hyd.ncku.edu.tw', port=443): Failed to resolve 'web.hyd.ncku.edu.tw' ([Errno -3] Temporary failure in name resolution)\"))"
+        },
+        {
+          "source_id": "ncu-lst",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nchu-mis",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nchu-bime",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "nchu-dsic",
+          "ok": true,
+          "items_found": 0
+        },
+        {
+          "source_id": "ntust-innc",
+          "ok": false,
+          "error": "FetchError: 網路錯誤：ConnectTimeout: HTTPSConnectionPool(host='innc.ntust.edu.tw', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='innc.ntust.edu.tw', port=443) at 0x7fa963b63da0>, 'Connection to innc.ntust.edu.tw timed out. (connect timeout=10.0)'))"
+        }
+      ]
+    },
+    {
       "started_at": "2026-12-23T19:16:57+08:00",
       "finished_at": "2026-12-23T19:18:28+08:00",
       "trigger": "schedule",
