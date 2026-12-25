@@ -1,6 +1,51 @@
 {
   "events": [
     {
+      "type": "source_recovered",
+      "source_id": "ntust-innc",
+      "ts": "2026-12-25T19:26:58+08:00"
+    },
+    {
+      "type": "source_recovered",
+      "source_id": "ncku-hyd",
+      "ts": "2026-12-25T19:26:50+08:00"
+    },
+    {
+      "type": "source_recovered",
+      "source_id": "ntust-brochure-116",
+      "ts": "2026-12-25T19:26:31+08:00"
+    },
+    {
+      "type": "source_recovered",
+      "source_id": "ccu-apply-116",
+      "ts": "2026-12-25T19:26:30+08:00"
+    },
+    {
+      "type": "source_recovered",
+      "source_id": "ccu-schedule-116",
+      "ts": "2026-12-25T19:26:27+08:00"
+    },
+    {
+      "type": "source_recovered",
+      "source_id": "ccu-part-116",
+      "ts": "2026-12-25T19:26:24+08:00"
+    },
+    {
+      "type": "source_recovered",
+      "source_id": "ncku-brochure-116",
+      "ts": "2026-12-25T19:26:17+08:00"
+    },
+    {
+      "type": "source_recovered",
+      "source_id": "nsysu-brochure-116",
+      "ts": "2026-12-25T19:26:13+08:00"
+    },
+    {
+      "type": "source_recovered",
+      "source_id": "nsysu-exam",
+      "ts": "2026-12-25T19:25:44+08:00"
+    },
+    {
       "type": "source_failed",
       "source_id": "ntust-innc",
       "error": "FetchError: 網路錯誤：ConnectTimeout: HTTPSConnectionPool(host='innc.ntust.edu.tw', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='innc.ntust.edu.tw', port=443) at 0x7fa963b63da0>, 'Connection to innc.ntust.edu.tw timed out. (connect timeout=10.0)'))",
