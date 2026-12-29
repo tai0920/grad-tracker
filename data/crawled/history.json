@@ -1,6 +1,14 @@
 {
   "events": [
     {
+      "type": "new",
+      "source_id": "nchu-dsic",
+      "announcement_id": "5113b0cf026ff213",
+      "title": "2026/12/29 【理學院EMI計畫】115-2學期ESAP微課程「專業科目英語讀聽技巧」開放報名！",
+      "url": "https://datascience.nchu.edu.tw/news2_detail.php?Key=1506",
+      "ts": "2026-12-29T20:11:05+08:00"
+    },
+    {
       "type": "modified",
       "source_id": "nycu-edu",
       "announcement_id": "97d139b93872a510",
