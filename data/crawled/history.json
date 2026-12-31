@@ -1,6 +1,35 @@
 {
   "events": [
     {
+      "type": "modified",
+      "source_id": "nycu-edu",
+      "announcement_id": "97d139b93872a510",
+      "title": "(研習~實驗室補訓)115.12.29(二)9:00-12:00 危害通識教育訓練、115.12.29(二)14:00-17:00 一般安全衛生教育訓練(115.12.27報名截止)",
+      "url": "https://education.nycu.edu.tw/%e7%a0%94%e7%bf%92%e5%af%a6%e9%a9%97%e5%ae%a4%e8%a3%9c%e8%a8%93115-12-29%e4%ba%8c900-1200-%e5%8d%b1%e5%ae%b3%e9%80%9a%e8%ad%98%e6%95%99%e8%82%b2%e8%a8%93%e7%b7%b4%e3%80%81115-12-29%e4%ba%8c14/",
+      "changes": [
+        {
+          "field": "content"
+        }
+      ],
+      "diff": "--- 舊\n+++ 新\n@@ -1,8 +1,24 @@\n-[:zh]各位同學: (也請老師代為轉知需要補訓之同學) 因人社一館HA218實驗室為本校環安中心列管實驗室， 故需依據本校規定取得「實驗室一般安全衛生」以及「 實驗室危害通識」合格證明，才能進行實驗。且生物科的同學， 另需取得「實驗室生物\n-安全」的合格證明，才能進行實驗。( 本證明亦可採計為師資生學習護照研習點數喔) 為避免影響課程進行，請尚未取得相關證明的同學 ( 尤其是115學年度修讀物理/化學/生物教材教法與教學實習、 科學探究與實作課程設計( 即教育所開設之進階科學課\n-程與探究教學)、科學探究與實作專題( 自然領域同學必修課)，或 修習教育所科教組丙組課程或研究， 因而需要借用HA218進行實驗者) ，研習時間、地點如下: 場次一:115.12.29(二)9:00-12:00 危害通識教育訓練 場次二:1\n-15.12.29(二)14:00-17:00 一般安全衛生教育訓練 地點:人社一館HA216教室 報名網址: https://forms.gle/ sJGZZoqfcTHWmTuz9 115.12.27報名截止 取得訓練證明後，請將 安全承\n-諾書(點我下載) 及 訓練合格證書 繳交 至 linparocindy@nycu.edu.tw 林小姐處。未來如欲借用HA218實驗室進行實驗， 將以此為證明文件。 [:] 近期文章 [:zh](研習~實驗室補訓)115.12.29(二)9\n-:00-12:00 危害通識教育訓練、115.12.29(二)14:00-17:00 一般安全衛生教育訓練(115.12.27報名截止)[:] 2026-12-24 [:zh]恭賀阮以箴博士生、王承諺博士畢業生獲115-1學生優良研究成果獎\n-勵-發表優良期刊論文[:] 2026-12-23 [:zh]恭賀陳鏗任教授榮獲114學年度輔導境外學生績優教師殊榮！[:] 2026-12-03 [:zh]恭賀陳鏗任教授榮獲2026臺灣開放教育卓越獎-開放教育優良課程獎：Moocs或微學分\n-組專業課程特優![:] 2026-11-20 [:zh]116學年度教育研究所碩、博士甄試入學正取生報到注意事項[:] 2026-11-19\n+各位同學: (也請老師代為轉知需要補訓之同學) 因人社一館HA218實驗室為本校環安中心列管實驗室， 故需依據本校規定取得「實驗室一般安全衛生」以及「 實驗室危害通識」合格證明，才能進行實驗。且生物科的同學， 另需取得「實驗室生物安全」的合\n+格證明，才能進行實驗。( 本證明亦可採計為師資生學習護照研習點數喔) 為避免影響課程進行，請尚未取得相關證明的同學 ( 尤其是115學年度修讀物理/化學/生物教材教法與教學實習、 科學探究與實作課程設計( 即教育所開設之進階科學課程與探究教\n+學)、科學探究與實作專題( 自然領域同學必修課)，或 修習教育所科教組丙組課程或研究， 因而需要借用HA218進行實驗者) ，研習時間、地點如下: 場次一:115.12.29(二)9:00-12:00 危害通識教育訓練 場次二:115.12\n+.29(二)14:00-17:00 一般安全衛生教育訓練 地點:人社一館HA216教室 報名網址: https://forms.gle/ sJGZZoqfcTHWmTuz9 115.12.27報名截止 取得訓練證明後，請將 安全承諾書(點我\n+下載) 及 訓練合格證書 繳交 至 linparocindy@nycu.edu.tw 林小姐處。未來如欲借用HA218實驗室進行實驗， 將以此為證明文件。 (Make-up laboratory safety training) Dec. \n+29, 2026 (Tue.) 9:00–12:00 Hazard Communication Training; Dec. 29, 2026 (Tue.) 14:00–17:00 General Safety and Health Tra\n+ining (registration closes Dec. 27, 2026) Dear students, (Faculty members, please pass this on to students who need the \n+make-up training.) Laboratory HA218 in Humanities and Social Sciences Building 1 is regulated by the University’s Center\n+ for Environmental Protection and Safety and Health. Under University rules, you must hold the “Laboratory General Safet\n+y and Health” and “Laboratory Hazard Communication” certificates before conducting experiments there. Biology students m\n+ust also hold the “Laboratory Biosafety” certificate. (These certificates also count toward the workshop points in the t\n+eacher education students’ learning passport.) To avoid affecting your courses, students who have not yet obtained these\n+ certificates (especially those who in AY 115 (2026) take Teaching Materials and\n…（已截斷）",
+      "ts": "2026-12-31T20:01:50+08:00"
+    },
+    {
+      "type": "modified",
+      "source_id": "nycu-edu",
+      "announcement_id": "97d139b93872a510",
+      "title": "(研習~實驗室補訓)115.12.29(二)9:00-12:00 危害通識教育訓練、115.12.29(二)14:00-17:00 一般安全衛生教育訓練(115.12.27報名截止)",
+      "url": "https://education.nycu.edu.tw/%e7%a0%94%e7%bf%92%e5%af%a6%e9%a9%97%e5%ae%a4%e8%a3%9c%e8%a8%93115-12-29%e4%ba%8c900-1200-%e5%8d%b1%e5%ae%b3%e9%80%9a%e8%ad%98%e6%95%99%e8%82%b2%e8%a8%93%e7%b7%b4%e3%80%81115-12-29%e4%ba%8c14/",
+      "changes": [
+        {
+          "field": "title",
+          "old": "[:zh](研習~實驗室補訓)115.12.29(二)9:00-12:00 危害通識教育訓練、115.12.29(二)14:00-17:00 一般安全衛生教育訓練(115.12.27報名截止)[:]",
+          "new": "(研習~實驗室補訓)115.12.29(二)9:00-12:00 危害通識教育訓練、115.12.29(二)14:00-17:00 一般安全衛生教育訓練(115.12.27報名截止)"
+        }
+      ],
+      "ts": "2026-12-31T20:01:47+08:00"
+    },
+    {
       "type": "new",
       "source_id": "nchu-dsic",
       "announcement_id": "5113b0cf026ff213",
